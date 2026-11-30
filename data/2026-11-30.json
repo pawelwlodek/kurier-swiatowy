@@ -1,0 +1,442 @@
+{
+  "date": "2026-11-30",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg przełomowych wydarzeń – od politycznych przewrotów w Europie po innowacje w nauce i technologii. Czytelnik znajdzie tu przegląd najważniejszych globalnych wiadomości oraz pogłębione analizy wybranych tematów.",
+  "top5": [
+    {
+      "title": "Zwycięstwo prawicowych w Hiszpanii – koalicja PP i Vox zdobywa większość",
+      "category": "Polityka",
+      "region": "Europa",
+      "summary": "Partia Ludowa (PP) i skrajnie prawicowa Vox uzyskały wystarczającą liczbę mandatów, aby utworzyć rząd w Hiszpanii po 51 latach. Koalicja zapowiada radykalne zmiany w polityce imigracyjnej i gospodarczej kraju.",
+      "body": "Wybory parlamentarne w Hiszpanii zakończyły się wyraźnym zwycięstwem prawicowych sił, które połączyły siły, aby uzyskać większość w Kongresie. Premier Pedro Sanchez odszedł ze stanowiska po ośmiu latach rządów socjalistycznych, a nowy rząd ma przed sobą trudne wyzwania, w tym rosnące napięcia migracyjne.\n\nAlberto Núñez Feijóo, lider PP, podkreślił, że współpraca z Vox pozwoli na wprowadzenie „szerokich zmian” w kraju, co spotkało się z mieszanymi reakcjami społeczeństwa. Krytycy ostrzegają przed zagrożeniem dla praw obywatelskich i europejskiej neutralności Hiszpanii.\n\nMiędzynarodowi obserwatorzy, w tym BBC i France 24, zwracają uwagę na potencjalny wpływ nowego rządu na stosunki UE oraz na rynek energetyczny, zwłaszcza w kontekście trwającej wojny na wschodzie kontynentu.",
+      "image_query": "Spain parliament coalition",
+      "sources": [
+        "BBC World",
+        "BBC Europe",
+        "France 24 Europe",
+        "MercoPress"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/European_autonomies_%28Galicia_Spain%29_-_Reasons%3F_%2815182647885%29.jpg/960px-European_autonomies_%28Galicia_Spain%29_-_Reasons%3F_%2815182647885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Korea Północna odkrywa boom barbecue – znak rosnącej klasy konsumpcyjnej",
+      "category": "Gospodarka",
+      "region": "Azja",
+      "summary": "Nowe, luksusowe restauracje barbecue pojawiają się w Pjongjangu, co wskazuje na rosnącą siłę nabywczą elit. Eksperci łączą ten trend z napływem pieniędzy z cyberprzestępczości i sankcji międzynarodowych.",
+      "body": "W ostatnich miesiącach w stolicy Korei Północnej otwarto szereg ekskluzywnych lokali serwujących drogie mięsa i importowane przyprawy. Restauracje przyciągają nie tylko lokalnych urzędników, ale także zagranicznych gości, co jest niecodziennym zjawiskiem w zamkniętym państwie.\n\nAnalizy BBC sugerują, że rosnąca klasa konsumpcyjna jest napędzana przez nielegalne dochody pochodzące z cyberprzestępczości i handlu bronią. Wzrost wydatków na luksusowe dobra może świadczyć o zmianach w strukturze społecznej i ekonomicznej kraju.\n\nMimo że władze nie komentują bezpośrednio tego zjawiska, obserwuje się, że przychody z nowych lokali są wykorzystywane na modernizację infrastruktury miejskiej oraz na projekty propagandowe, podkreślające „nowoczesność” reżimu.",
+      "image_query": "North Korea barbecue",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Barbecue_in_Pyongyang.jpg/960px-Barbecue_in_Pyongyang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Szwajcaria liberalizuje zasady eksportu broni",
+      "category": "Polityka",
+      "region": "Europa",
+      "summary": "Szwajcarski rząd przyjął nową regulację, która umożliwi sprzedaż broni do 36 zachodnich państw, nawet w czasie konfliktu. Decyzja wywołała kontrowersje wśród zwolenników neutralności kraju.",
+      "body": "Po długich debatach parlamentarnych Szwajcaria postanowiła złagodzić restrykcyjne przepisy dotyczące eksportu uzbrojenia, aby zwiększyć przychody z tego sektora. Nowe prawo pozwoli na sprzedaż broni do krajów będących w stanie wojny, pod warunkiem spełnienia określonych kryteriów.\n\nKrytycy, w tym organizacje praw człowieka, argumentują, że zmiana może podważyć tradycyjną szwajcarską neutralność i przyczynić się do eskalacji konfliktów zbrojnych. Zwolennicy podkreślają korzyści ekonomiczne i potrzebę wsparcia krajowego przemysłu zbrojeniowego.\n\nSzwajcarska agencja ds. kontroli eksportu przygotowuje się do monitorowania nowych transakcji, aby zapewnić zgodność z międzynarodowymi zobowiązaniami i uniknąć nadużyć.",
+      "image_query": "Switzerland arms export",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lotus_Europa_%2829970237816%29.jpg/960px-Lotus_Europa_%2829970237816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Opóźnienia lotów w USA – najgęstszy dzień podróży w roku",
+      "category": "Transport",
+      "region": "Ameryka Północna",
+      "summary": "W niedzielę, będącą jednym z najbardziej ruchliwych dni w roku, ponad trzy miliony pasażerów czekały na loty w Stanach Zjednoczonych. Złe warunki pogodowe i duże natężenie ruchu spowodowały liczne opóźnienia.",
+      "body": "Wielkie lotniska w Stanach Zjednoczonych, w tym ATL, LAX i ORD, odnotowały znaczne opóźnienia, a niektóre loty zostały odwołane. Pogorszenie pogody, w tym silne wiatry i opady, przyczyniło się do zakłóceń w harmonogramach.\n\nAdministratorzy lotnisk i linie lotnicze apelują do pasażerów o cierpliwość oraz zachęcają do korzystania z aplikacji mobilnych w celu śledzenia statusu lotów. W niektórych przypadkach pasażerowie zostali przeniesieni na późniejsze połączenia lub otrzymali odszkodowania.\n\nEksperci ds. transportu lotniczego przewidują, że podobne problemy mogą wystąpić w kolejnych tygodniach, zwłaszcza w okresie przedświątecznym, kiedy natężenie ruchu lotniczego rośnie do rekordowych poziomów.",
+      "image_query": "US airport delays",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Chicago_Airport_-_ND0_5463_%289481111854%29.jpg/960px-Chicago_Airport_-_ND0_5463_%289481111854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Pakistański astronaut wraca z chińskiej stacji kosmicznej",
+      "category": "Kosmos",
+      "region": "Azja",
+      "summary": "Muhammad Zeeshan Ali, pierwszy zagraniczny astronauta na chińskiej stacji Tiangong, powrócił na Ziemię po krótkim pobycie. Misja podkreśla rosnącą współpracę międzynarodową w dziedzinie eksploracji kosmosu.",
+      "body": "Pakistański astronauta spędził kilka tygodni na chińskiej stacji kosmicznej Tiangong, uczestnicząc w eksperymentach biologicznych i technicznych. Jego obecność była symbolicznym gestem wzmocnienia relacji Pakistanu z Chinami w ramach programu kosmicznego.\n\nPo powrocie do kraju, Zeeshan Ali został przywitany przez władze i media, które podkreśliły znaczenie misji dla rozwoju nauki i technologii w Pakistanie. Eksperci wskazują, że doświadczenie zdobyte podczas misji może przyspieszyć rozwój krajowego programu kosmicznego.\n\nChińska agencja kosmiczna (CNSA) zapowiedziała dalsze wspólne projekty z partnerami międzynarodowymi, podkreślając otwartość na współpracę w dziedzinie badań orbitalnych i technologii satelitarnych.",
+      "image_query": "Pakistani astronaut space",
+      "sources": [
+        "Deutsche Welle Asia"
+      ],
+      "source_url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-asia-5133-xml-mrss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/ISS-46_Northern_India_at_night.jpg/960px-ISS-46_Northern_India_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Najbardziej ekstremalne zegarki nurkowe – przegląd pięciu modeli",
+      "category": "Zegarmistrzostwo",
+      "region": "Świat",
+      "summary": "Monochrome Watches prezentuje pięć najgłębszych zegarków nurkowych, od dostępnych modeli po luksusowe edycje. Każdy z nich oferuje wyjątkową wytrzymałość i innowacyjne rozwiązania techniczne.\n",
+      "body": "Wśród prezentowanych modeli znajdują się m.in. Oris Aquis Depth, Montblanc Deep Sea, Delma Sub, Omega Seamaster Planet Ocean oraz Rolex Sea‑Dweller, które różnią się maksymalną głębokością nurkowania od 1 000 do 3 000 metrów. Zegarki te łączą zaawansowane materiały, takie jak tytan, ceramika i szafirowe szkło, z precyzyjnymi mechanizmami.\n\nProjektanci podkreślają znaczenie ergonomii – wszystkie modele posiadają obrotowe lunety, systemy antyrefleksyjne i specjalne pierścienie zabezpieczające przed wnikaniem wody. Dodatkowo, limitowane edycje oferują unikalne tarcze i bransolety, co czyni je pożądanymi przez kolekcjonerów.\n\nDla miłośników nurkowania i zegarków, wybór odpowiedniego modelu zależy od indywidualnych potrzeb: od codziennych przygód podwodnych po ekstremalne wyprawy badawcze. Monochrome Watches zaleca zwrócenie uwagi na serwis i gwarancję, aby zapewnić długowieczność tych precyzyjnych instrumentów.",
+      "image_query": "deep dive watches",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/buying-guide-ultra-deep-dive-watches-oris-montblanc-delma-omega-rolex-specs-review-price/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Blancpain.jpg/960px-Blancpain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-6"
+    },
+    {
+      "title": "LSD i psylocybina wywierają odmienne efekty na mózg",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Badania z Uniwersytetu Południowej Danii wykazały, że LSD i psylocybina wpływają na różne obszary mózgu, pomimo podobnych efektów psychodelicznych. Odkrycie to może pomóc w opracowaniu precyzyjnych terapii psychodelicznych.\n",
+      "body": "Zespół naukowców przeprowadził skanowanie mózgu szczurów po podaniu LSD, psylocybiny i 2C‑B, obserwując odrębne wzorce aktywacji neuronalnej. LSD wywołało silne połączenia w korze przedczołowej, podczas gdy psylocybina aktywowała głównie obszary związane z emocjami i pamięcią.\n\nWyniki sugerują, że różnice w działaniu mogą wynikać z odmiennych receptorów serotoninowych, co otwiera nowe perspektywy w leczeniu depresji, PTSD i uzależnień. Naukowcy podkreślają potrzebę dalszych badań klinicznych na ludziach.\n\nPublikacja w ScienceDaily podkreśla, że precyzyjne zrozumienie mechanizmów działania psychodelików może przyspieszyć ich legalizację w medycynie i zapewnić bezpieczniejsze protokoły terapeutyczne.",
+      "image_query": "brain LSD study",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Jensen Huang z Nvidia odpowiada przed amerykańskim Kongresem",
+      "category": "Technologia",
+      "region": "Azja",
+      "summary": "CEO Nvidii, Jensen Huang, został wezwany na przesłuchanie w Kongresie USA, aby omówić kwestie bezpieczeństwa sztucznej inteligencji i eksportu chipów. Spotkanie podkreśla rosnące napięcia między innowacją a regulacją.\n",
+      "body": "Podczas zamkniętego przesłuchania Huang przed komisją ds. handlu i technologii przedstawił strategię Nvidii dotyczącą odpowiedzialnego rozwoju AI oraz planów ograniczenia dostępu do najnowocześniejszych chipów dla podmiotów zagrożonych. Firma zobowiązała się do współpracy z rządem w zakresie monitorowania zastosowań swoich produktów.\n\nKongres wyraził obawy o potencjalne militarne wykorzystanie technologii GPU, zwłaszcza w kontekście konfliktu na Ukrainie i rosnącej rywalizacji z Chinami. Huang zapewnił, że Nvidia będzie przestrzegać wszystkich przepisów eksportowych i wspierać transparentność w branży.\n\nEksperci branżowi przewidują, że takie przesłuchania mogą stać się normą dla liderów technologicznych, wpływając na tempo innowacji i globalne łańcuchy dostaw w sektorze AI.",
+      "image_query": "Nvidia Jensen Huang Congress",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Wznowienie połączeń kolejowych chińsko-rosyjskich po sześciu latach",
+      "category": "Kolej",
+      "region": "Azja",
+      "summary": "Po przerwie spowodowanej pandemią, tygodniowe pociągi pasażerskie ponownie kursują między Chinami a Rosją, przejeżdżając przez Mongolię. Usługa ma wzmocnić współpracę transportową w regionie Azji Środkowej.\n",
+      "body": "Nowy rozkład obejmuje dwa codzienne pociągi, które łączą Pekin z Moskwą, przystając w Ułan‑Batorze i kilku kluczowych miastach mongolskich. Po sześciu latach przerwy, operatorzy podkreślają poprawę infrastruktury kolejowej i zwiększoną przepustowość graniczną.\n\nInicjatywa jest częścią szerszego projektu „Jedwabny Szlak 2.0”, mającego na celu przyspieszenie handlu i turystyki między Azją a Europą. Władze chińskie i rosyjskie liczą na zwiększenie przychodów z transportu oraz na wzmocnienie strategicznej współpracy.\n\nEksperci logistyczni zwracają uwagę, że nowa usługa może konkurować z tradycyjnymi szlakami morskimi, oferując szybszy transport towarów wysokiej wartości oraz przyciągając pasażerów zainteresowanych podróżą transkontynentalną.",
+      "image_query": "China Russia passenger train",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/asia/china-russia-passenger-services-resume/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Beijing_UlaanBaatar_Moscow_Train.jpg/960px-Beijing_UlaanBaatar_Moscow_Train.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Estonia zamyka granicę z Rosją po wykryciu spisku sabotażowego",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Estonia zdecydowała się na zamknięcie przejść granicznych z Rosją na co najmniej sześć miesięcy. Decyzja została podjęta po udaremnieniu próby podpalenia fabryki dronów w pobliżu Tallinna, za którą Tallin obwinia Kreml.",
+        "body": "Estonia oficjalnie zamknęła swoje granice lądowe z Rosją, pozwalając ostatnim podróżnym na przekroczenie granicy w poniedziałek. Rząd uzasadnia ten drastyczny krok wykryciem i udaremnieniem spisku sabotażowego, który miał na celu podpalenie fabryki dronów znajdującej się w pobliżu stolicy kraju. Decyzja o zamknięciu przejść drogowych i pieszych ma obowiązywać przez co najmniej sześć miesięcy, co stanowi historyczny precedens w relacjach obu państw.\n\nWedług estońskich władz, za próbą sabotażu stoją rosyjskie służby specjalne, co potwierdza narastające napięcia w regionie Bałtyckim. Zamknięcie granicy wpłynie bezpośrednio na logistykę oraz wymianę towarową, choć obie strony utrzymywały już wcześniej ograniczone kontakty. Eksperci bezpieczeństwa wskazują, że ten ruch jest częścią szerszej strategii wzmacniania obronności państw bałtyckich w obliczu rosyjskiej agresji.\n\nReakcje międzynarodowe były szybkie, z sojusznikami NATO wyrażającymi pełne poparcie dla decyzji Tallina. Jednocześnie rosyjskie media państwowe oskarżyły Estonię o prowokację i naruszenie suwerenności, choć nie przedstawiono nowych dowodów. Sytuacja ta podkreśla, jak bardzo zaostrzyły się relacje dyplomatyczne i militarne między Rosją a państwami Europy Północnej w ostatnich miesiącach.",
+        "image_query": "Estonia Russia border",
+        "sources": [
+          "France 24"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Border_wall_russia-estomia.jpg/960px-Border_wall_russia-estomia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Ukraińska ekspertura w zakresie dronów zmienia europejską branżę obronną",
+        "category": "Technologia i Obrona",
+        "region": "Europa",
+        "summary": "Niemcy i inne kraje europejskie rozszerzają partnerstwa w zakresie dronów z Ukrainą, łącząc lokalną wiedzę z europejskim kapitałem przemysłowym. Współpraca ta przyczynia się do restrukturyzacji europejskiego sektora obronnego.",
+        "body": "Ukraińska wiedza techniczna w zakresie dronów bojowych stała się kluczowym aktywnym elementem dla europejskich programów obronnych. Niemcy, we współpracy z innymi państwami UE, intensyfikują partnerstwa z Kijowem, aby wchłonąć doświadczenia zdobyte w warunkach rzeczywistego konfliktu. Ta synergia pozwala na szybsze wdrażanie innowacyjnych technologii, które wcześniej byłyby zbyt ryzykowne do testowania w warunkach pokojowych.\n\nEuropejski przemysł zbrojeniowy, dotąd opóźniony w rozwoju systemów bezzałogowych, zyskuje dzięki tej współpracy dostęp do sprawdzonych w boju algorytmów i konstrukcji. Firmy z Niemiec, Francji i innych krajów inwestują w produkcję masową dronów zaprojektowanych z udziałem ukraińskich inżynierów. Proces ten nie tylko zwiększa zdolności obronne Europy, ale także tworzy nowe łańcuchy dostaw i miejsca pracy w sektorze high-tech.\n\nEksperci podkreślają, że taka integracja wymaga jednak głębokiej harmonizacji standardów technicznych i prawnych. Mimo to, skala zaangażowania politycznego i finansowego sugeruje, że era samodzielności europejskiej w produkcji dronów dobiegła końca, ustępując miejsca modelowi hybrydowemu. To podejście ma na celu zapewnienie, że Europa będzie w stanie samodzielnie produkować zaawansowane systemy bezzałogowe w krótkim czasie w razie eskalacji konfliktu.",
+        "image_query": "Ukraine drone alliance",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Participation_of_Andrius_Kubilius%2C_European_Commissioner%2C_in_the_First_Board_Meeting_of_the_EU-Ukraine_Drone_Alliance_%28P-070441-00-09%29.jpg/960px-Participation_of_Andrius_Kubilius%2C_European_Commissioner%2C_in_the_First_Board_Meeting_of_the_EU-Ukraine_Drone_Alliance_%28P-070441-00-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Aresztowanie właściciela Informer TV w Serbii i kwestie wolności mediów",
+        "category": "Społeczeństwo i Media",
+        "region": "Europa",
+        "summary": "Dragan J. Vučičević, właściciel proreżimowej telewizji Informer, został aresztowany, co wywołuje pytania o rozliczenie mediów wspierających prezydenta Vučicia. Przeciwnicy twierdzą, że to kolejny element walki o władzę, podczas gdy zwolennicy widzą w tym krok ku niezależności sądownictwa.",
+        "body": "Aresztowanie Dragana J. Vučičevicia, właściciela jednej z najbardziej wpływowych stacji telewizyjnych w Serbii, wstrząsnęło lokalnym środowiskiem medialnym. Vučičević był znany z bezwzględnej krytyki opozycji i lojalności wobec prezydenta Aleksandra Vučicia. Jego zatrzymanie nastąpiło w kontekście rosnących nacisków na niezależność sądownictwa i walki z korupcją w sektorze mediowym.\n\nObserwatorzy polityczni dzielą się na dwa obozy: jedni uważają, że aresztowanie to sygnał, że system prawny zaczyna działać niezależnie od woli prezydenta, inni zaś twierdzą, że jest to czysto polityczny manewr mający na celu osłabienie konkretnego oponenta lub konsolidację władzy. Kluczowe będzie to, jakie zarzuty zostaną postawione właścicielowi Informer TV i czy proces będzie prowadzony z zachowaniem pełnych standardów demokratycznych.\n\nSytuacja ta rzuca światło na szersze problemy z wolnością prasy w regionie Bałkanów Zachodnich. Media w Serbii od lat są przedmiotem sporów o niezależność, a wiele stacji jest kontrolowanych przez polityków lub ich sojuszników. Aresztowanie Vučičevicia może stać się precedensem, który zdefiniuje przyszłość relacji między władzą a mediami w kraju, wpływając na zaufanie obywateli do instytucji państwowych.",
+        "image_query": "Serbia media owner arrest",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Trzęsienie ziemi o magnitudzie 5.0 wstrząsa Los Angeles",
+        "category": "Katastrofy i Środowisko",
+        "region": "Ameryka Północna",
+        "summary": "Los Angeles zostało uderzone przez trzęsienie ziemi o magnitudzie 5.0, co spowodowało uszkodzenia w portach lotniczych i budynkach mieszkalnych. Władze ostrzegają przed dalszymi wstrząsami wtórnymi w południowej Kalifornii.",
+        "body": "Południowa Kalifornia doświadczyła wstrząsów sejsmicznych, gdy trzęsienie ziemi o magnitudzie 5.0 uderzyło w region Los Angeles. Siła wstrząsów była wystarczająca, aby zbić szyby w terminalu lotniska LAX oraz spowodować uszkodzenia w kilku sklepach i budynkach mieszkalnych. Choć nie odnotowano ofiar śmiertelnych, skala zniszczeń zaskoczyła nawet doświadczonych geologów, biorąc pod uwagę, że to największe trzęsienie w regionie od ponad dekady.\n\nWładze stanowe wydały ostrzeżenia, że mieszkańcy południowej Kalifornii powinni spodziewać się dalszych, choć słabszych wstrząsów wtórnych. Ekipy ratunkowe i inspektorzy budowlani pracują nad oceną stabilności infrastruktury krytycznej, w tym mostów i dróg. Mieszkańcy są zachęcani do unikania uszkodzonych budynków i śledzenia komunikatów służb ratunkowych.\n\nTo wydarzenie przypomina o stałym ryzyku sejsmicznym, z którym zmagają się miasta położone na strefach pęknięć tektonicznych. Ekspertzy wskazują, że choć magnituda 5.0 jest umiarkowana, jej skutki mogą być poważne w gęsto zaludnionych obszarach miejskich. Incydent ten może przyspieszyć dyskusje o modernizacji kodeksów budowlanych i gotowości cywilnej w Kalifornii.",
+        "image_query": "Los Angeles earthquake damage",
+        "sources": [
+          "BBC News",
+          "NPR"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Interstate_bridge_collapse%2C_1994_Northridge_Earthquake.jpg/960px-Interstate_bridge_collapse%2C_1994_Northridge_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "100. paradzie Macy's w Nowym Jorku towarzyszyły opóźnienia lotów",
+        "category": "Kultura i Transport",
+        "region": "Ameryka Północna",
+        "summary": "Stulecie parady Macy's w Nowym Jorku zbiegło się z jednym z najgęstszych dni podróży w roku, co doprowadziło do masowych opóźnień lotów. Pogoda i ogromny ruch pasażerski utrudniły komunikację w całym kraju.",
+        "body": "Nowy Jork świętował setną rocznicę słynnej parady Macy's, która przyciągnęła tłumy widzów i celebrytów. Gigantyczne balony, orkiestry marszowe i pokazy artystyczne stworzyły niezapomniane widowisko, ale jednocześnie przyczyniły się do paraliżu komunikacyjnego w mieście. Zamykanie ulic na potrzeby parady i ogromny napływ turystów obciążyły system transportowy do granic możliwości.\n\nW tym samym czasie, miliony Amerykanów wracały do domów po Święcie Dziękczynienia, co uczyniło z niedzieli jeden z najgęstszych dni w roku dla lotnisk w USA. Zła pogoda oraz nadmierna liczba pasażerów doprowadziły do masowych opóźnień i odwołań lotów, szczególnie na wschodnim wybrzeżu. Służby bezpieczeństwa TSA informowały o skanowaniu ponad trzech milionów osób w ciągu jednego dnia.\n\nZbieżność tych dwóch wydarzeń – kultowego święta i szczytu sezonu podróżniczego – pokazuje wyzwania logistyczne, z którymi mierzą się duże miasta w Stanach Zjednoczonych. Choć paradę uznano za sukces organizacyjny, chaos na lotniskach i drogach zniechęcił wielu podróżnych. Eksperci transportowi sugerują, że przyszłe wydarzenia masowe powinny być lepiej koordynowane z harmonogramami szczytów podróżniczych, aby uniknąć podobnych zakłóceń.",
+        "image_query": "Macy's parade New York",
+        "sources": [
+          "BBC News",
+          "NPR"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Macy%27s_Thanksgiving_Parade%2C_New_York_City%2C_2005_25.jpg/960px-Macy%27s_Thanksgiving_Parade%2C_New_York_City%2C_2005_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Recenzja: VisionQuest jako zakończenie trylogii WandaVision",
+        "category": "Kultura i Rozrywka",
+        "region": "Ameryka Północna",
+        "summary": "Film VisionQuest został uznany za satysfakcjonujące zakończenie trylogii WandaVision w ramach MCU. Krytycy chwalą inteligentny design produkcji, humor i świetne aktorstwo.",
+        "body": "VisionQuest, najnowszy film w uniwersum Marvela (MCU), zamyka trylogię rozpoczętą serialem WandaVision. Recenzenci zgodnie chwalą produkcję za jej zdolność do połączenia nostalgii z nowoczesnym podejściem do narracji. Film oferuje widzom emocjonalne katharsis, jednocześnie wprowadzając nowe elementy do szerszego świata Marvela.\n\nKluczowym atutem produkcji jest inteligentny design scenograficzny, który oddaje ducha lat 80. i 90., jednocześnie komentując współczesne realia. Suchy humor i charyzmatyczne występy głównej obsady sprawiają, że film jest nie tylko wizualnie atrakcyjny, ale i angażujący na poziomie emocjonalnym. To podejście odróżnia VisionQuest od wielu innych produkcji MCU, które często skupiają się wyłącznie na efektach specjalnych.\n\nDla fanów trylogii WandaVision, film stanowi logiczne i satysfakcjonujące domknięcie historii. Dla nowych widzów, jest to przystępne wprowadzenie do złożonego uniwersum. Sukces VisionQuest sugeruje, że Marvel Studios znajduje równowagę między kontynuacją istniejących wątków a tworzeniem nowych, świeżych narracji, co jest kluczowe dla utrzymania zainteresowania publiczności w dobie nasyconego rynku rozrywkowego.",
+        "image_query": "VisionQuest movie review",
+        "sources": [
+          "Ars Technica"
+        ],
+        "source_url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Brazylia broni wspólnych negocjacji handlowych na szczycie Mercosur",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydent Brazylii Luiz Inácio Lula da Silva będzie argumentować na szczycie Mercosur w Montevideo, że blok powinien negocjować wspólnie z krajami trzecimi. Stanowisko to jest odpowiedzią na indywidualne umowy handlowe Argentyny i Urugwaju.",
+        "body": "Na zbliżającym się szczycie Mercosur w Montevideo, Brazylija planuje zintensyfikować obronę idei wspólnych negocjacji handlowych. Prezydent Lula da Silva podkreśli, że siła bloku leży w jego jedności i zdolności do negocjowania jako całość, a nie jako zbiór pojedynczych państw. To stanowisko jest bezpośrednią odpowiedzią na działania Argentyny i Urugwaju, które w ostatnich miesiącach podpisały odrębne umowy handlowe z partnerami zewnętrznymi.\n\nKwestia ta staje się coraz bardziej paląca w kontekście globalnych zmian w handlu i rosnącej konkurencji ze strony Azji. Brazylijskie władze obawiają się, że indywidualne umowy mogą podważyć spójność polityki handlowej Mercosur i osłabić pozycję negocjacyjną całego bloku. Eksperci ekonomiczni wskazują, że wspólna strategia pozwala na lepsze wykorzystanie skali rynków południowoamerykańskich.\n\nDyskusja ta ma również wymiar polityczny, ponieważ różne kraje członkowskie Mercosur mają odmienną agendę gospodarczą i polityczną. Brazylija, jako największa gospodarka bloku, dąży do utrzymania status quo, podczas gdy mniejsze kraje szukają szybszych rozwiązań dla swoich specyficznych problemów. Wynik szczytu w Montevideo może zdefiniować przyszłość integracji gospodarczej w Ameryce Południowej na lata.",
+        "image_query": "Mercosur summit Montevideo",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Cumbre_Social_del_Mercosur-nov_2026-Montevideo_01.jpg/960px-Cumbre_Social_del_Mercosur-nov_2026-Montevideo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Kostaryka zabrania wjazdu specjalnej sprawozdawczyni ONZ",
+        "category": "Dyplomacja i Prawa Człowieka",
+        "region": "Ameryka Południowa",
+        "summary": "Kostaryka uniemożliwiła wjazd do kraju Francesca Albanese, specjalnej sprawozdawczyni ONZ, która miała odebrać honorowy doktorat. Decyzja ta wywołała kontrowersje ze względu na jej krytyczną postawę wobec działań Izraela w Gazie.",
+        "body": "Kostaryka zablokowała wjazd do kraju Francesca Albanese, specjalnej sprawozdawczyni ONZ ds. praw człowieka, która miała zostać uhonorowana honorowym doktoratem przez lokalny uniwersytet. Decyzja została podjęta na lotnisku, co wywołało oburzenie wśród obrońców praw człowieka i dyplomatów. Rząd Kostaryki nie podał oficjalnych powodów, ale media wskazują na napięcia dyplomatyczne związane z jej publicznymi wypowiedziami.\n\nAlbanese jest znana z bezkompromisowej krytyki działań Izraela w Strefie Gazy, co uczyniło ją postacią kontrowersyjną na arenie międzynarodowej. Jej obecność w Kostaryce, kraju o silnych tradycjach dyplomatycznych i poszanowania dla prawa międzynarodowego, byłaby ważnym sygnałem. Zablokowanie jej wjazdu może być interpretowane jako próba uniknięcia politycznego sporu lub pod wpływem zewnętrznych nacisków.\n\nIncident ten rzuca cień na wizerunek Kostaryki jako kraju promującego demokrację i prawa człowieka. Organizacje pozarządowe domagają się wyjaśnień od rządu i apelują o szacunek dla niezależności instytucji międzynarodowych. Sprawa ta może mieć dalsze konsekwencje dla relacji dyplomatycznych Kostaryki z innymi państwami oraz jej pozycji w ramach Organizacji Narodów Zjednoczonych.",
+        "image_query": "Costa Rica UN rapporteur",
+        "sources": [
+          "BBC News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Brazylia odpowiada na oskarżenia Francji o 'dopingowane' mięso",
+        "category": "Gospodarka i Handel",
+        "region": "Ameryka Południowa",
+        "summary": "Brazylia stanowczo zaprzecza oskarżeniom prezydenta Francji Emmanuela Macrona o stosowanie dopingu w hodowli bydła. Kontrowersje nasiliły się po zakazie importu brazylijskiego mięsa przez UE.",
+        "body": "Prezydent Francji Emmanuel Macron ponownie podjął temat brazylijskiej hodowli bydła, nazywając jej produkty 'dopingowanymi' podczas spotkania z francuskimi rolnikami. Wywołane tym słowa wywołały ostrą reakcję z Brazylii, która oskarżyła Paryż o protekcjonizm i brak szacunku dla standardów jakościowych. Brazylijskie ministerstwo rolnictwa podkreśliło, że ich produkty spełniają wszelkie normy bezpieczeństwa żywności.\n\nKontrowersja ta następuje w kontekście niedawnego zakazu importu brazylijskiego mięsa i drobiu przez Unię Europejską, co poważnie uderzyło w brazylijski eksport. Brazylijskie władze twierdzą, że decyzja UE nie ma oparcia w naukowych dowodach, a jest motywowana politycznie. Sprawa ta stała się symbolem szerszych napięć handlowych między Ameryką Południową a Europą.\n\nDyskusja o 'dopingowanym' mięsie ma również wymiar kulturowy i ekonomiczny, dotykając kwestii zrównoważonego rozwoju i praw zwierząt. Brazylijska branża mięsna, będąca jednym z największych eksporterów na świecie, czuje się niesłusznie atakowana. Przyszłość relacji handlowych między Brazylią a UE będzie zależeć od tego, czy uda się znaleźć kompromis, który uwzględni obawy obu stron bez eskalacji sporu.",
+        "image_query": "Brazil meat export France",
+        "sources": [
+          "BBC News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Exports_of_farm_and_forest_products%2C_1902-1904%2C_by_countries_to_which_consigned_%281905%29_%2814803137003%29.jpg/960px-Exports_of_farm_and_forest_products%2C_1902-1904%2C_by_countries_to_which_consigned_%281905%29_%2814803137003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Wizyta Kim Dzong Una w Chinach umacnia sojusz północnokoreańsko-chiński",
+        "category": "Dyplomacja",
+        "region": "Azja",
+        "summary": "Kim Dzong Un odwiedzi Chiny, co będzie jego drugim spotkaniem z Xi Jinpingiem w tym roku. Wizyta ma na celu wzmocnienie strategicznego partnerstwa między Pjongjangu a Pekinem.",
+        "body": "Kim Dzong Un, przywódca Korei Północnej, zapowiedział wizytę w Chinach, co stanowi istotny sygnał polityczny w regionie Azji Wschodniej. Będzie to jego drugie spotkanie z prezydentem Xi Jinpingiem w ciągu ostatnich miesięcy, po wizycie Xi w Pjongjangu w czerwcu. Częstotliwość tych spotkań wskazuje na rosnącą bliskość i strategiczne znaczenie sojuszu między oboma państwami.\n\nWizyta ta ma na celu omówienie wspólnych wyzwań, w tym reakcji na sankcje międzynarodowe i rozwoju programów zbrojeniowych. Chiny, jako główny partner gospodarczy Korei Północnej, odgrywają kluczową rolę w stabilizacji reżimu Kim Dzong Una. Z kolei Pjongjang oferuje Pekinowi strategiczną głębię i wsparcie w konfrontacji z USA i ich sojusznikami w regionie.\n\nAnalitycy uważają, że ta wizyta może mieć dalsze konsekwencje dla bezpieczeństwa w Azji Pacyfiku. Wzmocnienie sojuszu północnokoreańsko-chińskiego może skomplikować dyplomację regionalną i wpłynąć na działania Japonii, Korei Południowej oraz Stanów Zjednoczonych. Obserwatorzy będą śledzić, jakie konkretne ustalenia zostaną ogłoszone po spotkaniu, zwłaszcza w kwestii kontroli zbrojeń i handlu.",
+        "image_query": "Kim Jong Un China visit",
+        "sources": [
+          "BBC News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg/960px-Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Pakistan potwierdza rozmieszczenie wojsk w Arabii Saudyjskiej",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Pakistan potwierdził rozmieszczenie swoich wojsk w Arabii Saudyjskiej w ramach sojuszu obronnego 'Mecca Defense Alliance'. Jest to pierwsze takie znane rozmieszczenie w ramach tego porozumienia.",
+        "body": "Pakistan oficjalnie potwierdził rozmieszczenie swoich sił zbrojnych w Arabii Saudyjskiej, co stanowi historyczny krok w ramach sojuszu obronnego 'Mecca Defense Alliance'. Porozumienie obejmuje również Turcję i ma na celu ochronę państw członkowskich przed atakami, w tym ze strony Huti. To pierwsze znane wdrożenie wojskowe w ramach tego sojuszu, co sygnalizuje jego przejście z fazy teoretycznej do praktycznej.\n\nRozmieszczenie pakistańskich wojsk jest odpowiedzią na rosnące napięcia na Bliskim Wschodzie i ataki Huti na cele w regionie. Pakistan, jako kraj o silnej armii i doświadczeniu w operacjach specjalnych, odgrywa kluczową rolę w zabezpieczaniu interesów swoich sojuszników. Decyzja ta podkreśla rosnącą rolę Pakistanu w geopolityce Bliskiego Wschodu.\n\nEksperci bezpieczeństwa wskazują, że ten ruch może zmienić równowagę sił w regionie i wpłynąć na działania innych mocarstw, w tym Iranu i Stanów Zjednoczonych. Sojusz 'Mecca Defense Alliance' staje się coraz bardziej realnym aktemorem na scenie międzynarodowej, co wymaga od innych państw przemyślanej strategii dyplomatycznej i militarnej. Przyszłość tego sojuszu będzie zależeć od jego skuteczności w zapobieganiu eskalacji konfliktów.",
+        "image_query": "Pakistan Saudi Arabia troops",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Idi_Amin_caricature1.tif/lossy-page1-960px-Idi_Amin_caricature1.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Indie i Dania podpisują pięcioletni plan działania",
+        "category": "Dyplomacja i Handel",
+        "region": "Azja",
+        "summary": "Indie i Dania przyjęły pięcioletni plan działania mający na celu wzmocnienie ich zielonego partnerstwa strategicznego. Współpraca obejmuje energię odnawialną, technologie i handel.",
+        "body": "Indie i Dania oficjalnie przyjęły pięcioletni plan działania, który ma na celu pogłębienie ich 'zielonego partnerstwa strategicznego'. Plan obejmuje szeroki zakres dziedzin, w tym energię wiatrową, wodór zielony, cyfrowe technologie i zrównoważony rozwój. To porozumienie odzwierciedla rosnące znaczenie współpracy między Azją a Europą w kontekście globalnej transformacji energetycznej.\n\nDania, będąca światowym liderem w technologii wiatrowej, widzi w Indiach ogromny rynek dla swoich innowacji. Z kolei Indie, dążąc do dywersyfikacji swoich źródeł energii i redukcji emisji, szukają partnerów technologicznych, którzy mogą pomóc im osiągnąć cele klimatyczne. Współpraca ta ma również wymiar gospodarczy, z potencjałem na zwiększenie wymiany handlowej i inwestycji.\n\nPlan działania jest częścią szerszej strategii obu krajów na rzecz budowania silniejszych więzi politycznych i gospodarczych. W obliczu globalnych wyzwań klimatycznych, partnerstwo indyjsko-duńskie może stać się modelem dla innych krajów rozwijających się i rozwiniętych. Sukces tego planu będzie zależeć od skutecznej implementacji i zaangażowania obu stron w długoterminową współpracę.",
+        "image_query": "India Denmark green partnership",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Tunisijskie protesty w Sfax przeciwko kosztom życia",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "Setki Tunezyjczyków demonstrowały w Sfax, protestując przeciwko rosnącym kosztom życia i ograniczaniu wolności obywatelskich. Protesty są częścią szerszego niezadowolenia społecznego w kraju.",
+        "body": "W mieście Sfax, na wschodzie Tunezji, setki mieszkańców wyszły na ulice, aby wyrazić swój sprzeciw wobec rosnących kosztów życia i erozji wolności obywatelskich. Demonstranci skandowali hasła przeciwko rządowi, domagając się reform gospodarczych i politycznych. Protesty te są kontynuacją szerszego ruchu społecznego, który narodził się po rewolucji arabskiej, ale który w ostatnich latach stracił na sile.\n\nRosnące ceny żywności i energii, połączone z wysokim bezrobociem, szczególnie wśród młodych ludzi, stanowią główne przyczyny niezadowolenia. Rząd Tunezji, pod presją Międzynarodowego Funduszu Walutowego, wprowadza polityki oszczędnościowe, które uderzają w najsłabsze warstwy społeczeństwa. Ograniczenia wolności słowa i zgromadzeń dodatkowo podsycają napięcia.\n\nObserwatorzy uważają, że te protesty mogą stać się katalizatorem dla szerszych zmian politycznych w Tunezji. Kluczowe będzie to, jak rząd zareaguje na żądania demonstrantów – czy wybierze dialog, czy siłowe tłumienie. Przyszłość stabilności politycznej w Tunezji zależy od zdolności władz do rozwiązania głębokich problemów gospodarczych i społecznych, które leżą u podstaw tych protestów.",
+        "image_query": "Tunisia Sfax protests",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/11/30/hundreds-of-tunisians-rally-in-sfax-over-cost-of-living-shrinking-freedoms/",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Moi_Makni_Abdelaziz_le_directeur_%C3%A0_droite_de_l%27ouvrier_Abidi_Ghayth_de_notre_%C3%A9cole_pr%C3%A9paratoire_Awabed_%C3%A0_Sfax_en_Tunisie_celui_qui_porte_le_drapeau_tunisien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-22"
+      },
+      {
+        "title": "Kenia: Młody polityk zyskuje popularność przed wyborami prezydenckimi",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "44-letni kenijski polityk zyskuje młodych wyborców dzięki ostrej krytyce prezydenta Williama Ruto. Jego rosnąca popularność może wpłynąć na przyszłe wybory prezydenckie w Kenii.",
+        "body": "W Kenii rośnie popularność 44-letniego polityka, który zyskał uznanie wśród młodych wyborców dzięki swojej bezkompromisowej krytyce prezydenta Williama Ruto. Jego retoryka, łącząca nowoczesne wartości z tradycyjnymi problemami kraju, przyciąga uwagę mediów i społeczeństwa. Ten polityk staje się coraz bardziej widoczną postacią na scenie politycznej Kenii.\n\nMłodzi Kenijczycy, stanowiący większość społeczeństwa, są coraz bardziej niezadowoleni z braku perspektyw ekonomicznych i korupcji. Nowy polityk oferuje im alternatywę, obiecując reformy i większą transparentność. Jego kampania opiera się na mediach społecznościowych i bezpośrednim kontakcie z wyborcami, co odróżnia go od tradycyjnych liderów politycznych.\n\nEksperci polityczni uważają, że rosnąca popularność tego polityka może zmienić dynamikę przyszłych wyborów prezydenckich w Kenii. Jego sukces zależy od zdolności do przekształcenia poparcia w realną bazę wyborczą i zbudowania silnej partii politycznej. W obliczu rosnących napięć społecznych, jego rola może być kluczowa dla stabilności politycznej kraju.",
+        "image_query": "Kenya political star",
+        "sources": [
+          "BBC News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Communist_Party_of_Kenya_Flag.png/960px-Communist_Party_of_Kenya_Flag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Zwycięstwo prawicowych w Hiszpanii – koalicja PP i Vox zdobywa wi",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Korea Północna odkrywa boom barbecue – znak rosnącej klasy konsum",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Szwajcaria liberalizuje zasady eksportu broni",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Opóźnienia lotów w USA – najgęstszy dzień podróży w roku",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Pakistański astronaut wraca z chińskiej stacji kosmicznej",
+      "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Monochrome Watches: Najbardziej ekstremalne zegarki nurkowe – przegląd pięciu modeli",
+      "url": "https://monochrome-watches.com/buying-guide-ultra-deep-dive-watches-oris-montblanc-delma-omega-rolex-specs-review-price/"
+    },
+    {
+      "title": "ScienceDaily: LSD i psylocybina wywierają odmienne efekty na mózg",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "title": "BBC Asia: Jensen Huang z Nvidia odpowiada przed amerykańskim Kongresem",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "International Railway Journal: Wznowienie połączeń kolejowych chińsko-rosyjskich po sześciu lata",
+      "url": "https://www.railjournal.com/regions/asia/china-russia-passenger-services-resume/"
+    },
+    {
+      "title": "France 24: Estonia zamyka granicę z Rosją po wykryciu spisku sabotażowego",
+      "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+    },
+    {
+      "title": "Deutsche Welle: Ukraińska ekspertura w zakresie dronów zmienia europejską branżę ",
+      "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Aresztowanie właściciela Informer TV w Serbii i kwestie wolności ",
+      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC News: Trzęsienie ziemi o magnitudzie 5.0 wstrząsa Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC News: 100. paradzie Macy's w Nowym Jorku towarzyszyły opóźnienia lotów",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ars Technica: Recenzja: VisionQuest jako zakończenie trylogii WandaVision",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+    },
+    {
+      "title": "MercoPress: Brazylia broni wspólnych negocjacji handlowych na szczycie Mercos",
+      "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC News: Kostaryka zabrania wjazdu specjalnej sprawozdawczyni ONZ",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC News: Brazylia odpowiada na oskarżenia Francji o 'dopingowane' mięso",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC News: Wizyta Kim Dzong Una w Chinach umacnia sojusz północnokoreańsko-c",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Pakistan potwierdza rozmieszczenie wojsk w Arabii Saudyjskiej",
+      "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Indie i Dania podpisują pięcioletni plan działania",
+      "url": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Africanews: Tunisijskie protesty w Sfax przeciwko kosztom życia",
+      "url": "http://www.africanews.com/2026/11/30/hundreds-of-tunisians-rally-in-sfax-over-cost-of-living-shrinking-freedoms/"
+    },
+    {
+      "title": "BBC News: Kenia: Młody polityk zyskuje popularność przed wyborami prezydenc",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "issue_number": 7
+}
