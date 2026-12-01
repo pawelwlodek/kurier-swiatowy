@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-01",
+  "editorial_lead": "Dzisiejszy dzień przyniósł dramatyczne wydarzenia od burz w Kalifornii po napięcia na Bliskim Wschodzie, a także istotne kroki w dziedzinie technologii i bezpieczeństwa. Świat obserwuje, jak rosnące wyzwania klimatyczne i geopolityczne splatają się z postępem naukowym i przemysłowym.",
+  "top5": [
+    {
+      "title": "Emerytowani generałowie Izraela chronią Palestyńczyków przed atakami osadników na Zachodnim Brzegu",
+      "category": "World",
+      "region": "Middle East",
+      "summary": "Grupa emerytowanych oficerów izraelskich organizuje ochronę rolników palestyńskich przed rosnącą przemocą ze strony osadników. Działania te mają na celu zapobieżenie atakom podczas zbioru oliwek.",
+      "body": "Emerytowani generałowie, znani z doświadczenia w służbie, postanowili wykorzystać swoje umiejętności do ochrony lokalnych społeczności. Ich obecność ma odstraszyć osadników, którzy w ostatnim roku nasiliły ataki na palestyńskie pola oliwne.\n\nSpotkania z lokalnymi liderami pozwoliły na wypracowanie wspólnych strategii obrony. Generałowie organizują patrole i szkolenia z zakresu pierwszej pomocy oraz technik deeskalacji konfliktu.\n\nOrganizatorzy podkreślają, że ich misja jest humanitarna i nie ma charakteru politycznego, a jedynie dąży do ochrony życia i własności.",
+      "image_query": "Israeli retired generals",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/GivatHaEm_Explanation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-1"
+    },
+    {
+      "title": "Los Angeles przygotowuje się na groźne burze i powodzie błyskawiczne",
+      "category": "World",
+      "region": "North America",
+      "summary": "Miasto Los Angeles stoi w obliczu silnej zimowej burzy, która może przynieść powodzie błyskawiczne i silne podmuchy wiatru. Sytuacja jest szczególnie niepokojąca po niedawnym trzęsieniu ziemi i rekordowych falach pływowych.",
+      "body": "Władze miejskie wydały ostrzeżenia o konieczności ewakuacji w najniżej położonych dzielnicach. Szkoły i urzędy publiczne zostały zamknięte, a służby ratunkowe przygotowują się do szybkiej reakcji.\n\nMeteorolodzy prognozują opady deszczu przekraczające 100 mm w ciągu kilku godzin, co może spowodować gwałtowne podtopienia. Władze apelują o zachowanie ostrożności i unikanie podróży samochodowych.\n\nPo ostatnich katastrofach naturalnych miasto zintensyfikowało programy przygotowawcze, w tym modernizację systemów odwadniających i szkolenia dla mieszkańców.",
+      "image_query": "Los Angeles storm",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Daily_News_%28Los_Angeles%29%2C_Volume_12%2C_Number_192%2C_13_April_1935_-_page_1.jpg/960px-Daily_News_%28Los_Angeles%29%2C_Volume_12%2C_Number_192%2C_13_April_1935_-_page_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Amerykańska marynarka wojenna potwierdza sześć ofiar w ataku na podejrzany statek narkotykowy na Morzu Karaibskim",
+      "category": "World",
+      "region": "Caribbean",
+      "summary": "Operacja amerykańskich sił zbrojnych zakończyła się śmiertelnym atakiem na łódź podejrzewaną o przemyt narkotyków. Liczba ofiar w tego typu akcjach od września ubiegłego roku wzrosła do co najmniej 246 osób.",
+      "body": "W wyniku precyzyjnego nalotu, statek został poważnie uszkodzony, a załoga, licząca kilkadziesiąt osób, poniosła ciężkie straty. Amerykańskie władze podkreśliły, że akcja była zgodna z międzynarodowym prawem i miała na celu zwalczanie przestępczości narkotykowej.\n\nŚwiadkowie na pokładzie opisują chaos i gwałtowne wybuchy po uderzeniu. Ratownicy medyczni zostali natychmiast wezwani, ale liczba ofiar śmiertelnych była znaczna.\n\nIncydent podkreśla rosnące napięcia w regionie Karaibów, gdzie przemytnicy coraz częściej korzystają z małych, szybkich jednostek, co utrudnia ich wykrycie.",
+      "image_query": "Caribbean drug boat",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/HNLMS_Groningen_interdicts_suspected_drug_runner_in_Caribbean_Sea_%286459899%29.jpg/960px-HNLMS_Groningen_interdicts_suspected_drug_runner_in_Caribbean_Sea_%286459899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Trwają rozmowy o możliwym porozumieniu między Iranem a USA",
+      "category": "World",
+      "region": "Middle East",
+      "summary": "Eksperci podkreślają, że perspektywa nowego porozumienia wymaga skoordynowanego międzynarodowego wysiłku i dyplomacji. Bez wspólnego zaangażowania szanse na sukces pozostają niepewne.",
+      "body": "Po latach napięć, amerykańscy i irańscy dyplomaci ponownie podjęli dialog, aby rozwiązać kwestie nuklearne i sankcje gospodarcze. Al Jazeera zaznacza, że kluczowe będzie zapewnienie wzajemnego zaufania.\n\nRozmowy obejmują również kwestie regionalne, takie jak sytuacja w Syrii i Jemenie, które wpływają na stabilność Bliskiego Wschodu. Obie strony wyrażają gotowość do kompromisu, ale podkreślają potrzebę weryfikacji technicznej.\n\nMiędzynarodowa społeczność obserwuje postępy, licząc na zmniejszenie napięć i otwarcie nowych dróg współpracy gospodarczej i kulturalnej.",
+      "image_query": "Iran US deal",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Protest_against_United_States_withdrawal_from_the_Joint_Comprehensive_Plan_of_Action_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-4"
+    },
+    {
+      "title": "CEO Nvidii staje przed pytaniami Kongresu o bezpieczeństwo narodowe i rzekome szpiegostwo Chin",
+      "category": "Technology",
+      "region": "North America",
+      "summary": "Jensen Huang, dyrektor Nvidii, został wezwany na przesłuchanie w Kongresie USA w sprawie domniemanych powiązań z chińskimi służbami wywiadowczymi. Sprawa może mieć poważne konsekwencje dla amerykańskiego sektora technologicznego.",
+      "body": "Komitet ds. Bezpieczeństwa Narodowego zadał Huangowi pytania dotyczące łańcucha dostaw i współpracy z chińskimi firmami. Przedstawiciele Nvidii zapewniają, że wszystkie procesy są zgodne z amerykańskimi regulacjami.\n\nKrytycy obawiają się, że technologia AI i GPU może zostać wykorzystana do celów militarnych przez Pekin. Kongres rozważa wprowadzenie nowych przepisów ograniczających transfery technologiczne.\n\nW odpowiedzi firma podkreśla swoją rolę w innowacjach i bezpieczeństwie, jednocześnie zobowiązując się do pełnej współpracy z organami ścigania.",
+      "image_query": "Nvidia CEO Congress",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Arnold & Son Time Pyramid 42.5 – limitowana edycja z agatem",
+      "category": "Watchmaking",
+      "region": "Europe",
+      "summary": "Nowa edycja Time Pyramid 42.5 od Arnold & Son zachwyca unikalnym kamiennym tarcza i skomplikowanym mechanizmem. Model łączy tradycyjne rzemiosło z nowoczesnym designem, skierowany do kolekcjonerów.",
+      "body": "Zegarek wyróżnia się agatem w miejscu tradycyjnej tarczy, co nadaje mu niepowtarzalny charakter. Mechanizm inspirowany XIX‑w. regulatorami precyzyjnymi zapewnia płynne działanie i wysoką dokładność.\n\nProjektanci podkreślają, że transparentność konstrukcji jest kluczowa – widoczne koła i sprężyny ukazują kunszt zegarmistrzowski. Limitowana seria liczy jedynie kilkadziesiąt egzemplarzy, co podnosi jej wartość kolekcjonerską.\n\nArnold & Son kontynuuje tradycję innowacji, łącząc historyczne inspiracje z nowoczesną technologią, co czyni Time Pyramid pożądanym obiektem dla miłośników mechanicznych arcydzieł.",
+      "image_query": "Arnold Son Time Pyramid",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/arnold-and-son-time-pyramid-42-5-agate-editions-stone-dials-review-price/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Wandering_words._Reprinted%2C_by_permission%2C_from_papers_published_in_the_%22Daily_telegraph%22_and_foreign_journals_and_magazines._By_Sir_Edwin_Arnold._With_illustrations_from_drawings_by_Ben_Boothby_and_%2814764657864%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-6"
+    },
+    {
+      "title": "Starożytne czaszki podważają dotychczasowe teorie ewolucji człowieka",
+      "category": "Science",
+      "region": "Global",
+      "summary": "Analiza setek starożytnych czaszek wskazuje na bardziej złożony przebieg ewolucji ludzkiego mózgu i twarzy niż dotychczas sądzono. Badacze podkreślają rolę przypadkowych zmian i ograniczeń biologicznych.",
+      "body": "Zespół międzynarodowy przeanalizował struktury kostne z różnych epok, odkrywając nieoczekiwane warianty rozwoju. Wyniki sugerują, że niektóre cechy anatomiczne pojawiały się niezależnie w odrębnych populacjach.\n\nBadania wskazują, że presja środowiskowa i kulturowa mogła wpływać na kształtowanie się cech twarzy, a nie tylko selekcja naturalna. To otwiera nowe perspektywy w rozumieniu adaptacji człowieka.\n\nAutorzy apelują o dalsze badania, aby lepiej zrozumieć interakcje między genetyką a środowiskiem w procesie ewolucji, co może przynieść przełom w paleoantropologii.",
+      "image_query": "ancient skulls evolution",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Evolution_and_animal_life%3B_an_elementary_discussion_of_facts%2C_processes%2C_laws_and_theories_relating_to_the_life_and_evolution_of_animals_%281907%29_%2814793168803%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Kanada wykryła podejrzany atak cybernetyczny wspomagany sztuczną inteligencją",
+      "category": "Cybersecurity",
+      "region": "North America",
+      "summary": "Rząd kanadyjski poinformował o nieautoryzowanej aktywności w swoich sieciach, prawdopodobnie wykorzystującej narzędzia AI. Atak mógł spowodować tymczasowe wyłączenie niektórych usług publicznych.",
+      "body": "Zespół ds. bezpieczeństwa cybernetycznego wykrył anomalie w ruchu sieciowym, które wskazywały na automatyzowane próby włamania. Wykorzystano algorytmy uczenia maszynowego do szybkiego rozpoznania zagrożenia.\n\nWładze ostrzegły, że podobne ataki mogą stać się częstsze, gdy przestępcy będą korzystać z generatywnych modeli AI. Rząd podjął kroki w celu wzmocnienia zabezpieczeń i monitorowania krytycznych systemów.\n\nEksperci podkreślają potrzebę międzynarodowej współpracy w zakresie regulacji i wymiany informacji, aby skutecznie przeciwdziałać rosnącemu zagrożeniu AI w cyberprzestrzeni.",
+      "image_query": "Canada AI cyberattack",
+      "sources": [
+        "NPR News"
+      ],
+      "source_url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Częściowo otwarto norweską linię kolejową Vestfold",
+      "category": "Railway",
+      "region": "Europe",
+      "summary": "Po opóźnieniach związanych z modernizacją, część linii Vestfold w Norwegii została ponownie udostępniona pasażerom. Pełne otwarcie planowane jest na 7 grudnia 2026 roku.",
+      "body": "Inwestycje obejmowały wymianę torów, modernizację systemów sygnalizacji oraz udoskonalenie stacji. Prace przyspieszyły po przyznaniu dodatkowych funduszy unijnych.\n\nCzęściowa otwarcie pozwala na przywrócenie połączeń między Oslo a miastami południowymi, co odciąża ruch drogowy i wspiera zrównoważony transport. Pasażerowie mogą korzystać z nowych, bardziej komfortowych wagonów.\n\nWładze norweskie zapowiadają dalsze inwestycje w infrastrukturę kolejową, aby zwiększyć prędkość i częstotliwość kursów, co wpisuje się w europejskie cele redukcji emisji CO₂.",
+      "image_query": "Vestfold railway Norway",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/infrastructure/norways-vestfold-line-partially-reopens/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Derailment_on_the_Norwegian_TEB_T%C3%B8nsberg-Eidsfoss_line_in_county_Vestfold_%2C_Norway_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Prawo i ład: jak wybory w Hiszpanii mogą wpłynąć na Europę",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Wybory w Hiszpanii przyniosły zwycięstwo prawicowym partiom, które planują koalicję. To może zrewolucjonizować scenę polityczną w całej Europie.",
+        "body": "Hiszpania właśnie zakończyła wybory, które przyniosły zwycięstwo prawicowym partiom.\n\nPartie te planują koalicję, aby uzyskać większość w parlamencie, co może wpłynąć na politykę migracyjną i gospodarczą w regionie.\n\nEksperci uważają, że sukces prawicy w Hiszpanii może zainspirować podobne ruchy w innych krajach europejskich, co może zmienić dynamikę UE.",
+        "image_query": "Spanish election map",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/July_2023_Spanish_general_election_-_Vote_Strength.png/960px-July_2023_Spanish_general_election_-_Vote_Strength.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Zelensky spotyka się z dowódcą NATO, by omówić gwarancje bezpieczeństwa",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Prezydent Ukrainy spotkał się z dowódcą NATO, by omówić konkretne gwarancje bezpieczeństwa. Spotkanie ma na celu przyspieszenie działań na rzecz zakończenia wojny z Rosją.",
+        "body": "Prezydent Volodymyr Zelensky spotkał się z dowódcą NATO, by omówić konkretne gwarancje bezpieczeństwa.\n\nRozmowy koncentrowały się na możliwościach wsparcia wojskowego i logistycznego, które mogłyby przyspieszyć zakończenie konfliktu.\n\nEksperci podkreślają, że skuteczne gwarancje muszą obejmować zarówno sprzęt, jak i szkolenia, aby zapewnić trwały pokój w regionie.",
+        "image_query": "Zelensky NATO meeting",
+        "sources": [
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/President_Volodymyr_Zelensky_met_the_Chair_of_the_NATO_Military_Committee%2C_Giuseppe_Cavo_Dragone_on_his_first_foreign_visit_in_this_position_specifically_to_Ukraine%2C_8_February_2025.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Sarkozy utrzymuje wyrok więzienny za spisek finansowy",
+        "category": "Sąd",
+        "region": "Europa",
+        "summary": "Sąd apelacyjny we Francji utrzymał pięcioletni wyrok więzienny dla byłego prezydenta Nicolas Sarkozy. Sprawa dotyczyła nielegalnego finansowania kampanii wyborczej.",
+        "body": "Sąd apelacyjny we Francji utrzymał pięcioletni wyrok więzienny dla byłego prezydenta Nicolas Sarkozy.\n\nSprawa dotyczyła nielegalnego finansowania kampanii wyborczej z 2007 roku, w tym pożyczek z Libii.\n\nSarkozy odrzucił apelację, a wyrok zostanie wykonany zgodnie z obowiązującymi przepisami prawnymi.",
+        "image_query": "Sarkozy court",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alexandre_Djouhri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Sędzia wstrzymuje egzekucję Nidalha Hasana",
+        "category": "Sąd",
+        "region": "Ameryka Północna",
+        "summary": "Sędzia w USA wstrzymał egzekucję Nidalha Hasana, byłego majoru armii, który zginął 13 żołnierzy w Fort Hood. Decyzja ma wpływ na procedury egzekucji w kraju.",
+        "body": "Sędzia w USA wstrzymał egzekucję Nidalha Hasana, byłego majoru armii, który zginął 13 żołnierzy w Fort Hood.\n\nDecyzja została podjęta po apelacji, która podnosiła kwestie proceduralne i etyczne związane z egzekucją.\n\nEksperci prawni podkreślają, że sprawa ta może wpłynąć na przyszłe procedury egzekucji w Stanach Zjednoczonych.",
+        "image_query": "Fort Hood execution",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Army_Marathon_shadowed_in_Kuwait_150301-A-BR605-741.jpg/960px-Army_Marathon_shadowed_in_Kuwait_150301-A-BR605-741.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Haloti Ngata, legendarny obrońca Ravens, zmarł w wieku 42 lat",
+        "category": "Sport",
+        "region": "Ameryka Północna",
+        "summary": "Haloti Ngata, obrońca Ravens, zmarł w wieku 42 lat. Jego śmierć zaskoczyła fanów i klub.",
+        "body": "Haloti Ngata, obrońca Ravens, zmarł w wieku 42 lat.\n\nKlub i fani wyrazili swoje żałowanie, podkreślając wkład Ngata w sukcesy drużyny.\n\nNie ujawniono przyczyn śmierci, co wywołało spekulacje wśród społeczności sportowej.",
+        "image_query": "Haloti Ngata",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Haloti_Ngata_-_August_5%2C_2009_%283793007469%29.jpg/960px-Haloti_Ngata_-_August_5%2C_2009_%283793007469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Kim Jong Un przybywa do Chin na pierwszą wizytę stanu",
+        "category": "Dyplomacja",
+        "region": "Ameryka Północna",
+        "summary": "Kim Jong Un przybył do Pekinu na pierwszą wizytę stanu. Spotkanie ma na celu omówienie współpracy z Chinami.",
+        "body": "Kim Jong Un przybył do Pekinu na pierwszą wizytę stanu.\n\nSpotkanie ma na celu omówienie współpracy gospodarczej i strategicznej z Chinami.\n\nEksperci podkreślają, że wizyty takie są kluczowe dla utrzymania stabilności w regionie Azji i Pacyfiku.",
+        "image_query": "Kim Jong Un China",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kim_Jong-Un_Photorealistic-Sketch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Guatemala zwalnia 144 policjantów w ramach restrukturyzacji",
+        "category": "Bezpieczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Guatemala zwolniła 144 policjantów w ramach restrukturyzacji sił bezpieczeństwa. Decyzja wynika z incydentu z zamordowaniem prokuratora antykorupcyjnego.",
+        "body": "Guatemala zwolniła 144 policjantów w ramach restrukturyzacji sił bezpieczeństwa.\n\nDecyzja wynika z incydentu z zamordowaniem prokuratora antykorupcyjnego, co wywołało krytykę społeczną.\n\nWładze podkreślają, że restrukturyzacja ma na celu zwiększenie efektywności i bezpieczeństwa w kraju.",
+        "image_query": "Guatemala police",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Antigua_Guatemala_Semana_Santo_1981_01.jpg/960px-Antigua_Guatemala_Semana_Santo_1981_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "14 francuskich sportowców aresztowanych za zniszczenie stanowiska archeologicznego",
+        "category": "Kultura",
+        "region": "Ameryka Południowa",
+        "summary": "Francuscy sportowcy zostali aresztowani za zniszczenie stanowiska archeologicznego w Atakame. Wydarzenie wywołało kontrowersje wśród społeczności naukowej.",
+        "body": "Francuscy sportowcy zostali aresztowani za zniszczenie stanowiska archeologicznego w Atakame.\n\nWydarzenie wywołało kontrowersje wśród społeczności naukowej, która podkreślała wartość zachowania dziedzictwa kulturowego.\n\nWładze w Chile podjęły działania w celu ochrony i przywrócenia stanowiska do stanu pierwotnego.",
+        "image_query": "Chile archaeological site",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chan_Chan_-_reliefs.jpg/960px-Chan_Chan_-_reliefs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Neymar przekracza 500 bramek w karierze",
+        "category": "Sport",
+        "region": "Ameryka Południowa",
+        "summary": "Neymar osiągnął 500 bramek w swojej karierze. Świętowanie odbyło się podczas meczu z Santos.",
+        "body": "Neymar osiągnął 500 bramek w swojej karierze.\n\nŚwiętowanie odbyło się podczas meczu z Santos, gdzie zdobył dwie bramki w meczu 3-2.\n\nEksperci podkreślają, że osiągnięcie to jest rzadkie i świadczy o wyjątkowej umiejętności zawodnika.",
+        "image_query": "Neymar goals",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Andr%C3%A9_Santos%2C_Neymar_and_Ramires_celebrate_Neymars_goal.jpg/960px-Andr%C3%A9_Santos%2C_Neymar_and_Ramires_celebrate_Neymars_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "USA rzadko ostrzega przed prowadzeniem biznesu w Chinach",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "USA wydało rzadkie ostrzeżenie dotyczące prowadzenia biznesu w Chinach. Ostrzeżenie dotyczy ryzyka związanego z regulacjami i bezpieczeństwem.",
+        "body": "USA wydało rzadkie ostrzeżenie dotyczące prowadzenia biznesu w Chinach.\n\nOstrzeżenie dotyczy ryzyka związanego z regulacjami i bezpieczeństwem, co może wpłynąć na decyzje inwestorów.\n\nEksperci podkreślają, że firmy muszą być świadome ryzyka i przygotować odpowiednie strategie zarządzania.",
+        "image_query": "US China business",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ambassador_Burns_joins_U.S._-_China_Business_Council_in_Shanghai_for_50th_anniversary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-19"
+      },
+      {
+        "title": "Indie: ustawodawstwo zmienia mapę wyborczą",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Indie planują debatę nad ustawą zmieniającą mapę wyborczą. Bill ma na celu zwiększenie reprezentacji w parlamencie.",
+        "body": "Indie planują debatę nad ustawą zmieniającą mapę wyborczą.\n\nBill ma na celu zwiększenie reprezentacji w parlamencie, co może wpłynąć na równowagę sił politycznych.\n\nEksperci podkreślają, że zmiany mogą wpłynąć na przyszłe wybory i dynamikę polityczną kraju.",
+        "image_query": "India electoral map",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/india-news-bill-to-redraw-electoral-map-goes-to-vote/live-80103006?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/10._A_parlimentary_map_of_the_British_Isles%2C_showing_the_electoral_divisions_as_described_in_the_Redistribution_of_Seats_Act_%28IA_dr_10-a-parlimentary-map-of-the-british-isles-showing-the-electoral-division-14053068%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Sindarov wygrywa kolejne partie, zdobywając przewagę w mistrzostwach świata",
+        "category": "Sport",
+        "region": "Azja",
+        "summary": "Sindarov wygrał kolejne partie, zdobywając przewagę w mistrzostwach świata w szachach. Zwycięstwo zwiększa jego szanse na tytuł mistrza.",
+        "body": "Sindarov wygrał kolejne partie, zdobywając przewagę w mistrzostwach świata w szachach.\n\nZwycięstwo zwiększa jego szanse na tytuł mistrza, co budzi nadzieje wśród fanów.\n\nEksperci podkreślają, że jego styl gry jest agresywny i skuteczny w długich partiach.",
+        "image_query": "Chess world championship",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Twórcy treści przyciągają się do Burkina Faso pomimo ostrzeżeń",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Twórcy treści z całego świata przyciągają się do Burkina Faso, mimo ostrzeżeń podróżnych. Wiele z nich docenia unikalne doświadczenia kulturowe.",
+        "body": "Twórcy treści z całego świata przyciągają się do Burkina Faso, mimo ostrzeżeń podróżnych.\n\nWiele z nich docenia unikalne doświadczenia kulturowe i możliwości tworzenia treści.\n\nEksperci podkreślają, że bezpieczeństwo jest kluczowe, ale potencjał turystyczny kraju jest ogromny.",
+        "image_query": "Burkina Faso content creators",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/ASC_Leiden_-_J._Th._Broekhuijse_Collection_-_01_-_005_-_2_-_A_bogin_ritual_specialist_-_Burkina_Faso%2C_1970.jpg/960px-ASC_Leiden_-_J._Th._Broekhuijse_Collection_-_01_-_005_-_2_-_A_bogin_ritual_specialist_-_Burkina_Faso%2C_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Ghana ogranicza wypłaty bankowe po cyberatakach",
+        "category": "Gospodarka",
+        "region": "Afryka",
+        "summary": "Ghana ograniczyła wypłaty bankowe po cyberatakach na system finansowy. Decyzja ma na celu ochronę klientów i stabilizację systemu.",
+        "body": "Ghana ograniczyła wypłaty bankowe po cyberatakach na system finansowy.\n\nDecyzja ma na celu ochronę klientów i stabilizację systemu, co jest kluczowe dla gospodarki.\n\nEksperci podkreślają, że cyberbezpieczeństwo jest priorytetem dla banków i instytucji finansowych.",
+        "image_query": "Ghana bank cyberattack",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-23"
+      },
+      {
+        "title": "AU i ONZ uruchamiają inicjatywę wspierającą przejście w Sudanie Południowym",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "AU i ONZ uruchomiły inicjatywę wspierającą przejście w Sudanie Południowym. Inicjatywa ma na celu stabilizację kraju przed wyborami.",
+        "body": "AU i ONZ uruchomiły inicjatywę wspierającą przejście w Sudanie Południowym.\n\nInicjatywa ma na celu stabilizację kraju przed wyborami i zapewnienie bezpieczeństwa.\n\nEksperci podkreślają, że współpraca międzynarodowa jest kluczowa dla sukcesu tego przedsięwzięcia.",
+        "image_query": "South Sudan transition",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ethiopian_student_demonstration%2C_demanding_for_transition_to_a_civilian_government%2C_September_of_1974.jpg/960px-Ethiopian_student_demonstration%2C_demanding_for_transition_to_a_civilian_government%2C_September_of_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Rodzice skazani za zabójstwo 7-miesięcznego syna",
+        "category": "Sąd",
+        "region": "Australia i Oceania",
+        "summary": "Rodzice zostali skazani za zabójstwo 7-miesięcznego syna. Sprawa wywołała szok w społeczności.",
+        "body": "Rodzice zostali skazani za zabójstwo 7-miesięcznego syna.\n\nSprawa wywołała szok w społeczności i podkreśliła potrzebę ochrony dzieci.\n\nEksperci podkreślają, że system prawny musi być skuteczny w zapobieganiu takim tragediom.",
+        "image_query": "Australian murder trial",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-01/qld-bosch-kondacs-murder-trial-verdict/107449068",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Group_portrait_of_the_nursing_staff_of_2_13th_Australian_General_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-25"
+      },
+      {
+        "title": "Lekarze ujawniają niedociągnięcia w opiece nad małym dzieckiem",
+        "category": "Zdrowie",
+        "region": "Australia i Oceania",
+        "summary": "Lekarze zidentyfikowali niedociągnięcia w opiece nad małym dzieckiem. Badanie dotyczy przyczyn śmierci Joe Massa.",
+        "body": "Lekarze zidentyfikowali niedociągnięcia w opiece nad małym dzieckiem.\n\nBadanie dotyczy przyczyn śmierci Joe Massa, który zmarł w 2024 roku.\n\nEksperci podkreślają potrzebę poprawy procedur i szkoleń w szpitalach.",
+        "image_query": "Australian hospital care",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-01/nsw-joe-massa-coronial-inquest-northern-beaches-hospital/107448102",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Day_Room%2C_Injune_Hospital%2C_Aged_Care_Wing%2C_Queensland%2C_2025.jpg/960px-Day_Room%2C_Injune_Hospital%2C_Aged_Care_Wing%2C_Queensland%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      },
+      {
+        "title": "Parramatta otrzymuje 289 mln dolarów na modernizację obiektu",
+        "category": "Kultura",
+        "region": "Australia i Oceania",
+        "summary": "Parramatta otrzymała 289 mln dolarów na modernizację obiektu. Projekt ma na celu przyciągnięcie międzynarodowych wydarzeń.",
+        "body": "Parramatta otrzymała 289 mln dolarów na modernizację obiektu.\n\nProjekt ma na celu przyciągnięcie międzynarodowych wydarzeń i rozwój kultury.\n\nEksperci podkreślają, że inwestycja zwiększy atrakcyjność regionu i przyczyni się do rozwoju gospodarczego.",
+        "image_query": "Sydney venue upgrade",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-01/nsw-riverside-theatres-redevelopment-announced-parramatta/107448208",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/RIHANNA_2011_Last_Girl_Earth_Tour_Australia_%285497117194%29.jpg/960px-RIHANNA_2011_Last_Girl_Earth_Tour_Australia_%285497117194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-27"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Emerytowani generałowie Izraela chronią Palestyńczyków przed atak",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Los Angeles przygotowuje się na groźne burze i powodzie błyskawic",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Amerykańska marynarka wojenna potwierdza sześć ofiar w ataku na p",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Trwają rozmowy o możliwym porozumieniu między Iranem a USA",
+      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss"
+    },
+    {
+      "title": "BBC US & Canada: CEO Nvidii staje przed pytaniami Kongresu o bezpieczeństwo narodo",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Arnold & Son Time Pyramid 42.5 – limitowana edycja z agatem",
+      "url": "https://monochrome-watches.com/arnold-and-son-time-pyramid-42-5-agate-editions-stone-dials-review-price/"
+    },
+    {
+      "title": "ScienceDaily: Starożytne czaszki podważają dotychczasowe teorie ewolucji człowi",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm"
+    },
+    {
+      "title": "NPR News: Kanada wykryła podejrzany atak cybernetyczny wspomagany sztuczną ",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+    },
+    {
+      "title": "International Railway Journal: Częściowo otwarto norweską linię kolejową Vestfold",
+      "url": "https://www.railjournal.com/infrastructure/norways-vestfold-line-partially-reopens/"
+    },
+    {
+      "title": "BBC Europe: Prawo i ład: jak wybory w Hiszpanii mogą wpłynąć na Europę",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "France 24 Europe: Zelensky spotyka się z dowódcą NATO, by omówić gwarancje bezpiecz",
+      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes"
+    },
+    {
+      "title": "Deutsche Welle Europe: Sarkozy utrzymuje wyrok więzienny za spisek finansowy",
+      "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Sędzia wstrzymuje egzekucję Nidalha Hasana",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Haloti Ngata, legendarny obrońca Ravens, zmarł w wieku 42 lat",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies"
+    },
+    {
+      "title": "NPR News: Kim Jong Un przybywa do Chin na pierwszą wizytę stanu",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+    },
+    {
+      "title": "BBC Latin America: Guatemala zwalnia 144 policjantów w ramach restrukturyzacji",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: 14 francuskich sportowców aresztowanych za zniszczenie stanowiska",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Neymar przekracza 500 bramek w karierze",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: USA rzadko ostrzega przed prowadzeniem biznesu w Chinach",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Indie: ustawodawstwo zmienia mapę wyborczą",
+      "url": "https://www.dw.com/en/india-news-bill-to-redraw-electoral-map-goes-to-vote/live-80103006?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Sindarov wygrywa kolejne partie, zdobywając przewagę w mistrzostw",
+      "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Twórcy treści przyciągają się do Burkina Faso pomimo ostrzeżeń",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Ghana ogranicza wypłaty bankowe po cyberatakach",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: AU i ONZ uruchamiają inicjatywę wspierającą przejście w Sudanie P",
+      "url": "http://www.africanews.com/2026/11/30/south-sudan-african-union-un-launch-initiative-to-support-transition/"
+    },
+    {
+      "title": "ABC News Australia: Rodzice skazani za zabójstwo 7-miesięcznego syna",
+      "url": "https://www.abc.net.au/news/2026-12-01/qld-bosch-kondacs-murder-trial-verdict/107449068"
+    },
+    {
+      "title": "ABC News Australia: Lekarze ujawniają niedociągnięcia w opiece nad małym dzieckiem",
+      "url": "https://www.abc.net.au/news/2026-12-01/nsw-joe-massa-coronial-inquest-northern-beaches-hospital/107448102"
+    },
+    {
+      "title": "ABC News Australia: Parramatta otrzymuje 289 mln dolarów na modernizację obiektu",
+      "url": "https://www.abc.net.au/news/2026-12-01/nsw-riverside-theatres-redevelopment-announced-parramatta/107448208"
+    }
+  ],
+  "issue_number": 8
+}
