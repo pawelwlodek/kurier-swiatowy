@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-02",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg dramatycznych wydarzeń – od napięć w przestrzeni kosmicznej po kryzysy humanitarne w Afryce i Europie. Jednocześnie świat technologii i kultury nie przestał zachwycać nowatorskimi projektami i przełomowymi odkryciami.",
+  "top5": [
+    {
+      "title": "Chiny testują nową broń kosmiczną, ostrzegają USA",
+      "category": "Security",
+      "region": "Azja",
+      "summary": "Stany Zjednoczone poinformowały, że Chiny prowadzą testy nowej broni w przestrzeni kosmicznej, co podnosi napięcia międzynarodowe. Projekt ten może zagrozić globalnemu bezpieczeństwu i wywołać wyścig zbrojeń w kosmosie.",
+      "body": "Amerykański Pentagon ujawnił, że chińskie siły zbrojne przeprowadziły testy nowego systemu uzbrojenia zdolnego do działania w orbicie ziemskiej. Według władzy USA, broń ta może zakłócać satelity komunikacyjne i nawigacyjne, co ma strategiczne znaczenie dla wojskowości.\n\nTesty odbyły się w ciągu ostatnich kilku tygodni i zostały zarejestrowane przez amerykańskie radary oraz satelity obserwacyjne. Eksperci ostrzegają, że takie działania mogą doprowadzić do nowej fazy wyścigu zbrojeń, tym razem poza atmosferą.\n\nReakcja międzynarodowa jest mieszana – niektórzy przywódcy wzywają do dyplomatycznego dialogu, inni zaś domagają się wzmocnienia własnych programów obronnych w kosmosie.",
+      "image_query": "space weapon test",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Signing_of_the_Nuclear_Test_Ban_Treaty-_Photographing_signed_Treaty._Photographers%2C_including_Captain_Cecil..._-_NARA_-_194231.jpg/960px-Signing_of_the_Nuclear_Test_Ban_Treaty-_Photographing_signed_Treaty._Photographers%2C_including_Captain_Cecil..._-_NARA_-_194231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Zrujnowane miasta w Sudanie: mieszkańcy wracają do Bara i al-Obeid",
+      "category": "Conflict",
+      "region": "Afryka",
+      "summary": "Po miesiącach walk w Sudanie, mieszkańcy zaczynają powracać do zniszczonych miast Bara i al-Obeid. Lokalne społeczności starają się odbudować życie codzienne w obliczu niepewnej przyszłości.\n\nW mieście Bara, które było kluczowym węzłem handlowym, widać pierwsze oznaki odbudowy – otwarte sklepy i powracające rodziny. Jednak zniszczenia infrastruktury i brak podstawowych usług utrudniają powrót do normalności.\n\nOrganizacje humanitarne apelują o zwiększenie pomocy, podkreślając, że stabilizacja regionu wymaga nie tylko militarnego zawieszenia broni, ale także długoterminowego wsparcia odbudowy.",
+      "image_query": "Sudan war ruins",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hargeisa_destroyed_by_Somali_government.jpg/960px-Hargeisa_destroyed_by_Somali_government.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Azbest w powietrzu Ukrainy – ukryty kryzys zdrowotny",
+      "category": "Health",
+      "region": "Europa",
+      "summary": "Rosyjskie naloty na Ukrainę uwalniają azbest, który znajduje się w ponad 70% dachów w kraju, co stwarza poważne zagrożenie dla zdrowia publicznego. Organizacje międzynarodowe alarmują o możliwym wzroście zachorowań na nowotwory.\n\nUN szacuje, że setki tysięcy ludzi jest narażonych na wdychanie szkodliwych włókien, które mogą prowadzić do raka płuc i innych chorób układu oddechowego. Eksperci wzywają do natychmiastowych działań dekontaminacyjnych i monitoringu jakości powietrza.\n\nRząd ukraiński planuje współpracę z międzynarodowymi partnerami, aby przeprowadzić masowe usuwanie azbestu i zapewnić mieszkańcom dostęp do badań medycznych.",
+      "image_query": "asbestos dust Ukraine",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Chuck Schumer wybrany na lidera większości w Senacie USA",
+      "category": "Politics",
+      "region": "Ameryka Północna",
+      "summary": "Demokraci wybrali Chucka Schumera na nowego lidera większości w Senacie, co zapewnia im stabilne przywództwo w nadchodzącym roku. Decyzja ta ma kluczowe znaczenie dla realizacji ich legislacyjnych priorytetów.\n\nSchumer pokonał wewnętrzne wyzwania i utrzymał poparcie kluczowych frakcji w partii, podkreślając potrzebę jedności w obliczu nadchodzących wyborów i debat budżetowych. Jego nowa rola będzie wymagała negocjacji z prezydentem i innymi liderami Kongresu.\n\nObserwatorzy polityczni wskazują, że jego doświadczenie i umiejętność budowania koalicji mogą przyspieszyć przyjęcie reform zdrowotnych i zmian klimatycznych, które są na agendzie demokratów.",
+      "image_query": "Chuck Schumer Senate",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chuck_Schumer_and_Mazie_Hirono.jpg/960px-Chuck_Schumer_and_Mazie_Hirono.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Lockout w Major League Baseball – zagrożenie sezonem 2027",
+      "category": "Sports",
+      "region": "Ameryka Północna",
+      "summary": "Związek zawodowy graczy MLB rozpoczął strajk w sprawie wprowadzenia limitu wynagrodzeń, co może opóźnić otwarcie sezonu w 2027 roku. Konflikt ten jest dziesiątym wstrzymaniem pracy w historii ligi.\n\nZarząd ligi argumentuje, że limit płac zapewni większą równowagę finansową, podczas gdy gracze obawiają się utraty przychodów i wpływu na ich kariery. Negocjacje trwają, ale dotychczas nie udało się osiągnąć porozumienia.\n\nFani i sponsorzy wyrażają rosnące zaniepokojenie, podkreślając, że długotrwały lockout może zaszkodzić popularności baseballu i jego międzynarodowej reputacji.",
+      "image_query": "MLB lockout 2026",
+      "sources": [
+        "NPR News"
+      ],
+      "source_url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Furlan Marri Community Design Lab – zegarek kształtowany przez społeczność",
+      "category": "Watchmaking",
+      "region": "Europa",
+      "summary": "Nowy projekt Furlan Marri powstał w wyniku współpracy z miłośnikami zegarków, którzy głosowali nad jego designem. To unikalne połączenie demokracji i rzemiosła mechanicznego.\n\nMarka, założona w 2021 roku, wykorzystała platformę Kickstarter, aby zebrać fundusze i zbudować bazę fanów. Community Design Lab pozwolił kolekcjonerom wybrać kluczowe elementy, takie jak kształt tarczy i materiały koperty.\n\nEfektem jest limitowana edycja, której produkcja rozpocznie się w drugiej połowie 2027 roku, a każdy egzemplarz będzie nosić numer seryjny potwierdzający udział społeczności w jego powstaniu.",
+      "image_query": "Furlan Marri watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/furlan-marri-community-design-lab-watch-designed-by-collectors-votes-three-hand-introducing-price/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Furlan_Marri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-6"
+    },
+    {
+      "title": "Supernowa z 1181 roku ujawniona w najdrobniejszych szczegółach",
+      "category": "Astronomy",
+      "region": "Świat",
+      "summary": "Astronomowie przedstawili najdokładniejsze obrazy pozostałości supernowej, której eksplozja została odnotowana w 1181 roku. Nowe dane ukazują niezwykłe struktury gazowe przypominające perły.\n\nObserwacje przeprowadzono przy użyciu najnowocześniejszych teleskopów podczerwieni, co pozwoliło na zbadanie kształtu i składu chemicznego pozostałości. Naukowcy odkryli, że gazowe węzły tworzą regularne, pierścieniowe formacje.\n\nBadanie to otwiera nowe możliwości zrozumienia procesów zachodzących po wybuchu supernowych i ich wpływu na formowanie się gwiazd w galaktyce.",
+      "image_query": "supernova remnants pearls",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Argon_emission_in_SN1987A_%28weic2404a%29.jpg/960px-Argon_emission_in_SN1987A_%28weic2404a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Xerox ukrywa niebezpieczne QR kody – zagrożenie dla użytkowników w UK",
+      "category": "Cybersecurity",
+      "region": "Europa",
+      "summary": "Firma Xerox wprowadziła nowe naklejki QR na drukarkach, które w niektórych przypadkach kierują użytkowników do nieodpowiednich treści pornograficznych z Chin. Problem ten podkreśla luki w kontroli bezpieczeństwa oprogramowania.\n\nUżytkownicy w Wielkiej Brytanii zgłaszali, że skanowanie kodów prowadziło do stron z treściami dla dorosłych, co wywołało oburzenie i natychmiastowe wezwanie do wycofania produktów. Xerox zapowiedział wydanie aktualizacji i nowych kodów.\n\nEksperci ds. cyberbezpieczeństwa ostrzegają, że podobne incydenty mogą stać się bardziej powszechne, jeśli producenci nie będą rygorystycznie weryfikować treści powiązanych z kodami QR.",
+      "image_query": "Xerox QR code hack",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Program Gateway osiąga kamienie milowe – budowa mostu i tunelu pod Hudson River",
+      "category": "High-speed rail",
+      "region": "Ameryka Północna",
+      "summary": "Projekt Gateway, kluczowy element amerykańskiej infrastruktury kolejowej, zakończył budowę mostu i rozpoczął wykopy pod nowym tunelowym odcinkiem pod rzeką Hudson. Inwestycja ma przyspieszyć podróże pociągami dużych prędkości.\n\nMost, nazwany Portal North Bridge, wszedł już do pełnej eksploatacji, a prace nad dwoma tunelowymi borem są w toku, co przyspieszy połączenia między Nowym Jorkiem a Bostonem. Projekt kosztuje ponad 12 miliardów dolarów.\n\nWładze podkreślają, że zakończenie prac przyczyni się do redukcji emisji CO2 oraz zwiększenia konkurencyjności amerykańskiego transportu kolejowego w stosunku do lotnictwa i dróg.",
+      "image_query": "Gateway rail tunnel",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/infrastructure/gateway-programme-achieves-bridge-and-tunnelling-milestones/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Field_gateway_on_SW_side_of_B6412_near_Waste_Bank_Tunnel_-_geograph.org.uk_-_6928301.jpg/960px-Field_gateway_on_SW_side_of_B6412_near_Waste_Bank_Tunnel_-_geograph.org.uk_-_6928301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Hiszpania: Konserwatyści zapowiadają stabilne rządy bez kompromisów z ekstremistami",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Wygrani w niedzielnych wyborach konserwatyści zapowiedzieli, że będą rządzić, ale nie będą trzymać się władzy za wszelką cenę. Ich koalicja wymaga wsparcia partii antyimigranckiej Vox, co budzi obawy o polaryzację sceny politycznej.",
+        "body": "Wyniki niedzielnego głosowania w Hiszpanii przyniosły zwycięstwo obozowi konserwatywnemu, jednak formowanie rządu pozostaje skomplikowane ze względu na brak samodzielnej większości. Liderzy zwycięskiej partii podkreślili, że ich priorytetem jest stabilność państwa, a nie dążenie do władzy o wszelką cenę, co sugeruje gotowość do dialogu z mniejszymi ugrupowaniami.\n\nKluczowym elementem układanki politycznej jest partia Vox, której poparcie jest niezbędne do utrzymania rządu w parlamencie. Eksperci ostrzegają, że sojusz z ugrupowaniem o silnych poglądach antyimigranckich może pogłębić podziały społeczne i wpłynąć na politykę zagraniczną oraz wewnętrzną kraju w nadchodzących latach.\n\nMimo napięć, nowa koalicja deklaruje chęć skupienia się na kwestiach gospodarczych i bezpieczeństwie publicznym. Obserwatorzy uważają, że najbliższe tygodnie będą kluczowe dla określenia kierunku hiszpańskiej polityki oraz jej wpływu na spójność Unii Europejskiej w obliczu rosnących napięć na kontynencie.",
+        "image_query": "Spain parliament election",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2019_European_Parliament_election_in_Spain_Ballot_-_Act%C3%BAa_%28PACT%29.jpg/960px-2019_European_Parliament_election_in_Spain_Ballot_-_Act%C3%BAa_%28PACT%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Estonia zamyka granicę z Rosją, rodząc dylematy dla rodzin po obu stronach",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Estonia zamknęła przejścia graniczne z Rosją na co najmniej sześć miesięcy ze względów bezpieczeństwa narodowego. Decyzja ta oddzieliła rodziny mieszkające po obu stronach jednego z ostatnich lądowych połączeń między UE a Rosją.",
+        "body": "Decyzja o zamknięciu dróg i przejść pieszych na granicy estońsko-rosyjskiej jest odpowiedzią na rosnące obawy o bezpieczeństwo, w tym podejrzenia o sabotaż zorganizowany przez Moskwę. Dla wielu mieszkańców regionu granicznego oznacza to nagłe przerwanie codziennych kontaktów rodzinnych i towarzyskich, które trwały od lat.\n\nSytuacja ta stawia przed władzami trudny dylemat: konieczność ochrony suwerenności i bezpieczeństwa obywateli versus humanitarne skutki izolacji społeczności przygranicznych. Rodziny z obu stron granicy wyrażają głęboki smutek i frustrację, podkreślając, że granica jest dla nich nie tylko linią na mapie, ale częścią ich tożsamości.\n\nEstonia, jako członek NATO i Unii Europejskiej, traktuje tę decyzję jako niezbędną w kontekście wojny w Ukrainie i rosyjskiej agresji. Eksperci ds. bezpieczeństwa wskazują, że zamknięcie tej granicy może mieć szersze implikacje dla dynamiki geopolitycznej w regionie Bałtyków, wzmacniając jednocześnie pozycję państw bałtyckich jako pierwszego frontu obrony Europy.",
+        "image_query": "Estonia Russia border crossing",
+        "sources": [
+          "BBC Europe",
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Russia-estonia-border-june-2005.jpg/960px-Russia-estonia-border-june-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Kabel energetyczny Grecja-Cypria-Izrael napotyka polityczne i finansowe bariery",
+        "category": "Infrastruktura",
+        "region": "Europa",
+        "summary": "Projekt interkonektora energetycznego łączącego Grecję, Cypr i Izrael obiecuje większe bezpieczeństwo energetyczne, ale jego realizacja opóźnia się. Przyczyną są sprzeciwy ze strony Turcji oraz wątpliwości co do opłacalności finansowej przedsięwzięcia.",
+        "body": "Ambitny plan budowy podmorskiego kabla energetycznego między Europą a Bliskim Wschodem ma na celu dywersyfikację źródeł energii i zwiększenie stabilności sieci w regionie. Projekt ten jest kluczowy dla uniezależnienia się od rosyjskich dostaw gazu i ropy, co czyni go strategicznie ważnym dla bezpieczeństwa energetycznego Europy.\n\nJednakże realizacja inwestycji utknęła w martwym punkcie ze względu na złożone wyzwania polityczne. Turcja, która nie jest stroną porozumienia, wyraża silny sprzeciw wobec projektu, argumentując, że narusza on jej interesy regionalne. Dodatkowo, analitycy finansowi kwestionują opłacalność przedsięwzięcia, wskazując na wysokie koszty budowy i niepewność co do przyszłych cen energii.\n\nMimo trudności, greckie i cypryjskie władze upierają się przy realizacji projektu, widząc w nim szansę na wzmocnienie pozycji energetycznej wysp. Rozwiązanie sporów politycznych i znalezienie nowych modeli finansowania będą kluczowe dla uratowania tej inicjatywy, która mogłaby stać się wzorem współpracy transregionalnej w dziedzinie energii odnawialnej.",
+        "image_query": "undersea power cable map",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mexico_terrain.png/960px-Mexico_terrain.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Śmierć Warrena Buffetta: koniec ery legendarnego inwestora",
+        "category": "Gospodarka",
+        "region": "Ameryka Północna",
+        "summary": "Warren Buffett, znany jako „Wróżbita z Omahy”, zmarł w wieku 96 lat. Jego śmierć oznacza koniec pewnej epoki w świecie finansów, a jego dziedzictwo w postaci Berkshire Hathaway pozostanie jednym z największych konglomeratów świata.",
+        "body": "Śmierć Warrena Buffetta, jednego z najbardziej rozpoznawalnych inwestorów w historii, wywołała falę refleksji nad jego wpływem na globalne rynki finansowe. Przez dekady jego strategia cierpliwego inwestowania i koncentracji na wartościach fundamentalnych firm stała się wzorem dla milionów inwestorów na całym świecie.\n\nBerkshire Hathaway, konglomerat, który Buffett przekształcił w potęgę gospodarczą, stoi teraz przed wyzwaniem kontynuowania jego wizji bez jego bezpośredniego wpływu. Analizy rynkowe sugerują, że spółka może doświadczyć okresu niepewności, ale silna pozycja finansowa i dywersyfikacja aktywów powinny zapewnić jej stabilność w długim terminie.\n\nBuffett był nie tylko biznesmenem, ale i filantropem, który zobowiązał się przekazać większość swojego majątku na cele charytatywne. Jego podejście do bogactwa, oparte na odpowiedzialności społecznej, pozostawi trwałe ślady w kulturze biznesowej Stanów Zjednoczonych i na świecie, inspirując kolejne pokolenia liderów.",
+        "image_query": "Warren Buffett portrait",
+        "sources": [
+          "BBC US & Canada",
+          "MercoPress"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "FAA wyjaśnia przyczyny listopadowego wstrzymania ruchu lotniczego w USA",
+        "category": "Infrastruktura",
+        "region": "Ameryka Północna",
+        "summary": "Szef Federalnej Administracji Lotnictwa (FAA) przedstawił kongresowcom przyczyny ogólnokrajowego wstrzymania ruchu lotniczego w listopadzie. Wskazano na konieczność modernizacji przestarzałego systemu kontroli ruchu lotniczego.",
+        "body": "Listopadowe wstrzymanie ruchu lotniczego w Stanach Zjednoczonych, które sparaliżowało tysiące lotów, było wynikiem krytycznej awarii w systemie kontroli ruchu lotniczego. Szef FAA, podczas przesłuchania przed komisją Izby Reprezentantów, podkreślił, że przyczyną była przestarzała infrastruktura technologiczna, która nie była w stanie obsłużyć rosnącego ruchu powietrznego.\n\nAgencja zapowiedziała pilne inwestycje w modernizację systemów, aby zapobiec podobnym incydentom w przyszłości. Eksperci z branży lotniczej podkreślają, że USA potrzebują kompleksowej reformy infrastruktury lotniczej, aby utrzymać pozycję lidera w globalnym transporcie powietrznym i zapewnić bezpieczeństwo pasażerów.\n\nPrzesłuchanie w Kongresie wywołało dyskusję na temat alokacji budżetowych na infrastrukturę krytyczną. Politycy z obu partii wezwali do zwiększenia finansowania projektów modernizacyjnych, uznając, że niezawodność systemu lotniczego jest kluczowa dla gospodarki i bezpieczeństwa narodowego.",
+        "image_query": "air traffic control tower",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jandakot_Airport_Air_Traffic_Control_Tower%2C_August_2023_02.jpg/960px-Jandakot_Airport_Air_Traffic_Control_Tower%2C_August_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Sąd Najwyższy USA rozważa sprawę konfiskaty samolotu za przewóz piwa",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Sędziowie Sądu Najwyższego USA podzieleni są w sprawie, czy konfiskata samolotu jest nadmierną karą za przewóz alkoholu do suchego miasteczka w Alasce. Sprawa ta podnosi pytania o proporcjonalność kar w amerykańskim systemie prawnym.",
+        "body": "Sąd Najwyższy Stanów Zjednoczonych rozpatruje kontrowersyjną sprawę, w której właściciel samolotu został ukarany konfiskatą maszyny za przewóz piwa do miasteczka w Alasce, gdzie obowiązuje zakaz sprzedaży alkoholu. Sędziowie debatują nad tym, czy taka kara jest proporcjonalna do popełnionego wykroczenia.\n\nPrzypadek ten wywołał szeroką dyskusję społeczną na temat nadużyć w egzekwowaniu prawa i zasad proporcjonalności w amerykańskim systemie prawnym. Krytycy wskazują, że konfiskata mienia o wartości milionów dolarów za przewóz napojów alkoholowych jest nieproporcjonalna i może służyć jako precedens do nadużyć w przyszłości.\n\nDecyzja Sądu Najwyższego może mieć daleko idące konsekwencje dla prawa własności i regulacji lokalnych w USA. Opozycja wobec takiej praktyki rośnie, a obrońcy prawa wskazują na potrzebę jasnych wytycznych dotyczących kar za naruszenia regulacji lokalnych, aby uniknąć nadużyć i zapewnić sprawiedliwość.",
+        "image_query": "US Supreme Court building",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/960px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Salwador: Rozpoczyna się masowy proces ponad 560 podejrzanych o przynależność do gangów",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "W Salwadorze ruszył proces ponad 560 osób oskarżonych o przynależność do gangów. Wielu oskarżonych przebywało w więzieniach latami bez formalnych zarzutów ani przedstawienia dowodów, co budzi obawy o prawa człowieka.",
+        "body": "Rozpoczęcie masowego procesu w Salwadorze to kluczowy moment w walce rządu z przestępczością zorganizowaną, ale jednocześnie rodzi poważne pytania o przestrzeganie praw człowieka. Oskarżeni, którzy przez lata byli trzymeni w warunkach izolacji, teraz stają przed sądem, co jest odpowiedzią na krytykę organizacji międzynarodowych.\n\nKontrowersje budzi fakt, że wielu z oskarżonych nie miało formalnych zarzutów ani dostępu do obrony przez długi czas. Prawnik i obrońcy praw człowieka argumentują, że takie praktyki naruszają podstawowe zasady sprawiedliwości i mogą podważyć wiarygodność wyroków.\n\nRząd Salwadoru twierdzi, że działania te są niezbędne dla bezpieczeństwa obywateli i stabilności kraju. Jednak społeczność międzynarodowa wzywa do zapewnienia pełnej transparentności procesu i gwarancji sprawiedliwego sądu, aby uniknąć powtórzenia błędów z przeszłości i wzmocnienia demokracji w regionie.",
+        "image_query": "El Salvador court trial",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Torna_del_Els_Joglars_en_la_exposici%C3%B3n_Underground_y_contracultura_en_la_Catalu%C3%B1a_de_los_70_%282023%29.jpg/960px-La_Torna_del_Els_Joglars_en_la_exposici%C3%B3n_Underground_y_contracultura_en_la_Catalu%C3%B1a_de_los_70_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Haiti: Siły bezpieczeństwa atakują bastion gangu w dzielnicy Grand Ravine",
+        "category": "Bezpieczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Haitańskie siły bezpieczeństwa przeprowadziły nalot na dzielnice Grand Ravine, kontrolowaną przez gang słynący z porwań dla okupu. Operacja ma na celu odbudowę porządku publicznego w kraju dotkniętym kryzysem humanitarnym.",
+        "body": "Operacja sił bezpieczeństwa w Grand Ravine to kolejny krok w walce z przestępczością zorganizowaną, która od lat destabilizuje Haiti. Gangi kontrolujące ten obszar były odpowiedzialne za liczne porwania i morderstwa, co doprowadziło do kryzysu humanitarnego i ucieczki ludności cywilnej.\n\nMieszkańcy dzielnicy wyrażają mieszane uczucia wobec interwencji, bojąc się eskalacji przemocy, ale jednocześnie licząc na odzyskanie bezpieczeństwa. Organizacje pomocowe apelują o zapewnienie ochrony cywilom i dostępu do pomocy humanitarnej w trakcie trwania operacji.\n\nSukces tej operacji będzie kluczowy dla stabilizacji kraju przed nadchodzącymi wyborami. Międzynarodowa społeczność obserwuje sytuację z uwagą, oferując wsparcie logistyczne i dyplomatyczne, aby pomóc Haiti w odbudowie instytucji państwowych i przywróceniu pokoju.",
+        "image_query": "Haiti police operation",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Haitian_police_with_rice_bag_and_UN_brassard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-17"
+      },
+      {
+        "title": "Gwatemala: Zwolniono 144 policjantów w ramach reformy sił bezpieczeństwa",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Gwatemala zwolniła 144 funkcjonariuszy policji w odpowiedzi na obawy dotyczące bezpieczeństwa. Decyzja ta jest częścią szerszej restrukturyzacji sił bezpieczeństwa po zabójstwie byłego prokuratora ds. walki z korupcją.",
+        "body": "Zwolnienie 144 policjantów w Gwatemali to sygnał determinacji rządu w walce z korupcją i niekompetencją w siłach bezpieczeństwa. Decyzja ta nastąpiła w kontekście zabójstwa byłego prokuratora ds. walki z korupcją, co wywołało falę oburzenia społecznego i żądań reform.\n\nRestrukturyzacja policji ma na celu odbudowę zaufania obywateli do instytucji państwowych i poprawę skuteczności w walce z przestępczością. Eksperci podkreślają, że kluczowe jest nie tylko zwolnienie winnych, ale także wdrożenie nowych mechanizmów nadzoru i szkoleń, aby zapobiec powtórzeniu się takich incydentów.\n\nSytuacja w Gwatemali pozostaje napięta, a społeczność międzynarodowa wzywa rząd do transparentności w procesie reform. Sukces tych działań będzie miał wpływ na stabilność polityczną i gospodarczą kraju, a także na jego relacje z partnerami międzynarodowymi, w tym Stanami Zjednoczonymi.",
+        "image_query": "Guatemala police reform",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/960px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Korea Północna i Chiny zapowiadają zacieśnienie więzi podczas pierwszej wizyty państwowej Kim",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Kim Jong Un złożył pierwszą wizytę państwową w Chinach, gdzie obie kraje zapowiedziały zacieśnienie współpracy. Prezydent Trump wyraża chęć spotkania z liderem Korei Północnej, który dotąd odrzucał jego propozycje.",
+        "body": "Wizyta Kim Jong Una w Chinach to znaczący sygnał zacieśnienia sojuszu między Pjongjangiem a Pekinem, co może wpłynąć na równowagę geopolityczną w Azji. Obie strony podkreśliły chęć współpracy w dziedzinie obronności i gospodarki, co jest odpowiedzią na rosnącą presję ze strony Stanów Zjednoczonych.\n\nPrezydent Donald Trump, znany z chęci nawiązania dialogu z Koreą Północną, wyraził zainteresowanie spotkaniem z Kimem, ale dotąd nie uzyskał pozytywnej odpowiedzi. Eksperci uważają, że zacieśnienie więzi z Chinami może utrudnić negocjacje nuklearne z Pjongjangiem, wzmacniając pozycję dyplomatyczną Korei Północnej.\n\nSytuacja na Półwyspie Koreańskim pozostaje napięta, a działania dyplomatyczne obu stron będą kluczowe dla utrzymania stabilności w regionie. Społeczność międzynarodowa obserwuje te wydarzenia z uwagą, licząc na deeskalację napięć i powrót do rozmów o rozbrojeniu nuklearnym.",
+        "image_query": "Kim Jong Un China visit",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg/960px-Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Japonia: Chińczyk oskarżony o morderstwo po pchnięciu kobiety na tory pociągu w Tokio",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "W Tokio postawiono zarzuty morderstwa mężczyźnie z Chin, który pchnął kobietę na tory pociągu. Podejrzany przyznał, że chciał zostać skazany na karę śmierci, co wywołało szereg pytań o jego motywacje.",
+        "body": "Sprawa w Tokio wywołała szerokie zainteresowanie mediów i społeczeństwa, ze względu na nietypowe motywy podejrzanego. Mężczyzna z Chin przyznał, że pchnął kobietę na tory, aby zostać skazany na karę śmierci, co sugeruje głębokie problemy psychiczne lub desperację.\n\nJapoński system prawny stoi teraz przed wyzwaniem zapewnienia sprawiedliwego procesu, uwzględniając stan psychiczny oskarżonego. Eksperci ds. zdrowia psychicznego podkreślają, że takie przypadki wymagają specjalistycznej oceny i wsparcia, aby zrozumieć przyczyny takich działań.\n\nIncident ten podsyca dyskusję na temat bezpieczeństwa w systemach transportu publicznego w dużych miastach. Władze Tokio zapowiedziały wzmocnienie monitoringu i szkoleń personelu, aby zapobiec podobnym zdarzeniom i zapewnić bezpieczeństwo pasażerów.",
+        "image_query": "Tokyo train station platform",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/250821_Tokyo_Station_Sobu_Line_Platform_06.jpg/960px-250821_Tokyo_Station_Sobu_Line_Platform_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Indie i Pakistan: Rivalizacja rozszerza się na usługi streamingowe",
+        "category": "Kultura",
+        "region": "Azja",
+        "summary": "Indie i Pakistan ograniczają dostęp do treści streamingowych z kraju sąsiada, ale widzowie nadal szukają transgranicznych historii. To pokazuje ograniczenia kulturowego nacisku i siłę zainteresowania odbiorców.",
+        "body": "Rozszerzenie rywalizacji indyjsko-pakistańskiej na sektor mediów cyfrowych jest nowym wymiarem konfliktu między tymi dwoma krajami. Obostrzenia w dostępie do treści streamingowych mają na celu ochronę lokalnej kultury i bezpieczeństwa narodowego, ale napotykają opór ze strony widzów.\n\nOdbiorcy w obu krajach aktywnie szukają sposobów na obejście blokad, korzystając z VPN-ów i nielegalnych źródeł, aby oglądać ulubione seriale i filmy. To pokazuje, że kultura i rozrywka mają moc przekraczania granic politycznych i geograficznych.\n\nEksperci ds. mediów uważają, że takie działania mogą wzmocnić poczucie tożsamości narodowej, ale jednocześnie pogłębić podziały społeczne. Kluczowe będzie znalezienie równowagi między ochroną interesów narodowych a wolnością dostępu do kultury, aby uniknąć eskalacji napięć w sferze cyfrowej.",
+        "image_query": "streaming service screen",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Floating_DS_guidance_screen_%289446861676%29.jpg/960px-Floating_DS_guidance_screen_%289446861676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Uganda: Zmarł legendarny muzyk Jose Chameleone w wieku 47 lat",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Ugandyjski muzyk Jose Chameleone, znany z popularyzacji afrobeats w regionie, zmarł w wieku 47 lat. Oficjalna przyczyna śmierci nie została ogłoszona, ale artysta zmagał się z problemami zdrowotnymi w ostatnich latach.",
+        "body": "Śmierć Jose Chameleone to ogromna strata dla ugandyjskiej i afrykańskiej sceny muzycznej. Artysta, znany jako „King of Bongo Flava”, odegrał kluczową rolę w popularyzacji lokalnych rytmów i połączeniu ich z współczesnymi trendami muzycznymi.\n\nJego muzyka inspirowała pokolenia artystów w Afryce Wschodniej i poza nią, stając się symbolem tożsamości kulturalnej regionu. Fani i koledzy po fachu oddają mu hołd, podkreślając jego wkład w rozwój przemysłu muzycznego w Ugandzie.\n\nBrak oficjalnej przyczyny śmierci wywołuje spekulacje i smutek w społeczności muzycznej. Władze Ugandy zapowiedziały organizację uroczystości pogrzebowych na skalę narodową, aby uczcić pamięć artysty i jego wpływ na kulturę kraju.",
+        "image_query": "Uganda music artist",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/John_Blaq_Ugandan_artist.jpg/960px-John_Blaq_Ugandan_artist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Tanzania: Ojciec i ksiądz skazani na śmierć za morderstwo dziewczynki z albinizmem",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "W Tanzanii pięć osób, w tym ojciec ofiary i lokalny ksiądz, zostało skazanych na karę śmierci za zabójstwo dwuletniej dziewczynki z albinizmem. Przypadek ten rzuca światło na trwający problem prześladowań osób z albinizmem w regionie.",
+        "body": "Wyrok śmierci dla pięciu oskarżonych, w tym ojca ofiary i księdza, jest odpowiedzią na rosnące oburzenie społeczne wobec przemocy wobec osób z albinizmem. Dziewczynka została porwana z domu w regionie Kagera i znaleziona martwa, co wywołało falę protestów i żądań sprawiedliwości.\n\nPrzypadek ten podkreśla głęboko zakorzenione wierzenia i praktyki, które prowadzą do prześladowań osób z albinizmem w Tanzanii i innych krajach Afryki Wschodniej. Organizacje praw człowieka apelują o edukację społeczeństwa i surowsze egzekwowanie prawa, aby chronić te osoby przed przemocą.\n\nRząd Tanzanii zapowiedział wzmocnienie ochrony osób z albinizmem i kampanie edukacyjne, aby zmienić postawy społeczne. Międzynarodowa społeczność wyraża solidarność z ofiarami i wzywa do globalnej walki z dyskryminacją i przemocą wobec tej grupy.",
+        "image_query": "Tanzania court justice",
+        "sources": [
+          "BBC Africa",
+          "Africanews"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Detail_of_Former_High_Court_Building_-_Stone_Town_-_Zanzibar_-_Tanzania_%288841685968%29.jpg/960px-Detail_of_Former_High_Court_Building_-_Stone_Town_-_Zanzibar_-_Tanzania_%288841685968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      },
+      {
+        "title": "Nigeria: Akcje Dangote rosną o 30% po historycznym IPO",
+        "category": "Gospodarka",
+        "region": "Afryka",
+        "summary": "Akcje koncernu Aliko Dangote wzrosły o około 30% po historycznym debiucie giełdowym. Przemysłowiec zapowiada podwojenie mocy rafinerii w Lagos, która obecnie produkuje 700 000 baryłek dziennie.",
+        "body": "Historyczny debiut giełdowy koncernu Dangote to przełomowy moment dla afrykańskiego rynku kapitałowego. Wzrost notowań o 30% odzwierciedla duże zainteresowanie inwestorów potencjałem rozwojowym firmy i jej kluczową rolą w gospodarce Nigerii.\n\nAliko Dangote, najbogatszy człowiek w Afryce, planuje znaczącą ekspansję, w tym podwojenie mocy produkcyjnych rafinerii w Lagos. Inwestycja ta ma na celu zwiększenie niezależności energetycznej kraju i redukcję importu paliw, co jest kluczowe dla stabilności gospodarczej.\n\nSukces IPO Dangote może otworzyć drogę dla innych afrykańskich firm do wejścia na giełdy, przyciągając kapitał zagraniczny i wspierając rozwój infrastruktury. Eksperci uważają, że to wydarzenie może zmienić postrzeganie Afryki jako atrakcyjnego rynku inwestycyjnego.",
+        "image_query": "Nigeria refinery industry",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/History_of_Ivrogbo-Irri_Town.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Tasmania: Bracia realizują marzenie o centrum zdrowia na dawnym kampusie uniwersyteckim",
+        "category": "Infrastruktura",
+        "region": "Australia i Oceania",
+        "summary": "Dwaj bracia z Tasmanii, zawodowi pracownicy służby zdrowia, przekształcili nieużywany kampus uniwersytecki w hub medyczny dla lokalnej społeczności. Projekt ten łączy usługi zdrowotne z edukacją i wsparciem społecznym.",
+        "body": "Inicjatywa braci z Tasmanii to przykład innowacyjnego podejścia do organizacji opieki zdrowotnej na poziomie lokalnym. Przekształcenie dawnego kampusu uniwersyteckiego w centrum zdrowia pozwala na integrację usług medycznych, rehabilitacyjnych i edukacyjnych w jednym miejscu.\n\nProjekt ten odpowiada na rosnące potrzeby społeczności w odległych regionach, gdzie dostęp do specjalistycznej opieki jest ograniczony. Mieszkańcy mogą korzystać z szerokiego zakresu usług, od podstawowej opieki medycznej po wsparcie psychologiczne, co poprawia jakość życia i redukuje koszty transportu do dużych miast.\n\nSukces tego przedsięwzięcia może stać się modelem dla innych regionów Australii i nie tylko. Władze lokalne i państwowe rozważają wsparcie podobnych inicjatyw, uznając ich potencjał w budowaniu odporności społecznej i zdrowotnej.",
+        "image_query": "Tasmania health hub building",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-02/albanese-rockliff-burnie-health-hub-medical-services-centre/107450592",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "Nowa Zelandia: Wycofanie miodu mānuka po wykryciu manipulacji",
+        "category": "Gospodarka",
+        "region": "Australia i Oceania",
+        "summary": "Nowozelandzka Agencja Bezpieczeństwa Żywności zarządziła wycofanie partii miodu mānuka po wykryciu manipulacji. Sytuacja jest rzadka, ale budzi obawy o reputację nowozelandzkiego eksportu.",
+        "body": "Wycofanie miodu mānuka z rynku to poważny incydent dla nowozelandzkiego sektora eksportowego, który opiera swoją reputację na jakości i autentyczności produktów. Agencja Bezpieczeństwa Żywności podkreśla, że sytuacja jest rzadka, ale wymaga zdecydowanych działań, aby chronić konsumentów i producentów.\n\nManipulacja miodem może wynikać z prób oszustwa lub błędów w procesie produkcji. Eksperci ds. jakości żywności apelują o wzmocnienie kontroli i certyfikacji, aby zapobiec podobnym incydentom w przyszłości i utrzymać zaufanie rynków międzynarodowych.\n\nNowozelandzki rząd i branża miiodowa współpracują, aby ustalić przyczyny incydentu i wdrożyć nowe standardy bezpieczeństwa. Sukces w rozwiązaniu tego problemu będzie kluczowy dla utrzymania pozycji Nowej Zelandii jako lidera w eksporcie wysokiej jakości miodu.",
+        "image_query": "manuka honey jar",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/health/2960636/recall-ordered-for-repugnant-manuka-honey-tampering",
+        "image_url": "",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Chiny testują nową broń kosmiczną, ostrzegają USA",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Zrujnowane miasta w Sudanie: mieszkańcy wracają do Bara i al-Obei",
+      "url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Azbest w powietrzu Ukrainy – ukryty kryzys zdrowotny",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Chuck Schumer wybrany na lidera większości w Senacie USA",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Lockout w Major League Baseball – zagrożenie sezonem 2027",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap"
+    },
+    {
+      "title": "Monochrome Watches: Furlan Marri Community Design Lab – zegarek kształtowany przez sp",
+      "url": "https://monochrome-watches.com/furlan-marri-community-design-lab-watch-designed-by-collectors-votes-three-hand-introducing-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Supernowa z 1181 roku ujawniona w najdrobniejszych szczegółach",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    },
+    {
+      "title": "Ars Technica: Xerox ukrywa niebezpieczne QR kody – zagrożenie dla użytkowników ",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
+    },
+    {
+      "title": "International Railway Journal: Program Gateway osiąga kamienie milowe – budowa mostu i tunelu po",
+      "url": "https://www.railjournal.com/infrastructure/gateway-programme-achieves-bridge-and-tunnelling-milestones/"
+    },
+    {
+      "title": "BBC Europe: Hiszpania: Konserwatyści zapowiadają stabilne rządy bez kompromis",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Estonia zamyka granicę z Rosją, rodząc dylematy dla rodzin po obu",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Kabel energetyczny Grecja-Cypria-Izrael napotyka polityczne i fin",
+      "url": "https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Śmierć Warrena Buffetta: koniec ery legendarnego inwestora",
+      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: FAA wyjaśnia przyczyny listopadowego wstrzymania ruchu lotniczego",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control"
+    },
+    {
+      "title": "NPR News: Sąd Najwyższy USA rozważa sprawę konfiskaty samolotu za przewóz p",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine"
+    },
+    {
+      "title": "BBC Latin America: Salwador: Rozpoczyna się masowy proces ponad 560 podejrzanych o p",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Haiti: Siły bezpieczeństwa atakują bastion gangu w dzielnicy Gran",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Gwatemala: Zwolniono 144 policjantów w ramach reformy sił bezpiec",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Korea Północna i Chiny zapowiadają zacieśnienie więzi podczas pie",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Japonia: Chińczyk oskarżony o morderstwo po pchnięciu kobiety na ",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Indie i Pakistan: Rivalizacja rozszerza się na usługi streamingow",
+      "url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Uganda: Zmarł legendarny muzyk Jose Chameleone w wieku 47 lat",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Tanzania: Ojciec i ksiądz skazani na śmierć za morderstwo dziewcz",
+      "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Nigeria: Akcje Dangote rosną o 30% po historycznym IPO",
+      "url": "http://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/"
+    },
+    {
+      "title": "ABC News Australia: Tasmania: Bracia realizują marzenie o centrum zdrowia na dawnym k",
+      "url": "https://www.abc.net.au/news/2026-12-02/albanese-rockliff-burnie-health-hub-medical-services-centre/107450592"
+    },
+    {
+      "title": "Radio New Zealand: Nowa Zelandia: Wycofanie miodu mānuka po wykryciu manipulacji",
+      "url": "https://www.rnz.co.nz/news/health/2960636/recall-ordered-for-repugnant-manuka-honey-tampering"
+    }
+  ],
+  "issue_number": 9
+}
