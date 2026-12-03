@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-03",
+  "editorial_lead": "Dziś świat obserwuje intensyfikację konfliktów na Ukrainie, jednocześnie śledząc przełomy w technologii i nauce. Równocześnie liderzy międzynarodowi apelują o bezpieczeństwo cybernetyczne i rozwój infrastruktury transportowej.",
+  "top5": [
+    {
+      "title": "Tech Giants Urge Shift to Post-Quantum Encryption After US Warning",
+      "category": "Technology",
+      "region": "Global",
+      "summary": "Amazon, Apple, Google and others call for immediate adoption of post‑quantum cryptography after NSA warns of future quantum threats.",
+      "body": "In a rare joint statement, Amazon, Apple, Google, Microsoft, and other tech giants announced a coordinated push toward post‑quantum cryptography, citing the imminent threat posed by quantum computers.\n\nThe NSA’s warning that current encryption could be broken within the next decade has prompted the industry to accelerate research into quantum‑resistant algorithms.\n\nAdopting these new standards is expected to safeguard everything from banking transactions to government communications, but the transition will require significant investment and global cooperation.",
+      "image_query": "post quantum encryption",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Defence_%26_Aerospace_SES_2025%2C_Bangalore_International_Exhibition_Centre_76.jpg/960px-Defence_%26_Aerospace_SES_2025%2C_Bangalore_International_Exhibition_Centre_76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Rubio Warns Ukraine War Risks Spreading into Other Countries",
+      "category": "International Relations",
+      "region": "Europe",
+      "summary": "US Secretary of State at NATO summit cautions that Russian aggression could spill over to neighboring states.",
+      "body": "At a NATO summit in Brussels, US Secretary of State Antony Blinken cautioned that Russian aggression in Ukraine could spill over into neighboring countries, raising alarms among European allies.\n\nBlinken emphasized the need for a unified deterrence strategy and urged member states to maintain robust defense postures.\n\nThe warning comes amid escalating tensions and calls for increased military aid to Ukraine.",
+      "image_query": "NATO summit",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/NATO_Summit_2025_%2854609752197%29.jpg/960px-NATO_Summit_2025_%2854609752197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "German Embassy in Kyiv Damaged as 25 Killed in Russian Attacks",
+      "category": "Conflict",
+      "region": "Europe",
+      "summary": "The German embassy suffered damage amid Russian strikes that killed 25 civilians across Ukraine.",
+      "body": "The German embassy in Kyiv suffered significant damage during a series of Russian airstrikes that also claimed 25 civilian lives across Ukraine.\n\nBerlin’s diplomatic mission was hit by a drone attack that destroyed parts of its chancery and disrupted consular services.\n\nThe incident underscores the broader pattern of targeted attacks on foreign embassies, prompting calls for heightened security measures.",
+      "image_query": "German embassy Kyiv",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Embassy_of_Germany_in_Kyiv.jpg/960px-Embassy_of_Germany_in_Kyiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Trump Pardons Boxing Legend Joe Louis Over Tax Issues",
+      "category": "Sports",
+      "region": "US",
+      "summary": "President Donald Trump granted a presidential pardon to former heavyweight champion Joe Louis, citing unresolved tax disputes.",
+      "body": "President Donald Trump granted a presidential pardon to former heavyweight champion Joe Louis, citing unresolved tax disputes that had plagued the boxer’s legacy.\n\nThe pardon, announced on the 100th anniversary of Louis’s first world title, was hailed by some as a gesture of respect for a sports icon.\n\nCritics argue that the move sets a precedent for leniency toward high‑profile figures with financial controversies.",
+      "image_query": "Joe Louis boxing",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ezzard_Charles_vs_Joe_Louis_1950.jpg/960px-Ezzard_Charles_vs_Joe_Louis_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Ukraine Launches Hundreds of Drones at Russia as Moscow Hits Black Sea Ships",
+      "category": "Conflict",
+      "region": "Europe",
+      "summary": "Ukraine fired a massive swarm of drones at Russian forces while Moscow retaliated by striking Black Sea shipping lanes.",
+      "body": "Ukraine launched a massive swarm of drones at Russian forces, targeting both military installations and civilian infrastructure, while Moscow retaliated by striking Black Sea shipping lanes.\n\nThe Ukrainian offensive, involving hundreds of unmanned aircraft, aimed to disrupt Russian supply chains and demonstrate technological resilience.\n\nRussian forces reported downing 918 drones overnight, but the scale of the attack signals a new phase in the aerial dimension of the conflict.",
+      "image_query": "drone swarm Ukraine",
+      "sources": [
+        "France 24"
+      ],
+      "source_url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D0%A0%D1%96%D0%B9_%D0%BD%D0%B0_%D0%B7%D0%B5%D0%BC%D0%BB%D1%96_03.jpg/960px-%D0%A0%D1%96%D0%B9_%D0%BD%D0%B0_%D0%B7%D0%B5%D0%BC%D0%BB%D1%96_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "One-Off Parmigiani Fleurier L'Ondine Pocket Watch: A Vintage Heart Reborn",
+      "category": "Watchmaking",
+      "region": "Global",
+      "summary": "The limited‑edition pocket watch showcases Parmigiani Fleurier’s mastery of historical movements.",
+      "body": "Parmigiani Fleurier’s one‑off L’Ondine pocket watch, unveiled on December 2, 2026, showcases the brand’s dedication to preserving historical movements.\n\nThe watch features a minute repeater and a hand‑guillotined dial, crafted from a collection of antique components amassed by founder Michel Parmigiani.\n\nLimited to a single unit, the L’Ondine represents a fusion of traditional watchmaking and contemporary design, appealing to collectors seeking exclusivity.",
+      "image_query": "Parmigiani Fleurier pocket watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/a-vintage-heart-reborn-inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-introducing/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Scientists Grow Potatoes in Simulated Moon Soil with Remarkable Results",
+      "category": "Space Science",
+      "region": "Global",
+      "summary": "NASA‑funded researchers grew potatoes on lunar‑soil simulant, opening possibilities for extraterrestrial agriculture.",
+      "body": "NASA‑funded scientists successfully cultivated potatoes in a simulated lunar regolith, demonstrating the feasibility of extraterrestrial agriculture.\n\nBy adding 30% vermicompost to the lunar soil analogue, researchers achieved yields comparable to Earth‑grown potatoes, a breakthrough for long‑term space missions.\n\nThe study, published in ScienceDaily, suggests that future lunar bases could produce fresh produce, reducing reliance on Earth‑sourced supplies.",
+      "image_query": "potatoes lunar soil",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Chinas Recent Space Weapon Test Raises Security Concerns",
+      "category": "Security",
+      "region": "Asia",
+      "summary": "China demonstrated a space‑based weapon, prompting questions about future space militarization.",
+      "body": "China conducted a space‑based weapon test in late October, raising concerns about the militarization of outer space.\n\nThe demonstration involved a satellite equipped with a directed‑energy system capable of targeting ground assets, according to reports from Ars Technica.\n\nThe test has prompted international debate over space arms control agreements and the potential for a new space arms race.",
+      "image_query": "China space weapon",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/China_lake.jpg/960px-China_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "China Opens New High-Speed Lines in Anhui Province",
+      "category": "Transportation",
+      "region": "Asia",
+      "summary": "Three new 350 km/h high‑speed rail lines opened in Anhui province, boosting regional connectivity.",
+      "body": "Three new 350 km/h high‑speed rail lines opened in Anhui province, including the Huaibei‑Bengbu corridor, marking a significant expansion of China’s rail network.\n\nThe projects, completed in late November, are expected to cut travel times between major cities and stimulate regional economic development.\n\nThe expansion reflects China’s ongoing commitment to high‑speed rail as a cornerstone of its transportation infrastructure.",
+      "image_query": "Anhui high speed rail",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/china-opens-new-high-speed-lines-in-anhui-province/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/201705_Beijing-Shanghai_High-Speed_Railway_in_Changhuaiwei.jpg/960px-201705_Beijing-Shanghai_High-Speed_Railway_in_Changhuaiwei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Norwegia odwołuje przewodniczącego Nagrody Nobla dla Pokoju",
+        "category": "Kultura",
+        "region": "Europa",
+        "summary": "Jørgen Watne Frydnes został niespodziewanie usunięty ze stanowiska przewodniczącego Komitetu Noblowskiego. Decyzja wywołała debatę o niezależności i przejrzystości przyznawania nagrody.",
+        "body": "Komitet Noblowski podjął decyzję po wewnętrznej analizie, w której podkreślono potrzebę odświeżenia struktury zarządzania. Frydnes, znany z działań na rzecz praw człowieka, był krytykowany za rzekome powiązania polityczne.\n\nReakcje międzynarodowe były mieszane – niektórzy uznali krok za niezbędny, aby przywrócić zaufanie, inni za zagrożenie autonomii nagrody. Eksperci podkreślają, że transparentność w procesie wyboru jest kluczowa dla utrzymania prestiżu Nagrody Nobla.\n\nW Norwegii debata przeniosła się na forum publiczne, gdzie politycy i społeczeństwo dyskutują o przyszłości nagrody oraz o roli Norwegii w jej zarządzaniu. Nowy przewodniczący ma przed sobą wyzwanie odbudowy reputacji komitetu.",
+        "image_query": "Nobel committee meeting",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/First_meeting_Norwegian_Nobel_Committee_1905.jpg/960px-First_meeting_Norwegian_Nobel_Committee_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Azerbejdżan balansuje między Rosją a Ukrainą – nowe wyzwania gospodarcze",
+        "category": "Gospodarka",
+        "region": "Europa",
+        "summary": "Baku rozwija współpracę handlową z Ukrainą, jednocześnie utrzymując bliskie relacje z Moskwą. Działania te stawiają Azerbejdżan w trudnej sytuacji geopolitycznej i ekonomicznej.",
+        "body": "Azerbejdżan wykorzystuje swoje zasoby energetyczne, aby stać się pośrednikiem w dostawach gazu i ropy między Rosją a Ukrainą. Wzrost handlu przynosi krótkoterminowe korzyści, ale budzi obawy o reakcję Rosji.\n\nEksperci podkreślają, że Baku musi wyważać interesy obu stron, aby nie narazić się na sankcje lub utratę strategicznych partnerów. Wzrost inwestycji chińskich w regionie dodatkowo komplikuje sytuację.\n\nW perspektywie długoterminowej, Azerbejdżan planuje dywersyfikację gospodarki, rozwijając sektor technologiczny i turystyczny, aby zmniejszyć zależność od surowców energetycznych.",
+        "image_query": "Azerbaijan oil pipeline",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Azerbaijan_Pipeline.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-11"
+      },
+      {
+        "title": "Syria: generał i doradca Asada przekazani Francji pod zarzutem zbrodni wojennych",
+        "category": "Prawo",
+        "region": "Europa",
+        "summary": "Wysoki rangą oficer syryjskiego wojska oraz doradca prezydenta Asada zostali ekstradowani do Francji. Oskarżono ich o udział w ataku chemicznym z 2013 roku.",
+        "body": "Francuski sąd przyjął wniosek o ekstradycję po długotrwałym śledztwie międzynarodowym, które wykazało dowody na udział oskarżonych w użyciu broni chemicznej. Decyzja spotkała się z krytyką ze strony Kremla, który uznał ją za polityczną.\n\nOrganizacje praw człowieka podkreślają, że proces ten może stać się precedensem w egzekwowaniu odpowiedzialności za zbrodnie wojenne. Obrona oskarżonych twierdzi, że dowody są niewystarczające i że są to działania wymierzone w syryjską suwerenność.\n\nSprawa może wpłynąć na dalsze międzynarodowe postępowania przeciwko osobom odpowiedzialnym za użycie broni chemicznej, a także na relacje dyplomatyczne między Francją a Syrią.",
+        "image_query": "Syria war crimes trial",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Collective_Punishment_IS_a_Crime_%2853335065950%29.jpg/960px-Collective_Punishment_IS_a_Crime_%2853335065950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Nvidia staje przed przesłuchaniem w Kongresie – co oznacza dla branży chipów?",
+        "category": "Technologia",
+        "region": "Ameryka Północna",
+        "summary": "Prawnik Nvidii został wezwany na publiczne przesłuchanie w sprawie sprzeczności ze stanowiskiem CEO. Wydarzenie podkreśla rosnące napięcia między sektorem technologicznym a regulatorami.",
+        "body": "Kongres USA skupił się na kwestiach związanych z praktykami handlowymi i bezpieczeństwem danych w firmie Nvidia. Prawnik firmy musiał wyjaśnić, dlaczego niektóre wypowiedzi różniły się od publicznych deklaracji CEO.\n\nEksperci ostrzegają, że takie przesłuchania mogą wprowadzić nowe regulacje, które wpłyną na innowacje w dziedzinie sztucznej inteligencji i grafiki komputerowej. Firmy obawiają się, że zwiększona kontrola może spowolnić tempo rozwoju technologicznego.\n\nDla inwestorów, wydarzenie jest sygnałem do uważnego monitorowania polityki regulacyjnej w USA, co może mieć wpływ na wycenę akcji Nvidii oraz całego sektora półprzewodników.",
+        "image_query": "Nvidia headquarters hearing",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Sąd Najwyższy USA rozważa zakazy karabinów szturmowych po masowych strzelaninach",
+        "category": "Prawo",
+        "region": "Ameryka Północna",
+        "summary": "Dziewięciu sędziów Sądu Najwyższego podzieliło się w sprawie konstytucyjności zakazów broni szturmowej. Decyzja może wpłynąć na przyszłe regulacje dotyczące kontroli broni w USA.",
+        "body": "Sprawa dotyczy tego, czy zakazy dotyczące określonych modeli karabinów, takich jak AR‑15, naruszają drugą poprawkę do Konstytucji. Prokuratura argumentuje, że takie bronie są niezbędne do masowych aktów przemocy.\n\nObrońcy praw do posiadania broni podkreślają, że zakazy nie rozwiązują problemu przemocy i mogą ograniczyć prawa obywateli. Sędziowie rozważają precedensy z lat 30. i 70., które kształtowały amerykańskie prawo do posiadania broni.\n\nWynik rozprawy będzie miał szerokie konsekwencje nie tylko dla legislacji stanowej, ale także dla przyszłych prób federalnych reform w zakresie kontroli broni.",
+        "image_query": "US Supreme Court gun case",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/H.E._Dimmick_and_Company_Gun_Shop%2C_113-115_North_First_Street._-_DPLA_-_1adc4e2fd554a399273af2e8550ce36e.jpg/960px-H.E._Dimmick_and_Company_Gun_Shop%2C_113-115_North_First_Street._-_DPLA_-_1adc4e2fd554a399273af2e8550ce36e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Rekordowa temperatura w listopadzie – naukowcy ostrzegają przed przyspieszeniem zmian klimatycznych",
+        "category": "Nauka",
+        "region": "Ameryka Północna",
+        "summary": "Średnia globalna temperatura w listopadzie osiągnęła poziom przewidywany dopiero w latach 2030‑tych. Naukowcy określają to jako „przerażające” i wzywają do natychmiastowych działań.",
+        "body": "Dane z sieci pomiarowej wykazały, że listopad 2026 roku był najcieplejszy w historii obserwacji, przekraczając prognozy modeli klimatycznych o kilka stopni Celsjusza. Eksperci wskazują na intensyfikację fal upałów i topnienie lodowców.\n\nBadacze podkreślają, że taki przyspieszenie zmian klimatycznych zwiększa ryzyko ekstremalnych zjawisk pogodowych, takich jak susze, pożary i powodzie. W raporcie zwracają uwagę na konieczność redukcji emisji gazów cieplarnianych i przyspieszenia transformacji energetycznej.\n\nPolitycy i liderzy biznesu zostali wezwani do podjęcia konkretnych kroków, w tym inwestycji w odnawialne źródła energii i wprowadzania bardziej rygorystycznych norm emisji, aby uniknąć dalszego pogłębiania kryzysu klimatycznego.",
+        "image_query": "record November heat",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/AHL_Stockton_Heat_vs_San_Antonio_Rampage_%2850573371913%29.jpg/960px-AHL_Stockton_Heat_vs_San_Antonio_Rampage_%2850573371913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Była pierwsza dama Paragwaju oskarżona o pranie pieniędzy po upadku banku Ueno",
+        "category": "Prawo",
+        "region": "Ameryka Południowa",
+        "summary": "Leticia Ocampos, żona byłego prezydenta Santiago Peña, została formalnie oskarżona o udział w praniu pieniędzy po upadku banku Ueno. Sprawa wywołała falę protestów i debat o korupcji w kraju.",
+        "body": "Prokuratura twierdzi, że Ocampos współpracowała z grupą finansową, aby ukrywać nielegalne fundusze po zamknięciu banku. Dokumenty śledcze wskazują na transfery pieniężne pomiędzy spółkami powiązanymi z rodziną prezydenta.\n\nOpozycja wykorzystuje sprawę jako dowód na potrzebę reformy systemu bankowego i większej przejrzystości w polityce. Rząd zapowiada, że będzie współpracował z międzynarodowymi organami ścigania.\n\nJeśli zostanie skazana, Ocampos może otrzymać surową karę więzienia, co może mieć wpływ na przyszłe wybory i pozycję polityczną byłego prezydenta Peña.",
+        "image_query": "Paraguay former first lady",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/20181202paraguay18.jpg/960px-20181202paraguay18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Producenci wołowiny Mercosur bronią brazylijskiego mięsa przed krytyką Macrona",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Forum Mercosur odrzuciło zarzuty francuskiego prezydenta o dopingu brazylijskiej wołowiny. Organizacja podkreśla, że restrykcje UE są nieuzasadnione i szkodzą handlowi.",
+        "body": "Prezydent Macron zarzucił brazylijskim eksporterom stosowanie niedozwolonych środków w hodowli, co doprowadziło do tymczasowego zakazu importu do UE. Mercosur argumentuje, że wszystkie produkty spełniają międzynarodowe normy bezpieczeństwa żywności.\n\nW odpowiedzi, producenci brazylijscy zapowiedzieli podjęcie kroków prawnych przeciwko UE, a także wzmocnienie kontroli jakości. Spotkania w Montevideo mają na celu wypracowanie wspólnego stanowiska wobec unijnych regulacji.\n\nSpór ma potencjał wpłynąć na globalny rynek mięsa, zwłaszcza w kontekście rosnącego popytu na białko zwierzęce w Azji i Afryce, co czyni rozwiązanie tego konfliktu kluczowym dla stabilności handlowej regionu.",
+        "image_query": "Mercosur beef trade",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/03/mercosur-beef-producers-and-meatpackers-reject-macron-s-criticism-of-brazilian-beef?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Lot deportacyjny z Chile, Argentyny i Brazylii utknął w Bogocie – pasażerowie wrócili do USA",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Samolot z pasażerami z Chile, Argentyny i Brazylii został zmuszony do przylotu awaryjnego w Bogocie z powodu usterki technicznej. Po 33 godzinach przestoju podróżni zostali odesłani z powrotem do Stanów Zjednoczonych.",
+        "body": "Lot, organizowany przez amerykańską agencję ICE, miał na celu przetransportowanie około 130 migrantów do USA. Awaria silnika spowodowała, że samolot nie mógł kontynuować lotu, co wywołało kryzys logistyczny i humanitarny.\n\nWładze kolumbijskie zapewniły pasażerom tymczasowe zakwaterowanie i wyżywienie, jednocześnie koordynując naprawę samolotu. Po rozwiązaniu problemu technicznego, migranci zostali przetransportowani do punktu odbioru w USA.\n\nIncydent podkreśla wyzwania związane z migracją w Ameryce Łacińskiej oraz potrzebę lepszej infrastruktury i procedur w zakresie transportu osób nielegalnych, co może wpłynąć na przyszłe polityki migracyjne regionu.",
+        "image_query": "deportation flight Bogotá",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/02/deportation-flight-with-chileans-argentines-and-brazilians-stranded-in-bogota-and-returned-to-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Chiny zwalczają półśrodowiskowe mikrodramy – pół miliona usuniętych",
+        "category": "Kultura",
+        "region": "Azja",
+        "summary": "Chińskie władze podjęły szeroko zakrojony program usuwania mikrodramów uznanych za nieodpowiednie. W ciągu kilku miesięcy wyeliminowano ponad pięćset tysięcy kontrowersyjnych treści.",
+        "body": "Mikrodramy, krótkie filmy popularne w aplikacjach społecznościowych, były krytykowane za promowanie wulgaryzmów i schematów zachowań uznanych za nieodpowiednie. Chiński regulator kultury wydał wytyczne, które określają, które tematy i style są niedozwolone.\n\nW wyniku działań, platformy takie jak Douyin i Kuaishou przeprowadziły masowe czyszczenie swoich baz danych, usuwając treści uznane za „kryminalne” lub „szkodliwe”. Firmy technologiczne zgłosiły, że proces wymagał znacznych nakładów finansowych i technicznych.\n\nEksperci ostrzegają, że takie interwencje mogą ograniczyć kreatywność i wolność wyrazu w chińskim internecie, ale jednocześnie podkreślają, że rząd postrzega to jako ochronę społeczną i moralną.",
+        "image_query": "China microdrama crackdown",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Nepal potwierdza tysiące ofiar powodzi – nowe wyzwania dla systemu ratunkowego",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "Po powodzi w sierpniu w Nepalu, władze oficjalnie potwierdziły śmierć kilku tysięcy osób. Katastrofa uwypukliła braki w infrastrukturze i potrzebę modernizacji systemów ostrzegania.",
+        "body": "W wyniku gwałtownych opadów i lawin błotnych, w wielu regionach Nepalu doszło do zniszczenia dróg, mostów i domów. Lokalne służby ratunkowe, często pozbawione odpowiedniego sprzętu, musiały polegać na międzynarodowej pomocy.\n\nRząd ogłosił plan inwestycji w systemy wczesnego ostrzegania oraz wzmocnienie infrastruktury krytycznej, w tym budowę nowych tam i podnoszenie poziomu podnoszenia rzek. Organizacje humanitarne apelują o zwiększenie funduszy na pomoc ofiarom.\n\nAnalizy wskazują, że zmiany klimatyczne zwiększają częstotliwość ekstremalnych zjawisk pogodowych w Himalajach, co wymaga długoterminowych strategii adaptacyjnych i współpracy regionalnej.",
+        "image_query": "Nepal flood victims",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Donate_to_flood_victims_of_Nepal%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-20"
+      },
+      {
+        "title": "Indie: Rajya Sabha głosuje nad delimitation – co to oznacza dla polityki?",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Indyjski parlament wybrał się na głosowanie w sprawie delimitation, czyli podziału okręgów wyborczych. Decyzja może przekształcić układ sił politycznych w kraju.",
+        "body": "Delimitation w Indiach ma na celu zrewidowanie granic wyborczych w oparciu o najnowsze dane demograficzne, co może wpłynąć na liczbę mandatów przydzielonych poszczególnym partiom. Rząd podkreśla, że zmiany mają zapewnić lepszą reprezentację rosnącej populacji.\n\nPartie opozycyjne wyrażają obawy, że nowe granice mogą faworyzować partię rządzącą, zwiększając jej przewagę w wyborach parlamentarnych. Różne grupy społeczne, w tym mniejszości etniczne, domagają się transparentnego procesu i udziału obywateli.\n\nEksperci przewidują, że wynik głosowania będzie miał wpływ na najbliższe wybory ogólnokrajowe, a także na politykę gospodarczą i społeczną, zwłaszcza w kontekście rosnących napięć regionalnych i wyzwań ekonomicznych.",
+        "image_query": "India Rajya Sabha voting",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/india-rajya-sabha-to-vote-on-delimitation-after-fiery-late-night-debate/live-80125171?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tanuj_punia.jpg/960px-Tanuj_punia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Migranci z Afryki Zachodniej giną w tragicznej podróży na Wyspy Kanaryjskie",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "W listopadzie 15 754 migrantów z Afryki Zachodniej dotarło do Hiszpanii, zginęło wielu w niebezpiecznych warunkach morskich. Tragedia podkreśla rosnące napięcia migracyjne w regionie.",
+        "body": "Migrantów przyciągają perspektywy lepszych warunków życia w Europie, jednak podróż łodzią w otwartym oceanie jest niezwykle ryzykowna. Wiele z zatopionych jednostek nie było wyposażonych w podstawowe środki bezpieczeństwa.\n\nHiszpańskie władze podkreśliły potrzebę wzmocnienia patroli morskich oraz współpracy z krajami tranzytowymi, aby ograniczyć nielegalne przeprawy. Organizacje humanitarne apelują o zwiększenie pomocy w krajach pochodzenia, aby zmniejszyć presję migracyjną.\n\nIncydent wywołał debatę w Unii Europejskiej na temat polityki azylowej i podziału odpowiedzialności za przyjmowanie uchodźców, co może prowadzić do zmian w prawie migracyjnym.",
+        "image_query": "Canary Islands migrants boat",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "Kryzys paliwowy w Malawi – kolejki przy stacjach i rosnące ceny",
+        "category": "Gospodarka",
+        "region": "Afryka",
+        "summary": "Malawi zmaga się z chronicznymi brakami paliwa, co prowadzi do długich kolejek i podwyżek cen. Problem jest powiązany z niedoborem walut zagranicznych i słabą infrastrukturą.",
+        "body": "Kolejki przy stacjach benzynowych trwają nawet kilka godzin, a kierowcy często muszą szukać alternatywnych źródeł energii. Wzrost cen wpływa na koszty transportu, co z kolei podnosi ceny żywności i innych podstawowych produktów.\n\nRząd Malawi ogłosił plan reformy sektora energetycznego, w tym poszukiwania nowych dostawców i zwiększenia rezerw walutowych. Międzynarodowi partnerzy, w tym Międzynarodowy Fundusz Walutowy, oferują wsparcie techniczne i finansowe.\n\nEksperci ostrzegają, że bez długoterminowych rozwiązań, kryzys może pogłębić ubóstwo i destabilizację społeczną, zwiększając ryzyko protestów i niepokojów społecznych.",
+        "image_query": "Malawi fuel shortage",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Drought_in_the_Zambezi_Basin_%28MODIS_2024-04-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-23"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "Al Jazeera: Tech Giants Urge Shift to Post-Quantum Encryption After US Warnin",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss"
+    },
+    {
+      "title": "BBC World: Rubio Warns Ukraine War Risks Spreading into Other Countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: German Embassy in Kyiv Damaged as 25 Killed in Russian Attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Trump Pardons Boxing Legend Joe Louis Over Tax Issues",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trump-pardons-boxing-legend-joe-louis-over-tax-issues?traffic_source=rss"
+    },
+    {
+      "title": "France 24: Ukraine Launches Hundreds of Drones at Russia as Moscow Hits Blac",
+      "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+    },
+    {
+      "title": "Monochrome Watches: One-Off Parmigiani Fleurier L'Ondine Pocket Watch: A Vintage Hear",
+      "url": "https://monochrome-watches.com/a-vintage-heart-reborn-inside-the-one-off-parmigiani-fleurier-l-ondine-pocket-watch-chronograph-minute-repeater-introducing/"
+    },
+    {
+      "title": "ScienceDaily: Scientists Grow Potatoes in Simulated Moon Soil with Remarkable R",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "title": "Ars Technica: Chinas Recent Space Weapon Test Raises Security Concerns",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    },
+    {
+      "title": "International Railway Journal: China Opens New High-Speed Lines in Anhui Province",
+      "url": "https://www.railjournal.com/passenger/high-speed/china-opens-new-high-speed-lines-in-anhui-province/"
+    },
+    {
+      "title": "BBC Europe: Norwegia odwołuje przewodniczącego Nagrody Nobla dla Pokoju",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Azerbejdżan balansuje między Rosją a Ukrainą – nowe wyzwania gosp",
+      "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Syria: generał i doradca Asada przekazani Francji pod zarzutem zb",
+      "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Nvidia staje przed przesłuchaniem w Kongresie – co oznacza dla br",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Sąd Najwyższy USA rozważa zakazy karabinów szturmowych po masowyc",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Rekordowa temperatura w listopadzie – naukowcy ostrzegają przed p",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+    },
+    {
+      "title": "BBC Latin America: Była pierwsza dama Paragwaju oskarżona o pranie pieniędzy po upad",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Producenci wołowiny Mercosur bronią brazylijskiego mięsa przed kr",
+      "url": "https://en.mercopress.com/2026/12/03/mercosur-beef-producers-and-meatpackers-reject-macron-s-criticism-of-brazilian-beef?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Lot deportacyjny z Chile, Argentyny i Brazylii utknął w Bogocie –",
+      "url": "https://en.mercopress.com/2026/12/02/deportation-flight-with-chileans-argentines-and-brazilians-stranded-in-bogota-and-returned-to-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Chiny zwalczają półśrodowiskowe mikrodramy – pół miliona usunięty",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Nepal potwierdza tysiące ofiar powodzi – nowe wyzwania dla system",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Indie: Rajya Sabha głosuje nad delimitation – co to oznacza dla p",
+      "url": "https://www.dw.com/en/india-rajya-sabha-to-vote-on-delimitation-after-fiery-late-night-debate/live-80125171?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Migranci z Afryki Zachodniej giną w tragicznej podróży na Wyspy K",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Kryzys paliwowy w Malawi – kolejki przy stacjach i rosnące ceny",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "issue_number": 10
+}
