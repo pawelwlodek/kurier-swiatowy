@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "issue_number": 11,
+      "headline": "Jensen Huang przyznał, że chipy AI były przemycane do Chin"
+    },
+    {
       "date": "2026-12-03",
       "issue_number": 10,
       "headline": "Tech Giants Urge Shift to Post-Quantum Encryption After US Warning"

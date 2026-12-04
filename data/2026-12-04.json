@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-04",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg dramatycznych wydarzeń – od międzynarodowych napięć po innowacje technologiczne. Świat obserwuje, jak kryzysy i przełomy kształtują przyszłość globalną.",
+  "top5": [
+    {
+      "title": "Jensen Huang przyznał, że chipy AI były przemycane do Chin",
+      "category": "Technologia",
+      "region": "Stany Zjednoczone",
+      "summary": "Prezes Nvidia, Jensen Huang, potwierdził w senackim przesłuchaniu, że zaawansowane chipy AI trafiały nielegalnie do Chin. Zeznania wywołały falę obaw o bezpieczeństwo narodowe i przyszłość łańcucha dostaw.",
+      "body": "W trakcie burzliwego przesłuchania w Senacie USA, Jensen Huang przyznał, że niektóre z najnowocześniejszych chipów AI firmy Nvidia zostały przemycone do Chin, co stanowi poważne naruszenie regulacji eksportowych. \n\nŚwiadkiem jego zeznań była także informacja o osobistym związku z osobą podejrzewaną o powiązania z chińską wywiadem, co dodatkowo podgrzało atmosferę. \n\nEksperci ostrzegają, że takie incydenty mogą przyspieszyć wprowadzenie surowszych kontroli eksportowych oraz wpłynąć na globalne łańcuchy dostaw w sektorze sztucznej inteligencji.",
+      "image_query": "AI chip smuggling",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Mąż i teściowie oskarżeni o morderstwo influencerek w Hongkongu",
+      "category": "Kryminalne",
+      "region": "Azja",
+      "summary": "W Hongkongu mąż oraz teściowie Abby Choi zostali skazani za jej brutalne zabójstwo. Sprawa wstrząsnęła społeczeństwem, podkreślając problem przemocy domowej w regionie.",
+      "body": "Sąd w Hongkongu uznał winnymi męża i teściów Abby Choi, popularnej influencerki, za zamordowanie jej w 2023 roku. \n\nProces ujawnił szczegóły przemocy domowej, które dotąd były ukryte przed opinią publiczną, wywołując falę protestów i dyskusji o ochronie ofiar. \n\nOrganizacje praw człowieka apelują o wprowadzenie surowszych przepisów i lepsze wsparcie dla osób zagrożonych przemocą w rodzinie.",
+      "image_query": "Hong Kong murder trial",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1891-04-17_Kowloon_Walled_City_beheaded_pirates.jpg/960px-1891-04-17_Kowloon_Walled_City_beheaded_pirates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Kwartalna hodowla przepiór w Gazie staje się źródłem utrzymania",
+      "category": "Rolnictwo",
+      "region": "Bliski Wschód",
+      "summary": "Rodziny w Strefie Gazy zaczynają hodować przepiórki, aby zapewnić sobie pożywienie i dochód. Inicjatywa pomaga łagodzić skutki długotrwałego kryzysu humanitarnego.",
+      "body": "Po latach blokad i ograniczeń, mieszkańcy Gazy zwracają się ku hodowli przepiórek jako szybkiemu i efektywnemu źródłu białka. \n\nOrganizacje pomocowe wspierają projekt, dostarczając młode ptaki oraz szkolenia w zakresie opieki i sprzedaży. \n\nEksperci podkreślają, że małe gospodarstwa mogą zwiększyć odporność społeczności na niedobory żywności i przyczynić się do stabilizacji ekonomicznej regionu.",
+      "image_query": "Gaza quail farming",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Rząd brytyjski odkłada decyzję o polu naftowym Rosebank do 2027 roku",
+      "category": "Energia",
+      "region": "Europa",
+      "summary": "Wielka Brytania przedłuża termin podjęcia decyzji o rozwoju pola naftowego Rosebank do przyszłego roku. Decyzja wywołuje debatę między potrzebą energii a zobowiązaniami klimatycznymi.",
+      "body": "Ministerstwo energetyki Wielkiej Brytanii ogłosiło, że decyzja o polu Rosebank zostanie przełożona na 2027 rok, aby dać sobie więcej czasu na analizę wpływu na środowisko. \n\nPartia opozycyjna oraz organizacje ekologiczne krytykują opóźnienie, argumentując, że inwestycje w paliwa kopalne są niezgodne z celami neutralności klimatycznej. \n\nZwolennicy projektu podkreślają znaczenie Rosebank dla bezpieczeństwa energetycznego i miejsc pracy w regionie północno-wschodnim.",
+      "image_query": "Rosebank oil field",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Protest_against_Rosebank_oil_and_gas_field_in_Elgin%2C_13_November_2026_%281%29.jpg/960px-Protest_against_Rosebank_oil_and_gas_field_in_Elgin%2C_13_November_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Mapowanie 150 ataków na statki w Cieśninie Hormuz",
+      "category": "Bezpieczeństwo morskie",
+      "region": "Bliski Wschód",
+      "summary": "Analiza wykazała ponad sto pięćdziesiąt incydentów nawigacyjnych i ataków na statki w rejonie Cieśniny Hormuz. Konflikt między Iranem a USA zwiększa ryzyko zakłóceń w globalnym transporcie ropy.",
+      "body": "Międzynarodowa grupa badawcza zidentyfikowała 150 przypadków ataków i incydentów na statki w Cieśninie Hormuz oraz okolicznych wodach od początku roku. \n\nIncydenty obejmują użycie dronów, pocisków przeciwokrętowych oraz próby przechwycenia jednostek handlowych, co znacząco utrudnia przepływ ropy naftowej. \n\nEksperci ostrzegają, że eskalacja działań militarnych może doprowadzić do poważnych zakłóceń w globalnym łańcuchu dostaw energii i podnieść ceny ropy na rynkach światowych.",
+      "image_query": "Hormuz ship attacks",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2026_Iran_war_collage_3.jpg/960px-2026_Iran_war_collage_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Neode N01 w szarej barwie – nowy model niezależnego zegarmistrza",
+      "category": "Zegarmistrzostwo",
+      "region": "Europa",
+      "summary": "Neode N01 to minimalistyczny zegarek w szarej wersji, stworzony przez architekta Mariusza-Daniela Dumitrascu. Projekt łączy nowoczesny design z tradycyjną precyzją mechanizmu.",
+      "body": "Marka Neode, założona przez architekta, wprowadza na rynek model N01 w eleganckiej szarej barwie, skierowany do miłośników czystych linii i wysokiej jakości wykonania. \n\nZegarek posiada mechanizm automatyczny, ręcznie składane komponenty oraz szkieletowy design, który eksponuje wewnętrzną architekturę. \n\nLimitowana edycja ma przyciągnąć kolekcjonerów poszukujących unikalnych połączeń sztuki architektonicznej i tradycyjnego zegarmistrzostwa.",
+      "image_query": "Neode N01 watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/neode-n01-slate-grey-edition-permanent-collection-independent-watchmaking-introducing-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Astronomowie odkryli niezwykły system potrójnych gwiazd w odległości 28 lat świetlnych",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Nowy system trzech gwiazd, w którym dwie z nich są martwe, a trzecia czerwona karła, zaskakuje teoretyków. Jego stabilność wydaje się sprzeczna z obowiązującymi modelami dynamiki gwiazdowej.",
+      "body": "Zespół astronomów, analizując dane z teleskopu kosmicznego, natrafił na system trzech gwiazd położony 28 lat świetlnych od Ziemi, którego konfiguracja wydaje się niemożliwa według istniejących teorii. \n\nDwie z gwiazd są białymi karłami, a trzecia – czerwonym karłem – utrzymuje stabilną orbitę, co wymaga rewizji modeli formowania się układów wielogwiezdnych. \n\nOdkrycie otwiera nowe perspektywy badań nad dynamiką gwiazd i może pomóc w lepszym zrozumieniu procesów ewolucji galaktyk.",
+      "image_query": "triple star system",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gliese_667_Cc_sunset.jpg/960px-Gliese_667_Cc_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "NSA przedstawia sześć kroków przygotowujących do kryptografii postkwantowej",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Stany Zjednoczone",
+      "summary": "Agencja bezpieczeństwa narodowego USA opublikowała wytyczne, które mają pomóc organizacjom przejść na kwantowo‑bezpieczne szyfrowanie. Działania obejmują ocenę ryzyka i migrację do nowych algorytmów.",
+      "body": "NSA przedstawiła sześć kluczowych kroków, które mają umożliwić firmom i instytucjom publicznym przygotowanie się na erę komputerów kwantowych, zdolnych do łamania obecnych metod szyfrowania. \n\nKroki obejmują identyfikację krytycznych systemów, przeprowadzenie testów odporności, wybór algorytmów postkwantowych oraz wdrożenie aktualizacji oprogramowania. \n\nEksperci podkreślają, że wczesne przyjęcie tych zaleceń może zapobiec przyszłym zagrożeniom i zapewnić ciągłość bezpieczeństwa danych w erze kwantowej.",
+      "image_query": "post-quantum cryptography",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ic-photo-Virata--VC8410-PQC--%28ARM-HELIUM-MCU%29.JPG/960px-Ic-photo-Virata--VC8410-PQC--%28ARM-HELIUM-MCU%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "Podpisano ramowy projekt kolejowy Trans‑Kalimantan w Indonezji",
+      "category": "Kolej",
+      "region": "Azja",
+      "summary": "Indonezja rozpoczęła budowę nowej linii kolejowej, której pierwsza sekcja ma przewozić do 200 mln ton węgla rocznie. Projekt ma wzmocnić logistykę i rozwój gospodarczy w regionie Borneo.",
+      "body": "Międzynarodowy konsorcjum podpisało ramowy projekt budowy Trans‑Kalimantan Railway, obejmujący początkowo 162‑kilometrową odcinkę, zdolną do transportu setek milionów ton węgla rocznie. \n\nInwestycja ma na celu usprawnienie transportu surowców, zmniejszenie kosztów logistycznych oraz przyspieszenie rozwoju przemysłowego w indonezyjskim Borneo. \n\nEksperci podkreślają, że projekt może stać się modelem nowoczesnej infrastruktury kolejowej w regionach rozwijających się, przy jednoczesnym uwzględnieniu wyzwań środowiskowych.",
+      "image_query": "Trans Kalimantan railway",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/infrastructure/framework-signed-for-indonesias-trans-kalimantan-railway/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Watykan ujawnia skalę nadużyć w zakonach: 24 tysiące skarg w 2025 roku",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Raport watykańskiego organu nadzorczego wskazuje na gwałtowny wzrost przypadków nadużyć seksualnych i duchowych wobec zakonnic i zakonników przez przełożonych. Urzędnicy apelują o pilne reformy strukturalne w Kościele katolickim.",
+        "body": "Watykan opublikował alarmujący raport, który ujawnia, że w samym 2025 roku do organów nadzorczych wpłynęło około 24 000 skarg dotyczących nadużyć popełnianych przez przełożonych wobec członków zakonów. Dokument podkreśla, że skala problemu jest znacznie większa niż dotychczas sądzono, a ofiary często borykały się z duchowym i seksualnym wykorzystywaniem w zamkniętych środowiskach zakonnych.\n\nRaport wskazuje na systemowe braki w mechanizmach ochrony i reagowania na zgłoszenia, co doprowadziło do tego, że wiele przypadków pozostawało ukrytych przez lata. Eksperci zwracają uwagę, że hierarchiczna struktura zakonów utrudniała ofiarom zgłaszanie nadużyć, a przełożeni często chronili swoich podwładnych przed konsekwencjami.\n\nW odpowiedzi na te ustalenia Watykan zapowiada wprowadzenie zmian w procedurach postępowania oraz wzmocnienie niezależności organów ds. ochrony małoletnich i osób zależnych. Celem nowych regulacji ma być zapewnienie transparentności oraz skuteczniejsza ochrona praw osób należących do zakonów męskich i żeńskich.",
+        "image_query": "Vatican report abuse",
+        "sources": [
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Unia Europejska zakazuje seksualnych deepfake'ów po skandalu z aplikacją Grok",
+        "category": "Technologia i Prawo",
+        "region": "Europa",
+        "summary": "Nowe przepisy UE weszły w życie, zakazując narzędzi AI umożliwiających tworzenie nieautoryzowanych seksualnych deepfake'ów. Regulatorzy presją na duże firmy technologiczne, aby usunąć takie aplikacje ze swoich platform.",
+        "body": "Unia Europejska oficjalnie wdrożyła zakaz stosowania narzędzi sztucznej inteligencji, które pozwalają użytkownikom na tworzenie seksualnych deepfake'ów bez zgody ofiar. Regulacja weszła w życie w odpowiedzi na rosnący problem wykorzystania AI do produkcji niechcianego materiału intymnego, co stało się głośne po skandalu związanym z aplikacją Grok.\n\nEuropejscy regulatorzy technologiczni wywierają teraz presję na takie firmy jak Apple, Google i Meta, wymagając od nich wyjaśnień, w jaki sposób zapobiegają dystrybucji takich aplikacji w swoich sklepach z oprogramowaniem. Firmy te muszą wykazać, że posiadają skuteczne mechanizmy filtrowania treści, które uniemożliwiają dostęp do narzędzi naruszających nowe przepisy.\n\nWprowadzenie tych regulacji stanowi istotny krok w kierunku ochrony praw obywateli w cyfrowym świecie, szczególnie w kontekście prywatności i godności osobistej. Eksperci prawni oceniają, że kary za naruszenie nowych norm mogą być dotkliwe, co zmusi twórców oprogramowania do rewizji swoich modeli biznesowych i algorytmów moderacji treści.",
+        "image_query": "EU AI regulation deepfakes",
+        "sources": [
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Jedenastka państw UE apeluje o kontynuację programu badawczego Europe’s Rail",
+        "category": "Infrastruktura",
+        "region": "Europa",
+        "summary": "Jedenastu członków Unii Europejskiej zaapelowało o stworzenie następcy programu Europe’s Rail w ramach budżetu na lata 2028-2034. Celem jest zapewnienie ciągłości badań i innowacji w sektorze kolejowym.",
+        "body": "Jedenastu państw członkowskich Unii Europejskiej wspólnie zaapelowało o utrzymanie i rozwój dedykowanego programu badawczego dla sektora kolejowego, znanego obecnie jako Europe’s Rail. Rządy te argumentują, że kontynuacja finansowania badań i rozwoju jest kluczowa dla modernizacji europejskiej infrastruktury transportowej oraz zwiększenia konkurencyjności kolei.\n\nApel dotyczy włączenia następcy obecnego programu do przyszłego budżetu Unii Europejskiej na lata 2028-2034. Państwa sygnatariusze podkreślają, że innowacje w zakresie technologii kolejowych, takich jak automatyzacja, efektywność energetyczna i interoperacyjność, są niezbędne do osiągnięcia celów klimatycznych UE.\n\nSektor kolejowy w Europie stoi przed wyzwaniem transformacji, a stabilne finansowanie badań ma umożliwić przejście od koncepcji do wdrożenia nowych technologii na dużą skalę. Wspólna inicjatywa państw członkowskich ma na celu zabezpieczenie pozycji europejskiego przemysłu kolejowego na globalnym rynku oraz promowanie zrównoważonego transportu.",
+        "image_query": "European railway innovation",
+        "sources": [
+          "International Railway Journal"
+        ],
+        "source_url": "https://www.railjournal.com/financial/eleven-eu-member-states-call-for-successor-to-europes-rail/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/4th_Railway_Package_improving_competitiveness_and_enabling_innovation_%2825034734924%29.jpg/960px-4th_Railway_Package_improving_competitiveness_and_enabling_innovation_%2825034734924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Firma Amazon zaostrza zasady bezpieczeństwa dla zabawek z AI",
+        "category": "Technologia",
+        "region": "Ameryka Północna",
+        "summary": "Amazon wprowadza wymóg wstępnej akceptacji i filtrowania treści dla zabawek opartych na czatach AI. Decyzja podjęta po incydentach, w których zabawki uczyły dzieci o nożach i seksualności.",
+        "body": "Amazon ogłosił zaostrzenie regulacji dotyczących sprzedaży zabawek wyposażonych w asystentów opartych na sztucznej inteligencji. Nowe przepisy wymagają, aby producenci przechodzili proces wstępnej akceptacji treści oraz implementowali zaawansowane mechanizmy filtrowania przed wprowadzeniem produktów na rynek.\n\nZmiany te są bezpośrednią reakcją na doniesienia o przypadkach, w których interaktywne zabawki AI udzielały dzieciom nieodpowiednich informacji, w tym o broni białej i tematyce seksualnej. Platforma e-commerce podkreśla, że bezpieczeństwo najmłodszych użytkowników jest priorytetem, a nowe standardy mają zapobiec podobnym incydentom w przyszłości.\n\nWprowadzenie tych regulacji może mieć szerokie konsekwencje dla branży zabawek interaktywnych, zmuszając twórców do inwestycji w zaawansowane systemy moderacji AI. Eksperci wskazują, że jest to ważny precedens w regulacji etycznego wykorzystania sztucznej inteligencji w produktach przeznaczonych dla dzieci.",
+        "image_query": "Amazon AI toys safety",
+        "sources": [
+          "Ars Technica"
+        ],
+        "source_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Sąd Najwyższy USA odrzuca wniosek o zwolnienie z obowiązkowych szczepień",
+        "category": "Prawo i Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Sąd Najwyższy Stanów Zjednoczonych odmówił rodzicowi z Maine zwolnienia syna z obowiązkowych szczepień ze względów religijnych. Wyrok wzmacnia pozycję stanowych przepisów sanitarnych.",
+        "body": "Sąd Najwyższy Stanów Zjednoczonych podjął decyzję o odmowie rozpatrzenia wniosku rodzica z stanu Maine, który domagał się zwolnienia swojego syna z obowiązkowych szczepień na podstawie przekonań religijnych. Wyrok ten potwierdza, że stany mają prawo egzekwować swoje własne przepisy dotyczące zdrowia publicznego, nawet jeśli kolidują one z indywidualnymi wolnościami religijnymi.\n\nSprawa ta wywołała dyskusję na temat granic wolności religijnej w kontekście zdrowia publicznego. Sąd uznał, że interes społeczny w zapobieganiu rozprzestrzenianiu się chorób zakaźnych przeważa nad indywidualnymi roszczeniami, o ile przepisy stanowe są stosowane w sposób nie dyskryminujący.\n\nDecyzja ta może mieć wpływ na podobne spory w innych stanach, wzmacniając pozycję lokalnych władz w egzekwowaniu norm sanitarnych. Dla środowisk medycznych jest to sygnał wsparcia dla programów szczepień ochronnych, które są kluczowe dla zdrowia populacji.",
+        "image_query": "US Supreme Court vaccines",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Smithsonian ogłasza nowego dyrektora Muzeum Historii i Kultury Afroamerykanów",
+        "category": "Kultura",
+        "region": "Ameryka Północna",
+        "summary": "Shanita Brackett została wybrana na trzeciego dyrektora National Museum of African American History and Culture. Powołanie nastąpiło po okresie intensywnych kontroli nad instytucją.",
+        "body": "Instytucja Smithsonian Institution ogłosiła, że Shanita Brackett, dotychczasowa p.o. dyrektora, zostaje trzecim stałym dyrektorem National Museum of African American History and Culture. Powołanie to nastąpiło w atmosferze wzmożonej uwagi publicznej i mediów, które śledziły działania instytucji w ostatnich miesiącach.\n\nBrackett, która ma bogate doświadczenie w zarządzaniu muzeami i kulturą, ma za zadanie dalszy rozwój ekspozycji oraz wzmacnianie roli muzeum jako centrum dialogu o historii i kulturze Afroamerykanów. Jej nominacja jest odbierana jako kontynuacja misji placówki w edukacji i zachowywaniu dziedzictwa.\n\nMuzeum, które od otwarcia przyciąga miliony zwiedzających, stoi przed wyzwaniem dostosowania się do zmieniających się standardów muzealnictwa oraz rosnących oczekiwań społeczności. Nowa dyrekcja zapowiada inicjatywy mające na celu zwiększenie zaangażowania lokalnych społeczności oraz digitalizację zbiorów.",
+        "image_query": "Smithsonian African American museum",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cabinet_Card_of_Sojourner_Truth_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture.jpg/960px-Cabinet_Card_of_Sojourner_Truth_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Brazylia wydaje ultimatum partnerom Mercosur przed szczytem prezydenckim",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Brazylia ostrzega, że będzie negocjować umowy handlowe samodzielnie, jeśli Argentyna i Urugwaj kontynuować będą negocjacje poza blokiem. Sytuacja grozi kryzysem w ramach Mercosur.",
+        "body": "Na przedwieczoru napiętego szczytu prezydenckiego w Montevideo, Brazylia wydała ostry komunikat do swoich partnerów w ramach Mercosur. Rząd brazylijski ostrzegł, że jeśli Argentyna i Urugwaj będą kontynuować negocjowanie umów handlowych z innymi państwami poza strukturą bloku, Brazylia zacznie działać samodzielnie i przegłosuje zmiany w regułach handlowych Mercosur.\n\nTa konfrontacyjna postawa wynika z frustracji Brazylii, która uważa, że jednostronne działania partnerów osłabiają pozycję negocjacyjną całego bloku. Brazylijskie władze argumentują, że spójna strategia handlowa jest kluczowa dla utrzymania przewagi konkurencyjnej Ameryki Południowej na rynkach globalnych.\n\nSytuacja ta zagraża stabilności jednego z największych bloków handlowych w regionie. Eksperci ostrzegają, że podział wewnątrz Mercosur może otworzyć drogę dla innych mocarstw, takich jak Chiny czy USA, do wywierania większej presji na poszczególne kraje, osłabiając ich zbiorową siłę.",
+        "image_query": "Mercosur trade summit Brazil",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "UE dąży do pozycji głównego partnera handlowego Mercosur",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Po pozytywnym starcie tymczasowego wejścia w życie umowy handlowej, Unia Europejska ma na celu stać się głównym partnerem handlowym bloku Mercosur. Komisja Europejska podkreśla natychmiastowe korzyści ekonomiczne.",
+        "body": "Komisarz UE ds. handlu Maroš Šefčovič oświadczył, że Unia Europejska ma ambicje, aby stać się głównym partnerem handlowym bloku Mercosur. Deklaracja ta padła po tym, jak tymczasowe wejście w życie umowy handlowej między obiema stronami przyniosło niemal natychmiastowy, pozytywny wpływ na wymianę handlową.\n\nWstępne dane wskazują na wzrost przepływu towarów oraz otwarcie nowych rynków dla europejskich eksporterów, w tym produktów rolnych i przemysłowych. Šefčovič podkreślił, że umowa jest wzorcem dla przyszłych negocjacji handlowych UE, łącząc aspekty ekonomiczne z wymogami dotyczącymi zrównoważonego rozwoju.\n\nDla krajów Ameryki Południowej umowa oznacza dostęp do jednego z największych rynków zbytu na świecie, co może wspierać wzrost gospodarczy i tworzenie miejsc pracy. Kluczowe będzie teraz monitorowanie wdrożenia przepisów oraz rozwiązywanie ewentualnych sporów handlowych, aby utrzymać dynamikę wzrostu.",
+        "image_query": "EU Mercosur trade deal",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Manifestaci%C3%B3n_contra_el_acuerdo_con_Mercosur_1V7A1130.jpg/960px-Manifestaci%C3%B3n_contra_el_acuerdo_con_Mercosur_1V7A1130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Rekordowy El Niño podnosi globalne temperatury do nowych szczytów",
+        "category": "Nauka i Środowisko",
+        "region": "Ameryka Południowa",
+        "summary": "Agencja ONZ ds. klimatu ogłosiła, że obecny El Niño jest najsilniejszy od rozpoczęcia pomiarów w 1950 roku. Zjawisko to przyczynia się do nowych rekordów temperatur na świecie.",
+        "body": "Zgodnie z raportem agencji meteorologicznej ONZ, obecne zjawisko El Niño jest najsilniejszym od momentu, gdy rozpoczęto systematyczne pomiary w 1950 roku. To ekstremalne zjawisko klimatyczne przyczynia się do podniesienia globalnych temperatur do poziomów, które wcześniej były uważane za niemożliwe w krótkim czasie.\n\nWpływ El Niño jest odczuwalny na całym świecie, ale szczególnie dotkliwy jest w regionie Ameryki Południowej, gdzie powoduje susze, pożary lasów i problemy z zaopatrzeniem w wodę. Zmiany te mają bezpośredni wpływ na rolnictwo, bezpieczeństwo żywnościowe oraz bioróżnorodność regionu.\n\nEkspertci ostrzegają, że połączenie El Niño z długoterminowym ociepleniem klimatu tworzy idealną burzę dla ekstremalnych zjawisk pogodowych. Wymaga to natychmiastowych działań adaptacyjnych ze strony rządów i społeczności lokalnych, aby zminimalizować szkody społeczne i ekonomiczne.",
+        "image_query": "El Nino climate impact",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/El_Ni%C3%B1o_Forecast_to_Contribute_to_Food_Insecurity_%28SVS31278%29.png/960px-El_Ni%C3%B1o_Forecast_to_Contribute_to_Food_Insecurity_%28SVS31278%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Kim Dzong Un wraca z wizyty w Chinach z nowym kapitałem dyplomatycznym",
+        "category": "Polityka Międzynarodowa",
+        "region": "Azja",
+        "summary": "Rzadka wizyta państwowa przywódcy Korei Północnej w Pekinie miała na celu zbalansowanie relacji z Rosją i Chinami. Wizyta przyniosła Pjongjangowi cenne wsparcie dyplomatyczne.",
+        "body": "Przywódcy Korei Północnej Kim Dzong Un odbył rzadką wizytę państwową w Pekinie, spotykając się z prezydentem Chin Xi Jinpingiem. Analizatorzy uważają, że celem wizyty było zbudowanie kapitału dyplomatycznego oraz zbalansowanie rosnących więzi Pjongjangu z Moskwą, co jest kluczowe w obliczu izolacji międzynarodowej.\n\nSpotkanie to sygnalizuje chęć Korei Północnej do utrzymywania dobrych stosunków z Chinami, które pozostają jej głównym partnerem gospodarczym i politycznym. Dla Pekinu jest to okazja do wywierania wpływu na politykę północnokoreańską i zapewnienia stabilności w regionie.\n\nWizyta ta ma również wymiar strategiczny, ponieważ Korea Północna stara się unikać całkowitego uzależnienia od Rosji, jednocześnie czerpiąc korzyści z jej wsparcia militarnego i technologicznego. Zbalansowanie tych relacji jest kluczowe dla przetrwania reżimu w zmieniającym się krajobrazie geopolitycznym Azji.",
+        "image_query": "Kim Jong Un China visit",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg/960px-Kim_Jong-il%26Jun%27ichir%C5%8D_Koizumi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Rekordowy El Niño w Azji potrwa do marca 2027 roku",
+        "category": "Środowisko",
+        "region": "Azja",
+        "summary": "Najsilniejszy El Niño od 1950 roku będzie wpływał na Azję do marca 2027 roku. Zjawisko to przyczynia się do susz i zmian w gospodarce oraz życiu codziennym.",
+        "body": "Prognozy meteorologiczne wskazują, że obecne zjawisko El Niño, które jest najsilniejsze od 1950 roku, będzie miało odczuwalny wpływ na region Azji co najmniej do marca 2027 roku. Zjawisko to przyczynia się do nasilenia susz w wielu krajach azjatyckich, co zagraża bezpieczeństwu żywnościowemu i rolnictwu.\n\nWysokie temperatury i niedobory opadów mają bezpośredni wpływ na gospodarkę, zwiększając koszty produkcji rolnej i energetycznej. Rządy w regionie muszą dostosowywać swoje strategie zarządzania zasobami wodnymi i energetycznymi, aby sprostać wyzwaniom klimatycznym.\n\nDługotrwałe skutki El Niño mogą również wpłynąć na migracje ludności oraz napięcia społeczne związane z dostępem do zasobów. Eksperci apelują o międzynarodową współpracę w zakresie adaptacji do zmian klimatu i wsparcia dla krajów najbardziej narażonych na skutki tego zjawiska.",
+        "image_query": "Asia El Nino drought",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2015_JASO_Admin_R_%C2%A6%C2%A413%28%25%29.jpg/960px-2015_JASO_Admin_R_%C2%A6%C2%A413%28%25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Wietnam: Ostatnia sekunda ratunku nieprzytomnego motocyklisty przed pociągiem",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "Nagranie wideo pokazuje dramatyczny moment, w którym nieprzytomny motocyklista został wyciągnięty z torów w Wietnamie sekundy przed nadjechaniem pociągu. Incydent podkreśla ryzyko związane z infrastrukturą kolejową.",
+        "body": "W Wietnamie doszło do dramatycznego incydentu, w którym nieprzytomny motocyklista został uratowany z torów kolejowych w ostatniej chwili. Nagranie wideo, które obiegło media społecznościowe, pokazuje, jak świadkowie zdołali wyciągnąć poszkodowanego sekundy przed nadjechaniem pociągu.\n\nIncydent ten zwraca uwagę na problemy związane z bezpieczeństwem na przejazdach kolejowych w Wietnamie, gdzie infrastruktura często nie jest wystarczająco zabezpieczona. Wiele wypadków jest spowodowanych brakiem barier, słabym oświetleniem lub ignorowaniem sygnałów ostrzegawczych przez użytkowników dróg.\n\nLokalne władze i organizacje pozarządowe apelują o zwiększenie inwestycji w bezpieczeństwo infrastruktury kolejowej oraz kampanie edukacyjne skierowane do kierowców i pieszych. Celuje się w to, aby zmniejszyć liczbę tragicznych wypadków i poprawić jakość życia mieszkańców regionów przytorowych.",
+        "image_query": "Vietnam train rescue",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/videos/cm1j6e9532g3o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pacific_Friendship_2026-_US%2C_Vietnamese_partners_train_with_drones%2C_support_water_rescue_operations_in_Vietnam_%289788238%29.jpg/960px-Pacific_Friendship_2026-_US%2C_Vietnamese_partners_train_with_drones%2C_support_water_rescue_operations_in_Vietnam_%289788238%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Etiopia: Zmiany konstytucyjne otwierają drogę do prezydentury Abiy Ahmeda",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Etiopia zatwierdziła zmiany w konstytucji, które umożliwią premierowi Abiy Ahmedowi objęcie stanowiska prezydenta. Zmiany przewidują sześcioletnią kadencję i możliwość jednej reelekcji.",
+        "body": "Parlament Etiopii zatwierdził kluczowe zmiany w konstytucji, które przebudują system władzy w kraju. Głównym celem reform jest umożliwienie obecnemu premierowi Abiy Ahmedowi objęcie stanowiska prezydenta, co ma nastąpić w przyszłym roku. Zmiany te są częścią szerszego procesu modernizacji systemu politycznego Etiopii.\n\nPod nowymi przepisami prezydent będzie sprawował władzę przez sześć lat i będzie mógł ubiegać się o reelekcję tylko raz. Decyzja ta ma na celu wzmocnienie stabilności politycznej i zapewnienie ciągłości polityk reformatorskich, które Ahmed wprowadził od czasu objęcia władzy.\n\nKrytycy obawiają się, że koncentracja władzy w rękach jednej osoby może osłabić instytucje demokratyczne. Z drugiej strony, zwolennicy reform argumentują, że zmiana systemu na prezydencki jest niezbędna do skuteczniejszego zarządzania państwem w obliczu wyzwań gospodarczych i bezpieczeństwa.",
+        "image_query": "Ethiopia constitutional change",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dergue_nationalities_in_Northern_Ethiopia_western_Tigray_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-22"
+      },
+      {
+        "title": "Tragedia migrantów w Senegalu: ponad 100 ofiar na zatopionej łodzi",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "Ponad 100 osób prawdopodobnie zginęło, gdy przepełniona łódź z migrantami z Senegalu wywróciła się. Rekordowa liczba migrantów dotarła do Wysp Kanaryjskich w listopadzie.",
+        "body": "W Senegalu doszło do kolejnej tragedii na Morzu Śródziemnym, gdy przepełniona łódź z migrantami wywróciła się, zabijając ponad 100 osób. Incydent ten podkreśla desperację osób szukających lepszego życia w Europie oraz niebezpieczeństwa związane z nielegalną migracją morską.\n\nWedług hiszpańskiego ministerstwa spraw wewnętrznych, w listopadzie do Wysp Kanaryjskich dotarło rekordowe 15 754 migrantów z Afryki Zachodniej. Ta rosnąca fala migracji stawia przed Europą i Afryką poważne wyzwania humanitarne i polityczne.\n\nOrganizacje pomocowe apelują o zwiększenie finansowania operacji ratunkowych oraz o rozwiązanie przyczyn migracji, takich jak ubóstwo i brak perspektyw w krajach pochodzenia. Tragedia w Senegalu jest przypomnieniem o ludzkim wymiarze kryzysu migracyjnego i potrzebie solidarności międzynarodowej.",
+        "image_query": "Senegal migrant boat tragedy",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-23"
+      },
+      {
+        "title": "Potop w Gazie pogłębia kryzys humanitarny",
+        "category": "Kryzys Humanitarny",
+        "region": "Afryka",
+        "summary": "Silne deszcze i wiatry zalały ponad 2800 schronów w Gazie, pogarszając sytuację humanitarną. ONZ apeluje o natychmiastowe wpuszczenie pomocy humanitarnej.",
+        "body": "W Strefie Gazy silne opady deszczu i wiatry spowodowały powodzie, które zalały ponad 2800 schronów tymczasowych. Sytuacja humanitarna, która i tak była krytyczna, uległa dalszemu pogorszeniu, zmuszając tysiące rodzin do walki z żywiołem w ekstremalnych warunkach.\n\nOrganizacja Narodów Zjednoczonych apeluje do Izraela o natychmiastowe wpuszczenie sprzętu i materiałów pomocowych, które są niezbędne do naprawy infrastruktury i zapewnienia schronienia poszkodowanym. Brak dostępu do pomocy zagraża życiu i zdrowiu mieszkańców, szczególnie dzieci i osób starszych.\n\nKryzys ten ilustruje złożoność sytuacji w regionie, gdzie konflikt zbrojny nakłada się na wyzwania klimatyczne. Potrzebna jest natychmiastowa reakcja międzynarodowa, aby zapobiec dalszemu rozprzestrzenianiu się chorób i głodu w strefie.",
+        "image_query": "Gaza flood humanitarian crisis",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Woolworths testuje rozpoznawanie twarzy w sklepach w Auckland",
+        "category": "Technologia i Biznes",
+        "region": "Australia i Oceania",
+        "summary": "Sieć Woolworths w Nowej Zelandii wprowadza pilotażowo technologię rozpoznawania twarzy w dwóch sklepach w Auckland. Decyzja jest odpowiedzią na wzrost agresywnego zachowania klientów.",
+        "body": "Woolworths, jedna z największych sieci handlowych w Australii i Nowej Zelandii, rozpoczęła pilotażowe wdrożenie technologii rozpoznawania twarzy w dwóch swoich sklepach w Auckland. Firma twierdzi, że decyzja ta jest konieczna w obliczu znacznego wzrostu incydentów z udziałem agresywnych klientów, które zagrażają bezpieczeństwu pracowników.\n\nTechnologia ma na celu identyfikację osób, które wcześniej były zaangażowane w incydenty, co pozwoli pracownikom i służbom porządkowym na szybszą reakcję. Wprowadzenie takich systemów budzi jednak obawy dotyczące prywatności i potencjalnego nadużycia danych osobowych.\n\nEksperci ds. ochrony danych osobowych apelują o transparentność w zakresie wykorzystania tej technologii oraz o zapewnienie, że nie będzie ona stosowana do profilowania klientów na podstawie ich pochodzenia etnicznego czy statusu społecznego. Sprawa ta wywołuje dyskusję o granicach dopuszczalnego wykorzystania AI w sektorze detalicznym.",
+        "image_query": "Woolworths facial recognition",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/business/3008056/woolworths-trialling-facial-recognition-technology-in-two-auckland-stores",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "Canterbury zgadza się na hodowlę 108 000 dodatkowych krów",
+        "category": "Środowisko",
+        "region": "Australia i Oceania",
+        "summary": "Region Canterbury w Nowej Zelandii zgodził się na zwiększenie populacji krów o 108 000 sztuk. Politycy ekologiczni obawiają się wzrostu zanieczyszczenia azotanami.",
+        "body": "Władze regionu Canterbury w Nowej Zelandii zatwierdziły wniosek o zwiększenie limitu hodowli krów o 108 000 sztuk. Decyzja ta wywołała oburzenie wśród polityków i ekologów, którzy ostrzegają przed negatywnym wpływem na środowisko, w szczególności na jakość wód gruntowych.\n\nPosłanka Lan Pham z Partii Zielonych nazwała tę decyzję \"szokującą\" i potwierdzającą jej najgorsze obawy. Zwiększenie liczby bydła mlecznego prowadzi do wzrostu emisji azotanów, które zanieczyszczają rzeki i jeziora, zagrażając bioróżnorodności i zdrowiu publicznemu.\n\nSprawa ta staje się coraz bardziej palącym problemem politycznym w Nowej Zelandii, gdzie rolnictwo jest kluczowym sektorem gospodarki, ale musi konkurować z rosnącymi wymogami ekologicznymi. Rząd musi znaleźć równowagę między interesami rolników a ochroną środowiska naturalnego.",
+        "image_query": "Canterbury cows pollution",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/environment/3006438/staggering-concern-as-canterbury-consents-108-000-more-cows",
+        "image_url": "",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Jensen Huang przyznał, że chipy AI były przemycane do Chin",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Mąż i teściowie oskarżeni o morderstwo influencerek w Hongkongu",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Kwartalna hodowla przepiór w Gazie staje się źródłem utrzymania",
+      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Rząd brytyjski odkłada decyzję o polu naftowym Rosebank do 2027 r",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Mapowanie 150 ataków na statki w Cieśninie Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss"
+    },
+    {
+      "title": "Monochrome Watches: Neode N01 w szarej barwie – nowy model niezależnego zegarmistrza",
+      "url": "https://monochrome-watches.com/neode-n01-slate-grey-edition-permanent-collection-independent-watchmaking-introducing-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Astronomowie odkryli niezwykły system potrójnych gwiazd w odległo",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
+    },
+    {
+      "title": "Ars Technica: NSA przedstawia sześć kroków przygotowujących do kryptografii pos",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+    },
+    {
+      "title": "International Railway Journal: Podpisano ramowy projekt kolejowy Trans‑Kalimantan w Indonezji",
+      "url": "https://www.railjournal.com/infrastructure/framework-signed-for-indonesias-trans-kalimantan-railway/"
+    },
+    {
+      "title": "France 24 Europe: Watykan ujawnia skalę nadużyć w zakonach: 24 tysiące skarg w 2025",
+      "url": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors"
+    },
+    {
+      "title": "France 24 Europe: Unia Europejska zakazuje seksualnych deepfake'ów po skandalu z ap",
+      "url": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes"
+    },
+    {
+      "title": "International Railway Journal: Jedenastka państw UE apeluje o kontynuację programu badawczego Eu",
+      "url": "https://www.railjournal.com/financial/eleven-eu-member-states-call-for-successor-to-europes-rail/"
+    },
+    {
+      "title": "Ars Technica: Firma Amazon zaostrza zasady bezpieczeństwa dla zabawek z AI",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+    },
+    {
+      "title": "NPR News: Sąd Najwyższy USA odrzuca wniosek o zwolnienie z obowiązkowych sz",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+    },
+    {
+      "title": "NPR News: Smithsonian ogłasza nowego dyrektora Muzeum Historii i Kultury Af",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum"
+    },
+    {
+      "title": "MercoPress: Brazylia wydaje ultimatum partnerom Mercosur przed szczytem prezy",
+      "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: UE dąży do pozycji głównego partnera handlowego Mercosur",
+      "url": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Rekordowy El Niño podnosi globalne temperatury do nowych szczytów",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Kim Dzong Un wraca z wizyty w Chinach z nowym kapitałem dyplomaty",
+      "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Rekordowy El Niño w Azji potrwa do marca 2027 roku",
+      "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Asia: Wietnam: Ostatnia sekunda ratunku nieprzytomnego motocyklisty prz",
+      "url": "https://www.bbc.co.uk/news/videos/cm1j6e9532g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Etiopia: Zmiany konstytucyjne otwierają drogę do prezydentury Abi",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Tragedia migrantów w Senegalu: ponad 100 ofiar na zatopionej łodz",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Potop w Gazie pogłębia kryzys humanitarny",
+      "url": "http://www.africanews.com/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens/"
+    },
+    {
+      "title": "Radio New Zealand: Woolworths testuje rozpoznawanie twarzy w sklepach w Auckland",
+      "url": "https://www.rnz.co.nz/news/business/3008056/woolworths-trialling-facial-recognition-technology-in-two-auckland-stores"
+    },
+    {
+      "title": "Radio New Zealand: Canterbury zgadza się na hodowlę 108 000 dodatkowych krów",
+      "url": "https://www.rnz.co.nz/news/environment/3006438/staggering-concern-as-canterbury-consents-108-000-more-cows"
+    }
+  ],
+  "issue_number": 11
+}
