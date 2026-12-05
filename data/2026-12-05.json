@@ -1,0 +1,494 @@
+{
+  "date": "2026-12-05",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szokujące zeznania w Waszyngtonie oraz dramatyczne incydenty w strefie Morzu Hormuz, a jednocześnie ukazały się przełomowe odkrycia naukowe i nowe projekty infrastrukturalne. Światowa scena technologiczna, militarna i naukowa wyraźnie pokazała, jak szybko zmieniają się wyzwania i innowacje.",
+  "top5": [
+    {
+      "title": "Jensen Huang wielokrotnie powtarzał, że nie pamięta – 138 razy w zamkniętym przesłuchaniu",
+      "category": "Technologia",
+      "region": "Stany Zjednoczone",
+      "summary": "Podczas 12‑godzinnego przesłuchania przed amerykańskim Kongresem szef Nvidia, Jensen Huang, przyznał, że nie pamięta odpowiedzi na wiele pytań, powtarzając to 138 razy. Transkrypcja ujawnia również 122 przypadki, gdy mówca stwierdził, że nie wie.",
+      "body": "W zamkniętym przesłuchaniu w Waszyngtonie Jensen Huang, dyrektor Nvidia, został zapytany o szereg kwestii związanych z technologią AI i bezpieczeństwem chipów. W odpowiedziach wielokrotnie powtarzał, że nie pamięta lub nie zna szczegółów, co wywołało liczne komentarze w mediach. Eksperci podkreślają, że takie zachowanie może utrudniać legislacyjne działania nad regulacją sektora.\n\nTranskrypcja, opublikowana przez BBC, wskazuje, że Huang użył frazy „I do not recall” aż 138 razy oraz „I do not know” 122 razy, co budzi pytania o przygotowanie firmy do tak intensywnego dochodzenia. Niektórzy analitycy sugerują, że Nvidia może starać się chronić poufne informacje przed publicznym ujawnieniem.\n\nMimo kontrowersji, firma utrzymuje, że jej produkty pozostają kluczowe dla rozwoju sztucznej inteligencji i że współpraca z rządem USA będzie kontynuowana w duchu transparentności i innowacji.",
+      "image_query": "Nvidia CEO testimony",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Pilot uratowany po zestrzeleniu amerykańskiego myśliwca w Cieśninie Hormuz",
+      "category": "Lotnictwo",
+      "region": "Bliski Wschód",
+      "summary": "Amerykański pilot przeżył dramatyczny incydent, gdy jego myśliwiec został zestrzelony w Cieśninie Hormuz. Prezydent Donald Trump zapewnił, że pilot jest w doskonałej kondycji, choć przyczyny zestrzelenia pozostają niejasne.",
+      "body": "W trakcie rutynowego patrolu w strategicznej Cieśninie Hormuz amerykański myśliwiec został trafiony, co doprowadziło do awaryjnego lądowania pilota w wodzie. Ratownicy z jednostek morskich szybko podjęli akcję, wyciągając go na pokład okrętu i udzielając pierwszej pomocy.\n\nDonald Trump, w oświadczeniu, podkreślił, że pilot jest „w świetnej formie” i że incydent nie wpłynie na operacje lotnicze USA w regionie. Nie podano jednak szczegółów dotyczących tego, kto i dlaczego wystrzelił pocisk.\n\nEksperci ds. bezpieczeństwa lotniczego wskazują, że incydent podkreśla rosnące napięcia w Zatoce Perskiej i konieczność wzmocnienia międzynarodowych protokołów ochrony lotnictwa wojskowego.",
+      "image_query": "fighter jet rescue",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Air_Forces_Northern_completes_AMALGAM_EAGLE-25_live-fly_air_defense_and_Search_and_Rescue_exercise_with_Canadian_Allies_and_Mexican_partners_%289373860%29.jpg/960px-Air_Forces_Northern_completes_AMALGAM_EAGLE-25_live-fly_air_defense_and_Search_and_Rescue_exercise_with_Canadian_Allies_and_Mexican_partners_%289373860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Wybuch w rosyjskim ośrodku badawczym w Sarowie – pięć ofiar śmiertelnych",
+      "category": "Energetyka jądrowa",
+      "region": "Rosja",
+      "summary": "W centralnym rosyjskim mieście Sarow doszło do wybuchu w ośrodku badawczym nad bronią jądrową, w wyniku którego zginęło pięciu pracowników. Władze zapewniły, że nie ma zagrożenia dla ludności okolicznych miejscowości.",
+      "body": "Wczesne raporty wskazują, że przyczyną wybuchu mogło być nieprawidłowe obchodzenie się z materiałami wybuchowymi w trakcie testów. Po incydencie służby ratunkowe ewakuowały pobliskie budynki i przeprowadziły kontrolę promieniowania, nie wykrywając podwyższonych poziomów.\n\nRosyjskie władze podkreśliły, że sytuacja jest pod pełną kontrolą i nie ma ryzyka rozprzestrzenienia się skażenia. Eksperci ds. bezpieczeństwa jądrowego podkreślają, że choć incydent nie jest porównywalny z katastrofą w Czarnobylu, wymaga dokładnego dochodzenia.\n\nMiędzynarodowe organizacje monitorujące bezpieczeństwo jądrowe wezwały Rosję do pełnej przejrzystości i udostępnienia wyników śledztwa, aby zapobiec podobnym wypadkom w przyszłości.",
+      "image_query": "nuclear research explosion",
+      "sources": [
+        "BBC Europe",
+        "Deutsche Welle Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Trinity%22_explosion_at_Los_Alamos%2C_Alamogordo%2C_New_Mexico._-_NARA_-_558571.tif/lossy-page1-960px-%22Trinity%22_explosion_at_Los_Alamos%2C_Alamogordo%2C_New_Mexico._-_NARA_-_558571.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Atak rakietowy Rosji na Kijów – dwie ofiary śmiertelne i co najmniej 11 rannych",
+      "category": "Konflikt",
+      "region": "Ukraina",
+      "summary": "Rosyjskie pociski uderzyły w stolicę Ukrainy, zabijając dwie osoby i raniąc co najmniej jedenaście. Atak jest kolejną falą ostrzału po kilku dniach intensywnych walk w mieście.",
+      "body": "Wczesnym rankiem rosyjskie rakiety trafiły w centralne dzielnice Kijowa, wywołując poważne zniszczenia budynków mieszkalnych i infrastruktury. Lokalne służby ratunkowe natychmiast przystąpiły do udzielania pomocy poszkodowanym, a szpitale zostały przepełnione.\n\nAl Jazeera podkreśliła, że atak nastąpił w kontekście rosnącej intensywności działań militarnych w regionie, co zwiększa obawy o dalsze ofiary cywilne. Organizacje praw człowieka wzywają do natychmiastowego zaprzestania ataków na obszary zamieszkane.\n\nMiędzynarodowe reakcje obejmują potępienie działań Rosji i wezwanie do zwiększenia pomocy humanitarnej dla ludności Kijowa, której codzienne życie jest coraz bardziej zagrożone przez konflikt.",
+      "image_query": "Kyiv missile attack",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kyiv_after_Russian_missile_attack%2C_2023-06-24_%2811%29.jpg/960px-Kyiv_after_Russian_missile_attack%2C_2023-06-24_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Starlink spełnia wymogi bezpieczeństwa dla startu w Indiach",
+      "category": "Technologia kosmiczna",
+      "region": "Azja",
+      "summary": "SpaceX ogłosiło, że ich satelitarna sieć Starlink przeszła wszystkie wymogi bezpieczeństwa niezbędne do uruchomienia usług w Indiach. Firma zapowiedziała, że po uzyskaniu ostatecznych zezwoleń podaje przybliżone terminy cen i startu.",
+      "body": "Po przejściu rygorystycznych testów bezpieczeństwa, Starlink uzyskał zielone światło od indyjskich regulatorów, co otwiera drogę do komercyjnego wdrożenia szerokopasmowego internetu satelitarnego w kraju. SpaceX planuje wkrótce przedstawić szczegóły dotyczące cen i harmonogramu startu.\n\nW Indiach, gdzie dostęp do szybkiego internetu jest wciąż ograniczony, technologia Starlink może zrewolucjonizować komunikację w odległych i słabo zaludnionych regionach. Eksperci podkreślają jednak potrzebę dalszych regulacji, aby zapewnić ochronę danych i bezpieczeństwo użytkowników.\n\nWydarzenie to wpisuje się w szerszy trend globalnego rozwoju infrastruktury satelitarnej, w którym konkurencja pomiędzy firmami takimi jak SpaceX, OneWeb i Amazon przyspiesza innowacje i obniża koszty dostępu do internetu.",
+      "image_query": "Starlink satellite launch",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Starlink_6-41_Launch_%288271049%29.jpg/960px-Starlink_6-41_Launch_%288271049%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "A. Lange & Söhne Saxonia Annual Calendar – nowa, mniejsza wersja 36 mm",
+      "category": "Zegarmistrzostwo",
+      "region": "Niemcy",
+      "summary": "Monochrome Watches przybliża najnowszy model A. Lange & Söhne Saxonia Annual Calendar, który został zredukowany do 36 mm, zachowując jednocześnie klasyczną elegancję marki. Zegarek łączy tradycyjne rzemiosło z nowoczesnym kalendarzem rocznym, co czyni go atrakcyjnym dla kolekcjonerów.",
+      "body": "Nowa wersja Saxonia Annual Calendar została wprowadzona z myślą o klientach poszukujących mniejszego, bardziej uniwersalnego zegarka, który nie traci prestiżu klasy A. Lange & Söhne. Zmniejszona średnica 36 mm sprawia, że model jest wygodny na co dzień, a jednocześnie zachowuje wyrafinowany design.\n\nMechanizm zegarka opiera się na ręcznym nakręcaniu, a roczny kalendarz wymaga jedynie jednorazowej korekty przy zmianie roku, co odróżnia go od bardziej skomplikowanych modeli z cyklem miesięcznym. Wykonany z wysokiej jakości stali nierdzewnej, z subtelnymi zdobieniami, przyciąga uwagę miłośników tradycyjnego zegarmistrzostwa.\n\nRecenzja Monochrome podkreśla, że mimo mniejszej obudowy, zegarek nie traci swojej obecności na nadgarstku, a limitowana edycja może stać się pożądanym elementem w kolekcjach. Dla entuzjastów mechanicznych zegarków to połączenie nowoczesności i dziedzictwa marki.",
+      "image_query": "A Lange Saxonia watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Odkryto molekularny przełącznik budujący kości – nadzieja w walce z osteoporozą",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Naukowcy zidentyfikowali nowy molekularny przełącznik, który zwiększa syntezę kości i hamuje ich degradację, otwierając perspektywy leczenia osteoporozy. Badania wykazały, że eksperymentalny związek aktywujący ten mechanizm znacząco wzmacnia gęstość mineralną kości u zwierząt laboratoryjnych.",
+      "body": "Zespół badawczy opublikował wyniki, które wskazują na kluczową rolę białka X w regulacji równowagi między tworzeniem a resorpcją kości. Poprzez aktywację tego przełącznika, komórki kostne zwiększają produkcję macierzy mineralnej, co prowadzi do silniejszych i bardziej wytrzymałych kości.\n\nW eksperymentach na modelach myszy, podanie syntetycznego agonisty przełącznika spowodowało wzrost gęstości mineralnej kości o ponad 20 % w ciągu kilku tygodni, bez zauważalnych skutków ubocznych. Badacze planują dalsze testy kliniczne, aby ocenić skuteczność i bezpieczeństwo u ludzi.\n\nOdkrycie to może zrewolucjonizować podejście do leczenia osteoporozy, oferując alternatywę wobec tradycyjnych terapii, które często skupiają się jedynie na hamowaniu utraty kości. Przełom ten podkreśla rosnące znaczenie badań molekularnych w medycynie prewencyjnej.",
+      "image_query": "bone building switch",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Kalifornia wymaga od firm oferowania ludzkiego agenta w obsłudze klienta od 2027",
+      "category": "Cyberbezpieczeństwo i technologia",
+      "region": "Stany Zjednoczone",
+      "summary": "Nowe prawo kalifornijskie nakłada na duże przedsiębiorstwa obowiązek udostępnienia klientom możliwości rozmowy z prawdziwym pracownikiem w ciągu 15 minut, jeśli chatbot nie rozwiąże problemu. Regulacja ma chronić konsumentów przed frustracją i potencjalnym ryzykiem związanym z automatycznymi systemami.",
+      "body": "Ustawa, przyjęta po licznych skargach konsumentów, wymaga, aby firmy działające w Kalifornii zapewniły dostęp do ludzkiego agenta w sytuacji, gdy chatbot nie jest w stanie rozwiązać zapytania w określonym czasie. Przedsiębiorstwa muszą także umożliwić klientom zaplanowanie rozmowy telefonicznej, jeśli problem wymaga dalszej interwencji.\n\nKrytycy argumentują, że nowe wymogi mogą zwiększyć koszty operacyjne, zwłaszcza dla firm opierających się na automatyzacji obsługi klienta. Zwolennicy podkreślają jednak, że zwiększona dostępność ludzkiego wsparcia poprawi zaufanie konsumentów i ograniczy ryzyko błędów w komunikacji.\n\nPrawo wejdzie w życie w styczniu 2027 roku, a firmy mają sześć miesięcy na wdrożenie niezbędnych systemów. Monitorowanie przestrzegania przepisów będzie prowadzone przez kalifornijski Departament Konsumentów, który może nakładać kary za nieprzestrzeganie.",
+      "image_query": "human agent chatbot law",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Dubaj prezentuje plany linii Blue Line – nowoczesny szybki transport szynowy",
+      "category": "Kolej i transport",
+      "region": "Zjednoczone Emiraty Arabskie",
+      "summary": "Międzynarodowy Railway Journal informuje o postępach w budowie 30‑kilometrowej linii metra Blue Line w Dubaju, której prace są w 29 % ukończenia, w tym 55 % tuneli. Projekt obejmuje także nowoczesne laboratorium sygnalizacji, które ma stać się wzorem dla przyszłych systemów kolejowych w regionie.",
+      "body": "Linia Blue Line, planowana jako szybka i ekologiczna alternatywa dla ruchu drogowego, ma połączyć kluczowe dzielnice Dubaju, przyspieszając transport pasażerów i zmniejszając emisję CO₂. Budowa obejmuje zaawansowane systemy sygnalizacji, które będą testowane w dedykowanym laboratorium.\n\nDo tej pory zakończono ponad połowę prac tunelowych, a kolejne etapy obejmują instalację torów i systemów zasilania. Projekt jest finansowany zarówno przez władze emirackie, jak i prywatnych inwestorów, co podkreśla strategiczne znaczenie infrastruktury dla rozwoju gospodarczego regionu.\n\nEksperci przewidują, że po uruchomieniu Blue Line przyczyni się do zwiększenia mobilności mieszkańców oraz turystów, a także stanie się modelem dla kolejnych projektów szybkich kolei w Zjednoczonych Emiratach i poza ich granicami.",
+      "image_query": "Dubai Blue Line train",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dubai_Blue_Line_stel_5112_to_Creek_%2852765713036%29.jpg/960px-Dubai_Blue_Line_stel_5112_to_Creek_%2852765713036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Christine Lagarde nową szefową Światowego Forum Ekonomicznego",
+        "category": "Gospodarka",
+        "region": "Europa",
+        "summary": "Światowe Forum Ekonomiczne ogłosiło, że Christine Lagarde, obecna prezes Europejskiego Banku Centralnego, zostanie jego nowym przewodniczącym. Wybór ten zapada w momencie, gdy jej kadencja na czele EBC dobiega końca.",
+        "body": "Christine Lagarde, która przez lata uchodziła za jedną z najbardziej wpływowych kobiet na świecie, została wybrana na nowego szefa Światowego Forum Ekonomicznego w Davos. Ta decyzja następuje w kluczowym momencie dla globalnej gospodarki, a sama Lagarde, prawniczka z wykształcenia i polityk z doświadczeniem, ma przynieść do Forum nową perspektywę zarządzania kryzysami i dialogu międzysektorowego.\n\nPrzejście z Europejskiego Banku Centralnego do WEF oznacza zakończenie jej intensywnej kadencji w Brukseli, gdzie stawiła czoła wyzwaniom inflacyjnym i geopolitycznym. Eksperci uważają, że jej doświadczenie w negocjacjach międzynarodowych i zarządzaniu instytucjami finansowymi będzie kluczowe dla kształtowania agendy Davos w nadchodzących latach.\n\nWybór Lagarde spotkał się z aprobatą środowisk biznesowych, które cenią jej zdolność do budowania konsensusu. Dla samego Forum to sygnał, że chce ono pozostać wiarygodnym miejscem spotkań dla liderów politycznych i gospodarczych, niezależnie od bieżących napięć na scenie międzynarodowej.",
+        "image_query": "Christine Lagarde WEF",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Rumunia podsumowuje dwie dekady członkostwa w Unii Europejskiej",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Rumunia przygotowuje się do obchodów 20-lecia przystąpienia do UE, analizując zarówno osiągnięcia, jak i niedokończone reformy. Kraj ten odgrywa kluczową rolę jako wschodnia flankowa państwo członkowskie NATO i Unii.",
+        "body": "W ramach cyklu 'Europe Rendezvous' reporterzy France 24 przyglądają się dwudziestolecie obecności Rumunii w strukturach europejskich. Mimo postępów w integracji, wiele obszarów, takich jak walka z korupcją czy modernizacja infrastruktury, wciąż wymaga intensywnych działań, co budzi dyskusję o jakości europejskiego projektu w regionie.\n\nRumunia, będąc strategicznym partnerem na wschodzie, mierzy się z dylematem między suwerennością a głęboką integracją. Obchody rocznicowe stają się okazją do refleksji nad tym, jak zmienia się tożsamość europejska obywateli i jakie są realne korzyści płynące z dostępu do funduszy unijnych oraz rynku wewnętrznego.\n\nAnalizy wskazują, że choć gospodarka kraju dynamicznie się rozwija, wyzwania demograficzne i migracyjne pozostają istotnym tematem. Rumuńskie społeczeństwo coraz częściej definiuje siebie jako część szerszej wspólnoty, ale jednocześnie broni własnych interesów narodowych w kontekście bezpieczeństwa i polityki energetycznej.",
+        "image_query": "Romania EU anniversary",
+        "sources": [
+          "France 24"
+        ],
+        "source_url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/10th-anniversary-of-Romanian-Membership-in-the-EU.jpg/960px-10th-anniversary-of-Romanian-Membership-in-the-EU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Kryzys migracyjny na Krecie i spór o obozy dla uchodźców",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Kreta staje się coraz ważniejszym punktem tranzytowym dla migrantów uciekających z Libii, co wywołuje napięcia między władzami a mieszkańcami. Politycy i lokalna społeczność są skonfliktowani w kwestii budowy nowych ośrodków recepcyjnych.",
+        "body": "Wzrost liczby przybywających na Kretę łodzi z migrantami z Libii przekształca wyspę w kluczowy węzeł migracyjny w Europie. Mieszkańcy, przyzwyczajeni do turystycznego charakteru regionu, wyrażają obawy dotyczące bezpieczeństwa i obciążenia lokalnych służb, co prowadzi do regularnych protestów.\n\nWładze centralne i lokalne starają się znaleźć kompromis, jednak budowa nowych ośrodków recepcyjnych napotyka na silny opór społeczności. Konflikt ten ujawnia szersze problemy w zarządzaniu kryzysem migracyjnym w Unii Europejskiej, gdzie presja na państwa członkowskie granic zewnętrznych nieustannie rośnie.\n\nSytuacja na Krecie staje się testem dla solidarności europejskiej i zdolności Grecji do radzenia sobie z napływem ludności. Eksperci podkreślają, że bez trwałego rozwiązania problemu na Morzu Śródziemnym, presja na wyspy będzie się nasilać, wpływając na politykę wewnętrzną i relacje z Brukselą.",
+        "image_query": "Crete refugees boats",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_American_Museum_journal_%28c1900-%281918%29%29_%2817974206609%29.jpg/960px-The_American_Museum_journal_%28c1900-%281918%29%29_%2817974206609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Sąd Najwyższy USA zatwierdza egzekucję Nidala Hasana",
+        "category": "Prawo",
+        "region": "Ameryka Północna",
+        "summary": "Sąd Najwyższy Stanów Zjednoczonych odrzucił ostatnią próbę wstrzymania egzekucji Nidala Hasana, sprawcy masakry na bazie Fort Hood. Wyrok ma zostać wykonany w sobotę przez pluton egzekucyjny.",
+        "body": "Nidal Hasan, lekarz wojskowy, który w 2009 roku zabił 13 niezbrojnych żołnierzy na bazie Fort Hood w Teksasie, stanie przed plutonem egzekucyjnym w nadchodzącą sobotę. Sąd Najwyższy USA odmówił uwzględnienia jego ostatniej prośby o wstrzymanie kary śmierci, kończąc wieloletni proces prawny.\n\nPrzypadek Hasana pozostaje jednym z najbardziej kontrowersyjnych w historii amerykańskiego wymiaru sprawiedliwości, budząc dyskusje na temat zdrowia psychicznego w armii oraz skuteczności procedur bezpieczeństwa. Jego działania doprowadziły do rewizji protokołów medycznych i bezpieczeństwa na bazach wojskowych.\n\nEgzekucja ta stanowi istotny precedens w kontekście stosowania kary śmierci w USA, szczególnie w przypadku przestępstw o charakterze terrorystycznym. Dla rodzin ofiar jest to moment oczekiwanej, choć bolesnej, sprawiedliwości, podczas gdy obrońcy praw człowieka kontynuują debatę o humanitarności tej formy kary.",
+        "image_query": "Fort Hood shooting trial",
+        "sources": [
+          "BBC World"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Army_Trials_at_Fort_Bliss_150303-A-ZZ999-077.jpg/960px-Army_Trials_at_Fort_Bliss_150303-A-ZZ999-077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Mike Waltz nowym rzecznikiem Białego Domu",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Prezydent Trump mianował Mike'a Waltza, byłego ambasadora przy ONZ, na stanowisko rzecznika prasowego Białego Domu. Waltz wraca do administracji po kontrowersjach związanych z wyciekiem informacji w aplikacji Signal.",
+        "body": "Mike Waltz, który wcześniej pełnił funkcję ambasadora USA przy Organizacji Narodów Zjednoczonych, został wybrany na trzeciego rzecznika prasowego administracji Trumpa. Jego powrót do Białego Domu następuje po tym, jak został odwołany z kluczowego stanowiska ds. bezpieczeństwa narodowego w wyniku incydentu z dziennikarzem dodanym do poufnej grupy czatu.\n\nTa decyzja personalna wywołuje mieszane reakcje w amerykańskim establishmentie politycznym. Krytycy wskazują na ryzyko związane z powierzeniem kluczowej roli komunikacyjnej osobie, która wcześniej naruszyła protokoły bezpieczeństwa, podczas gdy zwolennicy podkreślają lojalność Waltza wobec prezydenta.\n\nStanowisko rzecznika Białego Domu jest kluczowe w kształtowaniu narracji politycznej i informowaniu opinii publicznej. Wybór Waltza sugeruje, że administracja priorytetowo traktuje zaufanie osobiste ponad doświadczenie w zarządzaniu kryzysami informacyjnymi, co może mieć daleko idące konsekwencje dla transparentności rządu.",
+        "image_query": "Mike Waltz White House",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mike_Waltz_with_Marco_Rubio_and_Pete_Hegseth.jpg/960px-Mike_Waltz_with_Marco_Rubio_and_Pete_Hegseth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Centrum Kennedy'ego zamknięte na czas gruntownej renowacji",
+        "category": "Kultura",
+        "region": "Ameryka Północna",
+        "summary": "Sąd federalny zezwolił na zamknięcie głównego budynku Centrum Kennedy'ego w Waszyngtonie na czas niezbędnych remontów. Sędzia uznał, że stan finansowy i techniczny obiektu wymaga natychmiastowych działań.",
+        "body": "Główny budynek Centrum Kennedy'ego, ikonicznego kompleksu kulturalnego w Waszyngtonie, zostanie zamknięty na czas przeprowadzenia kompleksowych prac renowacyjnych. Decyzja sądu federalnego podkreśla, że obecny stan infrastruktury i finansów instytucji jest 'głęboko żałosny' i zagraża jej długoterminowemu funkcjonowaniu.\n\nZamknięcie to uderza w serce amerykańskiego życia kulturalnego, pozbawiając miasto jednego z najważniejszych miejsc prezentacji sztuk scenicznych i muzycznych. Renowacja ma na celu nie tylko naprawę techniczną, ale także modernizację systemów, aby obiekt mógł sprostać współczesnym standardom bezpieczeństwa i komfortu.\n\nTa sytuacja sygnalizuje szersze problemy z finansowaniem instytucji kultury w Stanach Zjednoczonych. Eksperci ostrzegają, że bez stabilnych źródeł finansowania i politycznego wsparcia, inne zabytkowe obiekty mogą spotkać podobny los, co podważa status USA jako globalnego centrum kultury.",
+        "image_query": "Kennedy Center Washington",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kennedy_Center_barricade_Washington_DC_2026-09-21_08-59-25.jpg/960px-Kennedy_Center_barricade_Washington_DC_2026-09-21_08-59-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Edmundo González wraca do Wenezueli po latach wygnania",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Edmundo González, uznawany przez wielu za prawowitego zwycięzcę spornych wyborów z 2024 roku, wrócił do Wenezueli. Jego powrót może znacząco wpłynąć na dynamikę polityczną w kraju.",
+        "body": "Edmundo González, lider opozycji wenezuelskiej, zakończył swój pobyt na wygnaniu, wracając do kraju, gdzie jest postrzegany jako prawdziwy zwycięzca wyborów prezydenckich z 2024 roku. Jego powrót jest symbolicznym gestem determinacji opozycji i wywiera presję na reżim Nicolása Maduro, który oficjalnie ogłosił siebie zwycięzcą.\n\nPowrót Gonzáleza do Wenezueli niesie ze sobą ryzyko eskalacji napięć, ale też nadzieję na odnowienie dialogu politycznego. Społeczeństwo obywatelskie i międzynarodowi obserwatorzy uważnie śledzą jego działania, licząc na przełom w kryzysie demokratycznym, który trwa od lat.\n\nSytuacja ta podkreśla złożoność wenezuelskiego konfliktu politycznego, gdzie kwestia legitymizacji władzy pozostaje nierozwiązana. Powrót kluczowej postaci opozycji może stać się katalizatorem zmian lub, przeciwnie, prowokacją do dalszych represji, co czyni najbliższe tygodnie krytycznymi dla przyszłości kraju.",
+        "image_query": "Edmundo Gonzalez Venezuela",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Edmundo_Gonz%C3%A1lez_Urrutia.jpg/960px-Edmundo_Gonz%C3%A1lez_Urrutia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Prezydenci Mercosur wspierają Argentynę w sporze o Falklandy",
+        "category": "Dyplomacja",
+        "region": "Ameryka Południowa",
+        "summary": "Na szczycie w Montevideo prezydenci bloku Mercosur wydali wspólne oświadczenie popierające roszczenia Argentyny do Wysp Falklandzkich. Wyrażono sprzeciw wobec eksploatacji zasobów naturalnych w tym spornym regionie.",
+        "body": "Prezydenci krajów należących do Mercosur, spotkani w Montevideo, jednoznacznie poparli stanowisko Argentyny w kwestii suwerenności nad Wyspami Falklandzkimi. Wspólne oświadczenie podkreśla, że eksploatacja ropy naftowej i gazu w tym regionie jest niezgodna z rezolucjami ONZ dotyczącymi spornych terytoriów.\n\nTa koordynacja dyplomatyczna ma na celu zwiększenie presji na Wielką Brytanię i firmy energetyczne, które planują wydobycie w pobliżu wysp. Argentyna, pod przewodnictwem Javiera Milei, aktywnie promuje swoje roszczenia, licząc na wsparcie regionalnych partnerów w izolacji brytyjskiej polityki.\n\nReakcje na to oświadczenie są mieszane, a niektóre kraje, jak Chile, rozważają zmianę swojego stanowiska w zależności od działań Buenos Aires. Spór o Falklandy pozostaje jednym z najbardziej trwałych konfliktów terytorialnych w Ameryce Południowej, wpływając na relacje dyplomatyczne i bezpieczeństwo regionalne.",
+        "image_query": "Mercosur summit Montevideo",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Cumbre_Social_del_Mercosur-nov_2026-Montevideo_01.jpg/960px-Cumbre_Social_del_Mercosur-nov_2026-Montevideo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Aresztowania burmistrzów w stanie Meksyk w aferze korupcyjnej",
+        "category": "Prawo",
+        "region": "Ameryka Południowa",
+        "summary": "W stanie Meksyk aresztowano czterech burmistrzów oraz szefów policji i radnych w ramach śledztwa dotyczącego korupcji. Jednym z zatrzymanych jest burmistrz popularnego kurortu wypoczynkowego.",
+        "body": "Władze stanu Meksyk przeprowadziły masowe aresztowania urzędników, w tym czterech burmistrzów i szefów policji, w ramach szeroko zakrojonego śledztwa antykorupcyjnego. Zatrzymania te obejmują również burmistrza znanego kurortu turystycznego, co rzuca cień na sektor turystyczny regionu.\n\nTa operacja jest częścią szerszych wysiłków rządu federalnego i stanowego na walkę z przestępczością zorganizowaną i korupcją w administracji lokalnej. Eksperci wskazują, że takie działania są kluczowe dla odbudowy zaufania obywateli do instytucji publicznych w kraju, gdzie korupcja pozostaje poważnym problemem.\n\nAresztowania te mogą mieć daleko idące konsekwencje polityczne, osłabiając pozycję lokalnych partii i wymuszając zmiany w strukturach władzy. Dla mieszkańców kurortów turystycznych oznacza to okres niepewności, ale też nadzieję na czystsze zarządzanie publiczne i lepsze bezpieczeństwo.",
+        "image_query": "Mexico corruption arrests",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Separatyści porwali zakładników w kopalni w Pakistanie",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Separatyści porwali pracowników kanadyjskiego projektu górniczego w Pakistanie, w tym co najmniej dwóch Australijczyków. Incydent podnosi obawy o bezpieczeństwo obcokrajowców w regionie.",
+        "body": "W Pakistanie doszło do ataku separatystów na kopalnię prowadzoną przez kanadyjską firmę, w wyniku którego porwano kilku pracowników, w tym obywateli Australii i RPA. Incydent ten następuje w okresie wzmożonej niestabilności w regionie, gdzie grupy zbrojne coraz śmielej atakują cele związane z zagranicznymi inwestycjami.\n\nPorwanie obcokrajowców jest poważnym zagrożeniem dla wizerunku Pakistanu jako bezpiecznego partnera biznesowego. Rząd pakistański musi teraz balansować między negocjacjami z porywaczami a zapewnieniem bezpieczeństwa, unikając przy tym eskalacji konfliktu zbrojnego.\n\nSytuacja ta rzuca cień na projekty infrastrukturalne i wydobywcze w Azji Południowej, zmuszając firmy międzynarodowe do ponownej oceny ryzyka operacyjnego. Bezpieczeństwo pracowników staje się kluczowym tematem w relacjach dyplomatycznych między Pakistanem, Kanadą, Australią i RPA.",
+        "image_query": "Pakistan mine hostage",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Sri Lancyjczycy wybierają Niemcy do szkoleń zawodowych",
+        "category": "Edukacja",
+        "region": "Azja",
+        "summary": "Coraz więcej młodych Sri Lancyjczyków decyduje się na szkolenia zawodowe w Niemczech, korzystając z programu łączącego edukację z płatną pracą. To odpowiedź na niedobory wykwalifikowanej siły roboczej w Europie.",
+        "body": "Niedobory wykwalifikowanych pracowników w Niemczech tworzą nowe możliwości dla młodych ludzi ze Sri Lanki, którzy coraz częściej wybierają ten kraj do podjęcia szkoleń zawodowych. Programy te łączą naukę w szkołach branżowych z praktyką w firmach, oferując stabilną przyszłość zawodową w Europie.\n\nDla Sri Lanki, kraju borykającego się z wyzwaniami gospodarczymi, eksport siły roboczej do Niemiec staje się istotnym źródłem dochodów i transferu wiedzy. Młodzi pracownicy zyskują nie tylko doświadczenie, ale też szansę na legalną imigrację i integrację społeczną w jednym z najbogatszych krajów świata.\n\nTen trend migracyjny zmienia dynamikę relacji między Azją a Europą, tworząc nowe kanały współpracy gospodarczej. Dla Niemiec to sposób na rozwiązanie problemu demograficznego, a dla Sri Lanki – szansa na podniesienie poziomu życia swoich obywateli poprzez globalną mobilność.",
+        "image_query": "Sri Lanka Germany training",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/RED_FLAG-Alaska_16-2_160610-F-YH552-021.jpg/960px-RED_FLAG-Alaska_16-2_160610-F-YH552-021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Szachy reinwencjiują się w erze cyfrowej",
+        "category": "Kultura",
+        "region": "Azja",
+        "summary": "Mistrzostwa Świata w Szachach 2026 odbywają się w bibliotece w Genewie, ale FIDE dąży do cyfryzacji gry. Szybsze formaty i rekordowa oglądalność online pokazują nowe ambicje tej starożytnej gry.",
+        "body": "Szachy, gra o tysiącletniej historii, przechodzą dynamiczną transformację pod wpływem technologii cyfrowej. Mistrzostwa Świata 2026, choć tradycyjnie rozgrywane w Genewie, towarzyszy rekordowa liczba widzów online, co wskazuje na rosnącą popularność gry wśród młodego pokolenia.\n\nMiędzynarodowa Federacja Szachowa (FIDE) aktywnie promuje szybsze formaty, takie jak szachy błyskawiczne i blich, aby przyciągnąć uwagę odbiorców przyzwyczajonych do krótkich treści w mediach społecznościowych. Ta strategia ma na celu zmodernizowanie wizerunku szachów i ich dostosowanie do współczesnych standardów rozrywki.\n\nKwestią otwartą pozostaje, czy ta komercjalizacja i cyfryzacja nie odbierze szachom ich głębi intelektualnej i tradycji. Mimo to, rosnąca baza graczy online i nowe inwestycje w infrastrukturę turniejową sugerują, że szachy mają przed sobą jasną przyszłość, łączącą klasykę z nowoczesnością.",
+        "image_query": "Chess championship digital",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/British_Chess_Federation_Tourney_Turnbridge_Wells_1905_-_DPLA_-_ef923b342838ae4eb97478efd722d2f0_%28page_1%29.jpg/960px-British_Chess_Federation_Tourney_Turnbridge_Wells_1905_-_DPLA_-_ef923b342838ae4eb97478efd722d2f0_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Budynek Unii w RPA uznany za dziedzictwo UNESCO",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Union Buildings w Pretorii otrzymały tablicę UNESCO, uznając ich znaczenie dla walki o wolność i demokrację w RPA. To ważne wyróżnienie dla symbolu historycznego kraju.",
+        "body": "Union Buildings, siedziba prezydenta RPA, zostały oficjalnie uznane przez UNESCO za część światowego dziedzictwa kulturowego. Decyzja ta podkreśla rolę tego kompleksu w historii walki przeciwko apartheidowi i budowie demokratycznego społeczeństwa w RPA.\n\nWyróżnienie to ma wymiar nie tylko historyczny, ale i polityczny, wzmacniając narrację o transformacji RPA. Budynek, który był świadkiem kluczowych momentów w historii kraju, staje się teraz globalnym symbolem pojednania i sprawiedliwości społecznej.\n\nStatus UNESCO przyciągnie nowych turystów i badaczy, wspierając lokalną gospodarkę i edukację. Dla RPA to potwierdzenie, że jego historia jest ważna dla całego świata, a ochrona takich miejsc jest inwestycją w pamięć zbiorową i tożsamość narodową.",
+        "image_query": "Union Buildings Pretoria",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Uniegebou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-22"
+      },
+      {
+        "title": "Seszele nagrodzone za ochronę oceanów",
+        "category": "Środowisko",
+        "region": "Afryka",
+        "summary": "Seszele otrzymały tytuł 'Champion of the Earth' od Programu ONZ ds. Środowiska za przywództwo w ochronie morskiej. Wyspy te stały się wzorem zrównoważonego zarządzania zasobami oceanicznymi.",
+        "body": "Seszele, archipelag na Oceanie Indyjskim, zostały uhonorowane przez ONZ za wybitne osiągnięcia w dziedzinie ochrony środowiska morskiego. Nagroda 'Champion of the Earth' docenia wysiłki rządu i lokalnych społeczności w tworzeniu obszarów chronionych i walce z zanieczyszczeniem oceanów.\n\nSeszele stały się globalnym liderem w zakresie zrównoważonego rozwoju turystyki i ochrony bioróżnorodności. Ich model zarządzania strefami ekonomicznymi i parkami narodowymi jest analizowany przez inne kraje wyspiarskie jako przykład skutecznej polityki ekologicznej.\n\nTo wyróżnienie zwiększa presję na inne kraje Afryki i regionu Pacyfiku do podjęcia podobnych działań. W kontekście zmian klimatycznych i rosnącej temperatury oceanów, seszelskie inicjatywy mają kluczowe znaczenie dla przetrwania raf koralowych i ekosystemów morskich.",
+        "image_query": "Seychelles marine conservation",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/04/environment-seychelles-wins-un-award-for-marine-conservation/",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hawksbill_turtle_hatchlings_making_their_way_to_the_sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-23"
+      },
+      {
+        "title": "Spór o zanieczyszczenie w Tunezji może trafić do sądu we Francji",
+        "category": "Prawo",
+        "region": "Afryka",
+        "summary": "Trzy tunezyjskie organizacje grożą pozwem przeciwko francuskiej firmie za zanieczyszczenie regionu Gabès. Sprawa dotyczy odpowiedzialności korporacyjnej za szkody środowiskowe.",
+        "body": "W Tunezji narasta konflikt prawny dotyczący zanieczyszczenia środowiska w regionie Gabès, gdzie lokalne organizacje planują pozwać francuską firmę w jej macierzystym kraju. Sprawa ta dotyczy wieloletnich skarg na toksyczne odpady i ich wpływ na zdrowie mieszkańców oraz lokalną rolnictwo.\n\nTa inicjatywa prawna jest częścią szerszego trendu 'climate justice', w którym ofiary zanieczyszczenia w krajach rozwijających się szukają sprawiedliwości w sądach krajów, gdzie zarejestrowane są odpowiedzialne korporacje. Tunezyjscy prawnicy liczą na to, że francuski system prawny pozwoli na obciążenie firmy odpowiedzialnością za szkody wyrządzone za granicą.\n\nSytuacja ta rzuca światło na nierówności w globalnym łańcuchu dostaw i odpowiedzialności środowiskowej. Jeśli pozew zostanie uwzględniony, może to ustanowić precedens dla innych krajów Afryki Północnej i Subsaharyjskiej, borykających się z podobnymi problemami zanieczyszczenia przemysłowego.",
+        "image_query": "Tunisia pollution lawsuit",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/04/tunisia-pollution-dispute-could-bring-french-company-to-court/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Cameron Bancroft kandydatem do reprezentacji Australii w krykiecie",
+        "category": "Sport",
+        "region": "Australia i Oceania",
+        "summary": "Trener Andrew McDonald potwierdził, że Cameron Bancroft nie jest wykluczony z kadry na mecze Testowe, mimo napięć związanych z historią manipulacji piłką. Jego dobra forma w ostatnich meczach przemawia za jego powrotem.",
+        "body": "Cameron Bancroft, kontrowersyjny gracz krykieta, ma szansę na powrót do reprezentacji Australii w meczach Testowych. Trener Andrew McDonald oświadczył, że dobra forma zawodnika jest ważniejsza niż jego przeszłość, choć temat manipulacji piłką (sandpaper incident) wciąż budzi emocje w środowisku sportowym.\n\nDecyzja ta jest ryzykowna dla wizerunku drużyny narodowej, ale trenerzy argumentują, że talent i dyspozycja sportowa Bancrofta są niezbędne do sukcesu w nadchodzących seriach meczów. Dla samego zawodnika to szansa na rehabilitację i udowodnienie, że zmienił swoje podejście do gry.\n\nKrykiet w Australii przechodzi przez okres refleksji nad etyką sportową, ale presja na wyniki sportowe często przeważa nad rozważaniami moralnymi. Powrót Bancrofta może stać się testem dla kultury organizacyjnej w australijskim krykiecie i jego zdolności do przebaczenia błędów przeszłości.",
+        "image_query": "Cameron Bancroft cricket",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-05/cameron-bancroft-andrew-mcdonald-cricket-test-selection/107465914",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/1_05_Bancroft_departs.jpg/960px-1_05_Bancroft_departs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-25"
+      },
+      {
+        "title": "Nowa Zelandia: Ekstremalne warunki pogodowe i rekordy temperatur",
+        "category": "Środowisko",
+        "region": "Australia i Oceania",
+        "summary": "Nowa Zelandia doświadcza ekstremalnych zjawisk pogodowych, w tym upałów sięgających 30 stopni Celsjusza i burz z piorunami. Meteorolodzy ostrzegają przed dalszymi anomaliami klimatycznymi.",
+        "body": "Nowa Zelandia zmaga się z falą ekstremalnych zjawisk pogodowych, które obejmują nieoczekiwane upały i gwałtowne burze. Temperatury sięgające 30 stopni Celsjusza są rzadkością dla tego kraju, co wskazuje na wpływ zmian klimatycznych na lokalne wzorce pogodowe.\n\nWysokie wiatry i burze z piorunami powodują szkody w infrastrukturze i zagrożenia dla bezpieczeństwa publicznego. Służby ratunkowe są w stanie gotowości, a mieszkańcy są ostrzegani przed możliwością podtopień i uszkodzeń drzew.\n\nTe zjawiska są częścią szerszego trendu klimatycznego w regionie Pacyfiku, gdzie ekstremalne warunki stają się coraz częstsze. Dla Nowej Zelandii, kraju zależnego od turystyki i rolnictwa, takie anomalie mają poważne konsekwencje ekonomiczne i środowiskowe, wymuszając adaptację do nowych realiów klimatycznych.",
+        "image_query": "New Zealand heatwave storm",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/960px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Jensen Huang wielokrotnie powtarzał, że nie pamięta – 138 razy w ",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Pilot uratowany po zestrzeleniu amerykańskiego myśliwca w Cieśnin",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Wybuch w rosyjskim ośrodku badawczym w Sarowie – pięć ofiar śmier",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Atak rakietowy Rosji na Kijów – dwie ofiary śmiertelne i co najmn",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    },
+    {
+      "title": "BBC Asia: Starlink spełnia wymogi bezpieczeństwa dla startu w Indiach",
+      "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: A. Lange & Söhne Saxonia Annual Calendar – nowa, mniejsza wersja ",
+      "url": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Odkryto molekularny przełącznik budujący kości – nadzieja w walce",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm"
+    },
+    {
+      "title": "Ars Technica: Kalifornia wymaga od firm oferowania ludzkiego agenta w obsłudze ",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+      "title": "International Railway Journal: Dubaj prezentuje plany linii Blue Line – nowoczesny szybki transp",
+      "url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/"
+    },
+    {
+      "title": "Deutsche Welle: Christine Lagarde nową szefową Światowego Forum Ekonomicznego",
+      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "France 24: Rumunia podsumowuje dwie dekady członkostwa w Unii Europejskiej",
+      "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-1"
+    },
+    {
+      "title": "Deutsche Welle: Kryzys migracyjny na Krecie i spór o obozy dla uchodźców",
+      "url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC World: Sąd Najwyższy USA zatwierdza egzekucję Nidala Hasana",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Mike Waltz nowym rzecznikiem Białego Domu",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+    },
+    {
+      "title": "NPR News: Centrum Kennedy'ego zamknięte na czas gruntownej renowacji",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
+    },
+    {
+      "title": "BBC Latin America: Edmundo González wraca do Wenezueli po latach wygnania",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Prezydenci Mercosur wspierają Argentynę w sporze o Falklandy",
+      "url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Aresztowania burmistrzów w stanie Meksyk w aferze korupcyjnej",
+      "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Separatyści porwali zakładników w kopalni w Pakistanie",
+      "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Sri Lancyjczycy wybierają Niemcy do szkoleń zawodowych",
+      "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Szachy reinwencjiują się w erze cyfrowej",
+      "url": "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Africanews: Budynek Unii w RPA uznany za dziedzictwo UNESCO",
+      "url": "http://www.africanews.com/2026/12/04/south-africas-union-buildings-receive-unesco-heritage-recognition/"
+    },
+    {
+      "title": "Africanews: Seszele nagrodzone za ochronę oceanów",
+      "url": "http://www.africanews.com/2026/12/04/environment-seychelles-wins-un-award-for-marine-conservation/"
+    },
+    {
+      "title": "Africanews: Spór o zanieczyszczenie w Tunezji może trafić do sądu we Francji",
+      "url": "http://www.africanews.com/2026/12/04/tunisia-pollution-dispute-could-bring-french-company-to-court/"
+    },
+    {
+      "title": "ABC News Australia: Cameron Bancroft kandydatem do reprezentacji Australii w krykieci",
+      "url": "https://www.abc.net.au/news/2026-12-05/cameron-bancroft-andrew-mcdonald-cricket-test-selection/107465914"
+    },
+    {
+      "title": "Radio New Zealand: Nowa Zelandia: Ekstremalne warunki pogodowe i rekordy temperatur",
+      "url": "https://www.rnz.co.nz/news/weather/3028651/temperatures-soar-lightning-strikes-amid-nz-weather-extremes"
+    }
+  ],
+  "issue_number": 12
+}
