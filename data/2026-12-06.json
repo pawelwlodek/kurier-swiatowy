@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-06",
+  "editorial_lead": "Dzisiejszy dzień przyniósł dramatyczne wydarzenia od egzekucji w USA po katastrofalne powodzie w Ameryce Południowej, a także napięcia cybernetyczne w Europie. Światowa scena pokazała zarówno postęp technologiczny, jak i nieprzewidywalne siły natury.",
+  "top5": [
+    {
+      "title": "USA: Pierwsza od 1961 r. egzekucja wojskowa – strzelanie z szabli",
+      "category": "Wydarzenia",
+      "region": "Ameryka Północna",
+      "summary": "W Fort Hood, USA, po latach postępowań prawnych, skazany za atak na bazę został stracony z użyciem szabli – pierwsza taka egzekucja od 1961 roku. Decyzja wywołała międzynarodowe dyskusje o etyce kary śmierci w armii.",
+      "body": "Egzekucja odbyła się w specjalnie przygotowanym miejscu na terenie bazy, a żołnierze wykonali rozkaz zgodnie z tradycyjną procedurą. Decyzja o zastosowaniu szabli była symbolicznym powrotem do dawnych metod, podkreślając surowość wymiaru sprawiedliwości militarnej.\\n\\nReakcje prawników i organizacji praw człowieka były natychmiastowe – wiele z nich potępiało tę formę kary jako okrutną i niehumanitarną. W USA to jedyny przypadek od ponad sześciu dekad, co podkreśla wyjątkowość sytuacji.\\n\\nWśród społeczeństwa amerykańskiego podziały są wyraźne: jedni postrzegają to jako wymierzenie sprawiedliwości, inni jako przestarzały i brutalny akt. Sprawa może wpłynąć na przyszłe decyzje dotyczące kary śmierci w siłach zbrojnych.",
+      "image_query": "military firing squad",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/-Emperor_Maximilian%27s_Firing_Squad-_MET_DP138032.jpg/960px--Emperor_Maximilian%27s_Firing_Squad-_MET_DP138032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Shark attack kills surfer in New South Wales",
+      "category": "Wypadki",
+      "region": "Australia",
+      "summary": "Młody surfer zmarł po ataku rekina na plaży Handkerchief w Nowej Południowej Walii. Policja potwierdziła, że ciało mężczyzny w wieku 20 lat zostało odnalezione podczas akcji poszukiwawczej.",
+      "body": "Incydent miał miejsce wczesnym rankiem, kiedy surfer płynął w pobliżu brzegu, a nagły atak rekina zakończył się tragiczną śmiercią. Ratownicy natychmiast podjęli akcję ratunkową, ale ofiara nie przeżyła.\\n\\nŚwiadkowie opisują, że woda była spokojna, a atak był niespodziewany. Władze ostrzegają przed dalszymi zagrożeniami i zalecają zachowanie ostrożności w rejonie plaży.\\n\\nWydarzenie podkreśla rosnące napięcia między ludźmi a dziką przyrodą w regionie, zwłaszcza w sezonie letnim, kiedy liczba plażowiczów rośnie.",
+      "image_query": "shark attack surfer",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Requin_bouledogue_%28Carcharhinus_leucas%29_%28Ifremer_00813-92510_-_53587%29.jpg/960px-Requin_bouledogue_%28Carcharhinus_leucas%29_%28Ifremer_00813-92510_-_53587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Tragiczne powodzie i osuwiska w Ekwadorze – skutki intensyfikacji El Niño",
+      "category": "Katastrofy naturalne",
+      "region": "Ameryka Południowa",
+      "summary": "Silne opady deszczu wywołały powodzie i osuwiska w Ekwadorze, zabijając co najmniej jedną osobę i zaginęło trzy kolejne. Sytuacja pogorszyła się pod wpływem nasilającego się zjawiska El Niño.",
+      "body": "Wody rzek przelały się, niszcząc domy i infrastrukturę w kilku prowincjach, a służby ratunkowe prowadzą akcje poszukiwawczo-ratunkowe. Władze ogłosiły stan wyjątkowy i wezwały pomoc międzynarodową.\\n\\nEksperci klimatyczni ostrzegają, że zmiany klimatyczne zwiększają częstotliwość i intensywność takich zdarzeń, co wymaga lepszej przygotowawczości. Lokalna ludność zmuszona jest do ewakuacji i szukania schronienia w tymczasowych obozach.\\n\\nOrganizacje humanitarne apelują o wsparcie finansowe i logistyczne, aby pomóc ofiarom w odbudowie ich domów i życia po katastrofie.",
+      "image_query": "ecuador flood landslide",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flooding_in_Ecuador_%28Copernicus_2025-03-04%29.png/960px-Flooding_in_Ecuador_%28Copernicus_2025-03-04%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Cyberatak na grecką stronę podatkową – tymczasowe wyłączenie serwisu",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Europa",
+      "summary": "Greckie władze tymczasowo wyłączyły portal podatkowy po wykryciu szeroko zakrojonego cyberataku. Trwają dochodzenia w celu ustalenia źródeł i zakresu naruszenia.",
+      "body": "Atak polegał na zablokowaniu dostępu do systemu, co uniemożliwiło obywatelom składanie deklaracji podatkowych online. Specjaliści ds. bezpieczeństwa informatycznego pracują nad przywróceniem usług i zabezpieczeniem danych.\\n\\nRząd Grecji podkreśla, że nie doszło do wycieku wrażliwych informacji, ale jednocześnie ostrzega przed potencjalnymi próbami phishingu skierowanymi do podatników.\\n\\nIncydent wpisuje się w rosnącą liczbę ataków na infrastrukturę publiczną w Europie, co skłania do dyskusji nad wzmocnieniem cyberobrony na szczeblu państwowym.",
+      "image_query": "greek tax website hack",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Wybuch w rosyjskim ośrodku nuklearnym w Sarowie – pięć ofiar śmiertelnych",
+      "category": "Wypadki",
+      "region": "Europa",
+      "summary": "W centrum badawczym Sarowa doszło do wybuchu, w wyniku którego zginęło pięciu pracowników. Władze zapewniły, że nie ma zagrożenia dla ludności okolicznych miejscowości.",
+      "body": "Wypadek miał miejsce podczas testów eksperymentalnych, a przyczyny są obecnie badane przez komisję bezpieczeństwa. Ewakuowano pobliskie osiedla i wprowadzono strefę zamkniętą wokół obiektu.\\n\\nRosyjskie władze podkreśliły, że incydent nie wpłynął na funkcjonowanie innych obiektów nuklearnych w kraju. Eksperci międzynarodowi monitorują sytuację, aby wykluczyć ryzyko rozprzestrzenienia się skażeń.\\n\\nWydarzenie podnosi pytania o bezpieczeństwo rosyjskich programów badawczych i ich wpływ na globalną stabilność nuklearną.",
+      "image_query": "russian nuclear centre explosion",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/GKPersei-MiniSuperNova-20150316.jpg/960px-GKPersei-MiniSuperNova-20150316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "A. Lange & Söhne Saxonia Annual Calendar – nowa, mniejsza wersja",
+      "category": "Zegarmistrzostwo",
+      "region": "Europa",
+      "summary": "Monochrome Watches przybliża nowy model rocznego kalendarza od A. Lange & Söhne, który zachowuje tradycyjną precyzję przy mniejszej średnicy koperty. To limitowana edycja skierowana do kolekcjonerów ceniących klasyczny design i nowoczesną funkcjonalność.",
+      "body": "Nowy Saxonia Annual Calendar ma średnicę 36 mm, co czyni go bardziej uniwersalnym dla codziennego noszenia, zachowując jednocześnie charakterystyczny mechanizm rocznego kalendarza. Zegarek wyposażony jest w ręcznie wykonane elementy, a jego tarcza utrzymana jest w eleganckiej, stonowanej kolorystyce.\\n\\nProducent podkreśla, że ograniczona seria liczy jedynie kilka tysięcy sztuk, co zwiększa jej atrakcyjność na rynku kolekcjonerskim. Wśród nowości znajduje się także nowy mechanizm, który zapewnia większą stabilność chodu i łatwiejszą regulację.\\n\\nEksperci branżowi wskazują, że połączenie tradycyjnego rzemiosła z nowoczesnym podejściem do rozmiaru może przyciągnąć młodszych entuzjastów zegarmistrzostwa, jednocześnie zaspokajając wymagania doświadczonych kolekcjonerów.",
+      "image_query": "luxury mechanical watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rolex_Deepsea_Sea-Dweller_116660_Blue_Dial_%27James_Cameron%27.jpg/960px-Rolex_Deepsea_Sea-Dweller_116660_Blue_Dial_%27James_Cameron%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-6"
+    },
+    {
+      "title": "Chiny testują nową broń kosmiczną – pierwszy tego typu eksperyment",
+      "category": "Nauka i technologia",
+      "region": "Azja",
+      "summary": "Ars Technica informuje o przeprowadzonym przez Chiny pierwszym w historii teście nowej broni kosmicznej, której możliwości nie mają jeszcze odpowiednika w innych państwach. Test wywołał międzynarodowe obawy o wyścig zbrojeń w przestrzeni kosmicznej.",
+      "body": "Według chińskich źródeł, test obejmował wystrzelenie specjalnego ładunku, który miał zdolność do zakłócania satelitów i systemów komunikacyjnych w orbicie. Eksperci z USA i Europy podkreślają, że technologia ta może zmienić równowagę strategiczną w kosmosie.\\n\\nReakcje międzynarodowe były natychmiastowe – wiele państw wezwało do wprowadzenia nowych regulacji dotyczących militarnego wykorzystania przestrzeni kosmicznej. Organizacje takie jak ONZ rozważają wprowadzenie dodatkowych protokołów, aby zapobiec eskalacji konfliktów.\\n\\nAnalizy wskazują, że rozwój takiej broni może mieć konsekwencje nie tylko militarne, ale także cywilne, wpływając na globalne systemy nawigacji i telekomunikacji, które opierają się na satelitach.",
+      "image_query": "space weapon test",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Signing_of_the_Nuclear_Test_Ban_Treaty-_Photographing_signed_Treaty._Photographers%2C_including_Captain_Cecil..._-_NARA_-_194231.jpg/960px-Signing_of_the_Nuclear_Test_Ban_Treaty-_Photographing_signed_Treaty._Photographers%2C_including_Captain_Cecil..._-_NARA_-_194231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "MI6 ostrzega przed zagrożeniem bronią AI – konieczne natychmiastowe działania",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Europa",
+      "summary": "Szef brytyjskiego wywiadu MI6, Blaise Metreweli, w trakcie forum w Katarze podkreślił rosnące ryzyko wykorzystania sztucznej inteligencji w systemach broni. Wezwał społeczność międzynarodową do podjęcia szybkich kroków regulacyjnych.",
+      "body": "Metreweli zwrócił uwagę, że rozwój autonomicznych systemów uzbrojenia opartych na AI może doprowadzić do nieprzewidywalnych konsekwencji i zwiększyć prawdopodobieństwo cyberataków na infrastrukturę krytyczną. W swoim wystąpieniu podkreślił potrzebę globalnego porozumienia w sprawie ograniczeń i transparentności.\\n\\nEksperci ds. bezpieczeństwa podkreślają, że brak jednolitych regulacji może prowadzić do wyścigu zbrojeń, w którym państwa i podmioty prywatne będą rywalizować o przewagę technologiczną. Wzywają do stworzenia międzynarodowych standardów i mechanizmów weryfikacji.\\n\\nW odpowiedzi na te obawy, niektóre państwa już rozpoczynają prace nad ustawodawstwem ograniczającym rozwój i wdrażanie broni autonomicznej, jednak proces ten wymaga szerokiej współpracy i konsensusu międzynarodowego.",
+      "image_query": "AI weapons threat",
+      "sources": [
+        "Deutsche Welle"
+      ],
+      "source_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-xml-mrss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/US_Navy_070707-N-1513W-046_Gunner%27s_Mate_3rd_Class_Jasmine_Oates%2C_assigned_to_weapons_department%2C_inspects_a_.50-caliber_machine_gun_on_the_fantail_before_assuming_the_aft_gun_mount_force_protection_watch_aboard_Nimitz-class_ai.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "Dubaj prezentuje plany nowej linii metra Blue Line i laboratorium sygnalizacji",
+      "category": "Kolej",
+      "region": "Bliski Wschód",
+      "summary": "International Railway Journal informuje o postępach w budowie 30‑kilometrowej linii metra Blue Line w Dubaju, której prace są w 29 % ukończenia, w tym 55 % tuneli. Projekt obejmuje także nowoczesne laboratorium sygnalizacji.",
+      "body": "Linia Blue Line ma połączyć kluczowe dzielnice miasta, zwiększając przepustowość transportu publicznego i wspierając rozwój gospodarczy regionu. Laboratorium sygnalizacji będzie służyło do testowania i wdrażania najnowszych systemów zarządzania ruchem kolejowym, podnosząc bezpieczeństwo i efektywność.\\n\\nInwestycja jest częścią szerszej strategii Dubaju, mającej na celu modernizację infrastruktury transportowej i zmniejszenie zależności od samochodów osobowych. Projekt przewiduje także zastosowanie energooszczędnych rozwiązań i inteligentnych systemów monitoringu.\\n\\nEksperci branżowi podkreślają, że realizacja tak ambitnego projektu może stać się modelem dla innych miast w regionie, dążących do rozwoju zrównoważonych systemów transportowych.",
+      "image_query": "dubai metro blue line",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Creek_Metro_Station_interior_%28Blue_Line%29.png/960px-Creek_Metro_Station_interior_%28Blue_Line%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Francja ogranicza wizy turystyczne dla obywateli Rosji",
+        "category": "Polityka zagraniczna",
+        "region": "Europa",
+        "summary": "Francja ogłosiła decyzję o zmniejszeniu o połowę liczby wydawanych wiz turystycznych dla Rosjan. Ruch ten jest odpowiedzią na rosnące obawy partnerów europejskich przed zagraniczną ingerencją.",
+        "body": "Francuski minister spraw zagranicznych Jean-Noël Barrot poinformował w sobotę, że Paryż zamierza zredukować liczbę wiz turystycznych wydawanych obywatelom Rosji o połowę. Decyzja ta ma charakter prewencyjny i wynika z alarmujących sygnałów płynących od sojuszników w Unii Europejskiej, którzy wskazują na rosnące ryzyko zagranicznej ingerencji w wewnętrzne procesy polityczne i społeczne na kontynencie.\n\nWładze francuskie podkreślają, że działania te są częścią szerszej strategii bezpieczeństwa europejskiego, mającej na celu zminimalizowanie kanałów, przez które mogą przenikać wpływy obcych służb. Ograniczenie ruchu turystycznego ma utrudnić potencjalnym agentom lub osobom powiązanym z rosyjskim reżimem swobodne przemieszczanie się po terytorium Francji i innych państw UE.\n\nKrok ten spotkał się z aprobatą części polityków europejskich, którzy od dawna postulują zaostrzenie polityki wizowej wobec Rosji. Eksperci ds. bezpieczeństwa ostrzegają jednak, że takie działania mogą być trudne do egzekwowania bez pełnej koordynacji między państwami Schengen, co rodzi pytania o spójność europejskiej polityki migracyjnej i bezpieczeństwa.",
+        "image_query": "French passport visa",
+        "sources": [
+          "France 24"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Israeli_aliyah_visa_Romanian_passport_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-10"
+      },
+      {
+        "title": "Niemcy w poszukiwaniu nowego samolotu bojowego",
+        "category": "Obronność",
+        "region": "Europa",
+        "summary": "Po upadku wspólnego projektu z Francją, Niemcy desperacko szukają alternatywy dla swojego przyszłego samolotu bojowego. Czas nagli, a koszty potencjalnych rozwiązań są bardzo wysokie.",
+        "body": "Niemieckie siły zbrojne stoją przed krytycznym wyzwaniem związanym z modernizacją parku lotniczego. Po tym, jak plany wspólnego rozwoju samolotu bojowego z Francją rozpadły się na początku tego roku, Berlin musi teraz samodzielnie znaleźć rozwiązanie, które zapewni mu przewagę technologiczną w powietrzu.\n\nSytuacja jest tym bardziej napięta, że okno czasowe na wdrożenie nowej technologii jest coraz węższe. Eksperci wojskowi wskazują, że opóźnienia w dostawach mogą osłabić pozycję Niemiec w strukturach obronnych NATO, szczególnie w kontekście rosnących zagrożeń hybrydowych i konwencjonalnych w regionie.\n\nKoszty potencjalnych alternatyw są przedmiotem gorących dyskusji w niemieckim parlamencie. Rząd musi zdecydować, czy postawić na zakup gotowych platform z zagranicy, czy też podjąć ryzykowną i kosztowną próbę kontynuacji krajowego rozwoju technologii, co może wymagać znacznego zwiększenia budżetu obronnego.",
+        "image_query": "German fighter jet",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_German_Tornado_fighter_jet_lands_in_Lithuania_during_exercise_Air_Defender_2023_%287864947%29.jpg/960px-A_German_Tornado_fighter_jet_lands_in_Lithuania_during_exercise_Air_Defender_2023_%287864947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Nowy dom kultury wodnej w Kopenhadze",
+        "category": "Architektura",
+        "region": "Europa",
+        "summary": "Japońskie studio Kengo Kuma & Associates ukończyło budowę piramidalnego domu kultury wodnej na kopenhaskim nabrzeżu. Obiekt znajduje się na sztucznej wyspie Christiansholm i stanowi nowy punkt orientacyjny miasta.",
+        "body": "Kopenhaga wzbogaciła się o nowy, intrygujący obiekt architektoniczny – Kai Water Culture House, zaprojektowany przez słynne japońskie studio Kengo Kuma & Associates. Budowla o unikalnej, piramidalnej formie została zlokalizowana na rogu działki na sztucznej wyspie Christiansholm, co nadaje jej wyjątkową pozycję w panoramie miasta.\n\nProjekt łączy w sobie tradycyjne japońskie podejście do relacji z wodą z nowoczesnymi standardami skandynawskiego designu. Obiekt ma służyć jako centrum kultury wodnej, oferując mieszkańcom i turystom przestrzeń do relaksu, kąpieli oraz wydarzeń kulturalnych związanych z żywiołem wody.\n\nOtwarcie tego obiektu jest częścią szerszej strategii Kopenhagi na rozwój infrastruktury rekreacyjnej i kulturalnej wzdłuż nabrzeży. Architekci podkreślają, że projekt ma na celu integrację przestrzeni publicznej z otoczeniem naturalnym, tworząc miejsce, które zachęca do interakcji z otoczeniem miejskim i wodnym jednocześnie.",
+        "image_query": "Copenhagen waterfront architecture",
+        "sources": [
+          "Dezeen"
+        ],
+        "source_url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%28Hafenstrasse_%28i.e.%2C_Havnegade%29%2C_Copenhagen%2C_Denmark%29_LOC_3174172031.jpg/960px-%28Hafenstrasse_%28i.e.%2C_Havnegade%29%2C_Copenhagen%2C_Denmark%29_LOC_3174172031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Transkrypcja zeznań szefa Nvidii ujawnia unikanie odpowiedzi",
+        "category": "Technologia i biznes",
+        "region": "Ameryka Północna",
+        "summary": "Nowo opublikowane transkrypcje zeznań szefa Nvidii pokazują, że wielokrotnie używał on zwrotów 'nie pamiętam' i 'nie wiem'. W ciągu niemal 12 godzin zeznań zamkniętych dla prasy powtórzył te frazy ponad 250 razy.",
+        "body": "Opublikowane niedawno dokumenty z zamkniętych zeznań szefa Nvidii rzucają nowe światło na postawę przedsiębiorcy podczas przesłuchań. Analiza transkrypcji wykazała, że lider jednej z największych firm technologicznych świata użył zwrotu 'nie pamiętam' 138 razy oraz 'nie wiem' 122 razy, co łącznie daje ponad 250 uniknięć bezpośrednich odpowiedzi.\n\nTakie zachowanie wzbudza pytania o transparentność działań korporacyjnych i ich relacje z organami regulacyjnymi. Eksperci prawni wskazują, że choć prawo do odmowy odpowiedzi istnieje, tak masowe stosowanie tego mechanizmu może być interpretowane jako próba zatajenia istotnych faktów dotyczących działalności firmy.\n\nSprawa ta zyskuje na znaczeniu w kontekście rosnącej presji regulacyjnej na sektor półprzewodników w Stanach Zjednoczonych. Inwestorzy i analitycy śledzą teraz, czy ujawnione fragmenty zeznań wpłyną na wycenę akcji Nvidii oraz na dalsze postępowania sądowe lub regulacyjne, które mogą toczyć się w tle.",
+        "image_query": "Nvidia headquarters",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Director_L%C3%AA_Nguy%E1%BB%85n_Thi%C3%AAn_Nga_and_NVIDIA_Founder_and_CEO_Jensen_Huang.jpg/960px-Director_L%C3%AA_Nguy%E1%BB%85n_Thi%C3%AAn_Nga_and_NVIDIA_Founder_and_CEO_Jensen_Huang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Trump zmienia nazwy zabytków w Kalifornii",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Prezydent Trump ogłosił zmianę nazw dwóch kalifornijskich zabytków na cześć Johna Wayne'a. Decyzja ta jest reakcją na usunięcie nazwiska aktora z lotniska w Orange County.",
+        "body": "Prezydent Donald Trump podjął kontrowersyjną decyzję o nadaniu imienia Johna Wayne'a dwóm kalifornijskim zabytkom. Ruch ten jest bezpośrednią odpowiedzią na wcześniejszą decyzję władz lokalnych o usunięciu nazwiska słynnego aktora z lotniska w Orange County, co prezydent określił jako 'okropne'.\n\nJohn Wayne, ikona kina westernowego, pozostaje postacią polaryzującą w amerykańskiej kulturze. Dla jednych jest symbolem klasycznego amerykańskiego ducha, dla innych – reprezentantem przestarzałych poglądów. Zmiana nazw zabytków staje się więc areną walki o pamięć historyczną i tożsamość kulturową regionu.\n\nLokalni urzędnicy i organizacje społeczne krytykują decyzję prezydenta, argumentując, że narusza ona autonomię samorządową i narzuca narzucenie jednej wizji historycznej na całą populację. Sprawa ta podkreśla głębokie podziały polityczne i kulturowe w Stanach Zjednoczonych, które często manifestują się w sporach o nazewnictwo publicznych obiektów.",
+        "image_query": "John Wayne statue",
+        "sources": [
+          "NPR"
+        ],
+        "source_url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/John_Plankinton_statue_removal4a.jpg/960px-John_Plankinton_statue_removal4a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Nowy rzecznik prasowy Białego Domu",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Prezydent Trump powołał Mike'a Waltza na stanowisko rzecznika prasowego Białego Domu. Waltz, były ambasador przy ONZ, objął tę funkcję po długim okresie wakatu.",
+        "body": "Mike Waltz, były ambasador Stanów Zjednoczonych przy Organizacji Narodów Zjednoczonych, został nowym rzecznikiem prasowym Białego Domu. Jego powołanie kończy okres niepewności, jaki panował w komunikacji administracji od latem, gdy stanowisko to było w dużej mierze nieobsadzone.\n\nWaltz znany jest ze swojego twardego stanowiska w sprawach bezpieczeństwa narodowego. Jego poprzednia rola jako doradcy ds. bezpieczeństwa zakończyła się w wyniku skandalu 'Signalgate', co może rzutować na postrzeganie jego wiarygodności przez media i opinię publiczną.\n\nEkspertów od komunikacji politycznej zastanawia, jak Waltz poradzi sobie z presją mediów i koniecznością jasnego komunikowania polityki prezydenta. Jego doświadczenie dyplomatyczne może być atutem w kontaktach z zagranicznymi korespondentami, ale jego przeszłość polityczna może również stanowić wyzwanie w budowaniu zaufania do przekazywanych informacji.",
+        "image_query": "White House press briefing",
+        "sources": [
+          "NPR"
+        ],
+        "source_url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Still_of_John_Kirby_speaking_at_the_March_22%2C_2023_White_House_Press_Briefing.png/960px-Still_of_John_Kirby_speaking_at_the_March_22%2C_2023_White_House_Press_Briefing.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Mercosur krytykuje obostrzenia handlowe UE",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydenci krajów Mercosur wyrazili zaniepokojenie restrykcyjnymi środkami handlowymi Unii Europejskiej. Wspólna deklaracja z szczytu w Montevideo podkreśla negatywny wpływ tych działań na gospodarkę regionu.",
+        "body": "Na szczycie w Montevideo przywódcy państw Mercosur wydali wspólną deklarację, w której wyrazili głębokie zaniepokojenie polityką handlową Unii Europejskiej. Szczególną uwagę zwrócono na środki restrykcyjne, które są już wdrażane lub rozważane, a które mogą ograniczyć dostępność rynków europejskich dla południowoamerykańskich eksporterów.\n\nDeklaracja podkreśla, że takie działania destabilizują gospodarki regionu, który zależy od dywersyfikacji swoich partnerów handlowych. Kraje Mercosur apelują o wznowienie konstruktywnego dialogu, który pozwoliłby na znalezienie kompromisu w spornych kwestiach handlowych.\n\nReakcja bloku południowoamerykańskiego może wpłynąć na dynamikę negocjacji handlowych między Ameryką Południową a Europą. Eksperci ostrzegają, że eskalacja retoryki może prowadzić do dalszego pogorszenia relacji gospodarczych, co uderzy w rolnictwo i przemysł obu stron.",
+        "image_query": "Mercosur summit",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/04.07.2023_-_Fotografia_oficial_dos_chefes_de_delega%C3%A7%C3%A3o_dos_pa%C3%ADses_membros%2C_Bol%C3%ADvia%2C_Estados_Associados_e_Convidados_Especiais_%2853022344737%29.jpg/960px-04.07.2023_-_Fotografia_oficial_dos_chefes_de_delega%C3%A7%C3%A3o_dos_pa%C3%ADses_membros%2C_Bol%C3%ADvia%2C_Estados_Associados_e_Convidados_Especiais_%2853022344737%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Wenezuelski opozycjonista wraca do kraju",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Edmundo González, uznawany przez wielu za zwycięzcę spornych wyborów 2024 roku, wrócił do Wenezueli. Jego powrót ma symboliczne znaczenie w kontekście trwającego kryzysu politycznego.",
+        "body": "Edmundo González, lider wenezuelskiej opozycji, wrócił do kraju po okresie emigracji. Wielu obserwatorów politycznych uznaje go za faktycznego zwycięzcę wyborów prezydenckich z 2024 roku, które zostały oficjalnie przyznane Nicolásowi Maduro. Jego powrót jest postrzegany jako ważny gest determinacji i wyzwanie dla reżimu.\n\nPowrót Gonzáleza może zaostrzyć napięcia polityczne w kraju, gdzie opozycja dąży do uznania wyników wyborów i przeprowadzenia nowych, uczciwych wyborów. Władze Wenezueli mogą zareagować na ten ruch zaostrzeniem kontroli nad opozycją lub próbą zneutralizowania jej wpływu.\n\nSpołeczność międzynarodowa uważnie śledzi rozwój sytuacji, licząc na to, że powrót kluczowych postaci opozycji otworzy drogę do dialogu i deeskalacji konfliktu. Organizacje praw człowieka apelują o ochronę wolności obywatelskich i zapewnienie bezpieczeństwa wszystkim uczestnikom procesu politycznego.",
+        "image_query": "Venezuela opposition leader",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/15_January_2026%2C_President_Donald_Trump_is_gifted_the_Nobel_Peace_Prize_medal_awarded_to_Maria_Corina_Machado_at_the_White_House_Oval_Office_%28cropped%29.jpg/960px-15_January_2026%2C_President_Donald_Trump_is_gifted_the_Nobel_Peace_Prize_medal_awarded_to_Maria_Corina_Machado_at_the_White_House_Oval_Office_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Aresztowania w sprawie korupcji w Meksyku",
+        "category": "Prawo i porządek",
+        "region": "Ameryka Południowa",
+        "summary": "W stanie Meksiko aresztowano burmistrza kurortu oraz innych urzędników w ramach śledztwa korupcyjnego. W areszcie znaleźli się także szefowie policji i radni.",
+        "body": "W stanie Meksiko toczy się szeroko zakrojone śledztwo antykorupcyjne, które doprowadziło do aresztowania kilku wysokich urzędników. Wśród zatrzymanych znajduje się burmistrz popularnego kurortu turystycznego, co rzuca cień na zarządzanie publiczne w regionie.\n\nAresztowania obejmują również szefów policji oraz radnych, co sugeruje, że korupcja mogła mieć charakter systemowy i obejmować różne poziomy administracji. Władze zapowiadają dalsze działania mające na celu oczyszczenie struktur samorządowych z osób powiązanych z przestępczością zorganizowaną.\n\nSprawa ta podważa zaufanie obywateli do instytucji publicznych w Meksyku, gdzie walka z korupcją jest kluczowym elementem polityki rządu. Eksperci wskazują, że skuteczne egzekwowanie prawa w tym zakresie jest niezbędne do stabilizacji gospodarczej i społecznej regionu.",
+        "image_query": "Mexico police arrest",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Arrest_of_one_of_the_attackers_who_targeted_Omar_Garc%C3%ADa_Harfuch_%28June_26%2C_2020%29_%28CCTV%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Atak na kopalnię w Pakistanie",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Militanci zaatakowali projekt wydobywczy Reko Diq w Baluczystanie, zabijając ośmioro osób, w tym trzech obcokrajowców. Kilkudziesięciu pracowników zostało wziętych do niewoli.",
+        "body": "W prowincji Baluczystan doszło do krwawego ataku na projekt wydobywczy Reko Diq, który jest kluczowy dla gospodarki Pakistanu. Zginęło ośmioro osób, w tym pięciu Pakistanów, Australijczyk i dwóch Południowoafrykańczyków. Atakujący wzięli do niewoli kilkunastu pracowników, co wskazuje na skalę i przygotowanie operacji.\n\nSiły bezpieczeństwa Pakistanu stoczyły strzelaninę z napastnikami, w wyniku której zginęło siedmiu uzbrojonych mężczyzn oraz jeden pakistański żołnierz. Incydent ten podkreśla rosnące zagrożenie terrorystyczne w regionie, który od lat zmaga się z niestabilnością polityczną i militarną.\n\nAtak na infrastrukturę krytyczną, taką jak kopalnie, może mieć poważne konsekwencje dla inwestycji zagranicznych w Pakistanie. Rząd musi teraz zapewnić bezpieczeństwo projektów strategicznych, aby nie odstraszać partnerów międzynarodowych, od których zależy rozwój gospodarczy kraju.",
+        "image_query": "Pakistan mine security",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Frontera_India-Parkistan-India491.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-19"
+      },
+      {
+        "title": "Pożar w tunelu w Chinach",
+        "category": "Infrastruktura",
+        "region": "Azja",
+        "summary": "W południowej prowincji Chin doszło do pożaru ciężarówki w tunelu drogowym, co zabiło 26 osób. Większość ofiar znajdowała się w autobusie, który został uwięziony w tunelu.",
+        "body": "Do tragicznego wypadku doszło w tunelu drogowym w południowej prowincji Chin, gdzie zapaliła się ciężarówka. W wyniku pożaru zginęło 26 osób, a wielu innych zostało rannych. Większość ofiar stanowiły osoby podróżujące autobusem, który został uwięziony w tunelu przez płonący pojazd.\n\nWypadek ten rzuca światło na problemy z bezpieczeństwem infrastruktury drogowej w Chinach, gdzie szybki rozwój sieci dróg często idzie w parze z niedostatecznymi standardami bezpieczeństwa. Eksperci apelują o modernizację systemów wentylacji i ewakuacji w tunelach, aby zapobiec podobnym tragediom w przyszłości.\n\nWładze chińskie zapowiedziały śledztwo w sprawie przyczyn pożaru oraz ewentualnych zaniedbań w utrzymaniu infrastruktury. Incydent ten może wpłynąć na politykę transportową kraju, zmuszając do przyspieszenia inwestycji w bezpieczeństwo dróg i tuneli.",
+        "image_query": "China tunnel fire",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2RAR_soldier_shakes_hands_with_PVA_soldier_after_the_ceasefire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-20"
+      },
+      {
+        "title": "Śmierć po spożyciu nielegalnego alkoholu w Indiach",
+        "category": "Zdrowie publiczne",
+        "region": "Azja",
+        "summary": "W stanie Odisha co najmniej 34 osoby zginęły po spożyciu podrabianego alkoholu. Kolejne 96 osób jest hospitalizowanych w ciężkim stanie.",
+        "body": "W stanie Odisha w Indiach doszło do masowego zatrucia, w wyniku którego zginęło co najmniej 34 osoby. Ofiary spożyły podrabiany alkohol, który zawierał toksyczne substancje. Kolejne 96 osób znajduje się pod opieką medyczną, a ich stan jest określany jako ciężki.\n\nProblem nielegalnego alkoholu jest powszechny w Indiach, gdzie wysokie podatki od legalnych napojów alkoholowych napędzają czarny rynek. Władze lokalne muszą zwiększyć kontrole i egzekwowanie prawa, aby zapobiec dalszym ofiarom. Incydent ten podkreśla potrzebę reformy polityki alkoholowej, która uwzględniałaby realia społeczne i ekonomiczne.\n\nOrganizacje zdrowia publicznego apelują o edukację społeczeństwa na temat zagrożeń związanych z nielegalnym alkoholem oraz o zwiększenie dostępu do legalnych, bezpiecznych napojów. Tragedia w Odishi staje się kolejnym przypomnieniem o kosztach społecznych niekontrolowanego rynku alkoholu.",
+        "image_query": "India alcohol poisoning",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/AquitaniaChest1914RWLipack-Owner4.jpg/960px-AquitaniaChest1914RWLipack-Owner4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Spór o dziedzictwo kulturowe między Marokiem a Algierią",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Agencja kulturalna ONZ uznała mozaikę zellige za część dziedzictwa Algierii, co wywołało ostre protesty Maroka. Spór dotyczy tradycyjnej sztuki mozaikowej, znanej jako zellige.",
+        "body": "Międzynarodowa agencja kulturalna ONZ podjęła decyzję o uznaniu tradycyjnej mozaiki zellige za element dziedzictwa kulturowego Algierii. Decyzja ta wywołała gwałtowne reakcje ze strony Maroka, które od lat twierdzi, że sztuka ta jest nieodłączną częścią jego kultury i historii.\n\nSpór o zellige ma wymiar nie tylko kulturalny, ale i polityczny, odzwierciedlając napięcia między dwoma sąsiednimi państwami. Maroko oskarża Algierię o instrumentalizację dziedzictwa kulturowego w celach politycznych, podczas gdy Algieria broni swojej pozycji, wskazując na historyczne korzenie tej sztuki na swoim terytorium.\n\nEksperci ds. kultury apelują o dialog i współpracę między oboma krajami, aby rozwiązać spór w sposób pokojowy. Uznają, że dziedzictwo kulturowe powinno służyć zbliżaniu narodów, a nie pogłębianiu podziałów. Sprawa ta może mieć wpływ na przyszłe decyzje UNESCO dotyczące ochrony dziedzictwa w regionie.",
+        "image_query": "Zellige tile art",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Banco_en_Cartagena.jpg/960px-Banco_en_Cartagena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Młodzi Afrykańczycy wybierają Chiny",
+        "category": "Edukacja i migracja",
+        "region": "Afryka",
+        "summary": "Raport pokazuje, że coraz więcej młodych Afrykańczyków chce studiować i pracować w Chinach. Kluczowymi czynnikami są możliwości ekonomiczne i edukacyjne.",
+        "body": "Nowy raport wskazuje na rosnący trend wśród młodych Afrykańczyków, którzy coraz chętniej wybierają Chiny jako miejsce studiów i pracy. Głównymi motywacjami są atrakcyjne możliwości edukacyjne oraz perspektywy zawodowe w szybko rozwijającej się gospodarce chińskiej.\n\nChiny aktywnie promują swoje uczelnie i firmy na kontynencie afrykańskim, oferując stypendia i programy wymiany. Dla wielu młodych ludzi z Afryki, gdzie bezrobocie jest wysokie, oferta chińska stanowi realną szansę na poprawę sytuacji życiowej i zdobycie cennych kwalifikacji.\n\nEksperci ostrzegają jednak przed ryzykiem zależności od jednego partnera gospodarczego. Zalecają dywersyfikację kierunków migracji i inwestycji, aby zapewnić zrównoważony rozwój afrykańskich gospodarek. Trend ten może wpłynąć na relacje między Afryką a Chinami, które stają się coraz ważniejszym partnerem kontynentu.",
+        "image_query": "African students China",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/A_practical_treatise_on_diseases_of_the_skin%2C_for_the_use_of_students_and_practitioners_%281897%29_%2814761238686%29.jpg/960px-A_practical_treatise_on_diseases_of_the_skin%2C_for_the_use_of_students_and_practitioners_%281897%29_%2814761238686%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      },
+      {
+        "title": "Wybory prezydenckie w Gambii",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "W Gambii trwają wybory prezydenckie, w których urzędujący prezydent Adama Barrow rywalizuje z sześcioma innymi kandydatami. Wybory mogą przynieść mu trzecią kadencję, mimo krytyki reform demokratycznych.",
+        "body": "W Gambii odbywają się kluczowe wybory prezydenckie, w których urzędujący prezydent Adama Barrow z Partii Ludowej Narodowej (NPP) rywalizuje z sześcioma innymi kandydatami. Wybory te mają decydujące znaczenie dla przyszłości demokratycznych reform w tym małym państwie zachodnioafrykańskim.\n\nKrytycy prezydenta Barrowa zarzucają mu spowolnienie reform demokratycznych oraz brak skutecznych działań na rzecz tworzenia miejsc pracy, co prowadzi do masowej emigracji młodych ludzi, często nielegalnymi szlakami morskiymi. Sytuacja ta podważa stabilność społeczną i polityczną kraju.\n\nObserwatorzy międzynarodowi uważnie śledzą przebieg wyborów, licząc na uczciwe i transparentne głosowanie. Wyniki wyborów mogą wpłynąć na relacje Gambii z sąsiadami, szczególnie z Senegalem, który otacza Gambię z trzech stron. Stabilność polityczna w Gambii jest kluczowa dla bezpieczeństwa całego regionu.",
+        "image_query": "Gambia election voting",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/T-Shirt-ad.jpg/960px-T-Shirt-ad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Australia zdobywa brąz w rugby na wózkach",
+        "category": "Sport",
+        "region": "Australia i Oceania",
+        "summary": "Australiańska drużyna kobiet w rugby na wózkach zdobyła brązowy medal na pierwszym Mistrzostwach Świata w Paryżu. To historyczny sukces dla nowego sportu narodowego.",
+        "body": "Australiańska reprezentacja kobiet w rugby na wózkach zapisała się w historii, zdobywając brązowy medal na pierwszym Mistrzostwach Świata, które odbyły się w Paryżu. Sukces ten jest szczególnie istotny, ponieważ rugby na wózkach jest stosunkowo nową dyscypliną w Australii, a drużyna kobiet jest jednym z najnowszych zespołów narodowych.\n\nZdobyte podium jest dowodem na rosnącą popularność sportu paraolimpijskiego w Australii oraz na skuteczność programów wsparcia dla sportowców z niepełnosprawnościami. Zawodniczki podkreślają, że sukces ten jest wynikiem ciężkiej pracy i determinacji, a także wsparcia ze strony federacji sportowych i sponsorów.\n\nSukces australijskiej drużyny może zainspirować kolejne pokolenia młodych sportowców do uprawiania rugby na wózkach. Organizacje sportowe planują zwiększenie inwestycji w infrastrukturę i szkolenia, aby utrzymać wysoki poziom konkurencyjności i promować wartości sportu paraolimpijskiego w społeczeństwie.",
+        "image_query": "Wheelchair rugby team",
+        "sources": [
+          "ABC News"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Australia_national_wheelchair_rugby_team.jpg/960px-Australia_national_wheelchair_rugby_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-25"
+      },
+      {
+        "title": "Upadek piosenkarki Annie Crummer",
+        "category": "Kultura",
+        "region": "Australia i Oceania",
+        "summary": "Nowozelandzka piosenkarka Annie Crummer została przewieziona do szpitala po poważnym upadku ze sceny w Auckland. Incydent miał miejsce podczas występu z Chórem Jubilation.",
+        "body": "Annie Crummer, znana nowozelandzka piosenkarka, doznała poważnych obrażeń po upadku z wysokości dwóch metrów podczas występu w teatrze Hollywood w Avondale. Artystka wykonywała utwory z Chórem Jubilation, gdy straciła równowagę i spadła ze sceny. W wyniku incydentu została natychmiast przewieziona do szpitala.\n\nIncydent ten wywołał oburzenie wśród fanów i branży muzycznej, którzy apelują o zwiększenie standardów bezpieczeństwa na scenach. Organizatorzy wydarzenia zapowiedzieli śledztwo w sprawie przyczyn upadku, aby ustalić, czy doszło do zaniedbań technicznych lub ludzkich.\n\nStan zdrowia piosenkarki jest określany jako stabilny, ale poważny. Fani i koledzy z branży składają jej kondolencje i życzą szybkiego powrotu do zdrowia. Incydent ten przypomina o ryzyku związanym z występami na żywo i konieczności dbania o bezpieczeństwo artystów i publiczności.",
+        "image_query": "Annie Crummer concert",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/emergencies_local/3042882/annie-crummer-taken-to-hospital-after-serious-fall-at-auckland-show",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Annie_Crummer_in_concert.jpg/960px-Annie_Crummer_in_concert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: USA: Pierwsza od 1961 r. egzekucja wojskowa – strzelanie z szabli",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Shark attack kills surfer in New South Wales",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Tragiczne powodzie i osuwiska w Ekwadorze – skutki intensyfikacji",
+      "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Cyberatak na grecką stronę podatkową – tymczasowe wyłączenie serw",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Wybuch w rosyjskim ośrodku nuklearnym w Sarowie – pięć ofiar śmie",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: A. Lange & Söhne Saxonia Annual Calendar – nowa, mniejsza wersja",
+      "url": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/"
+    },
+    {
+      "title": "Ars Technica: Chiny testują nową broń kosmiczną – pierwszy tego typu eksperymen",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+    },
+    {
+      "title": "Deutsche Welle: MI6 ostrzega przed zagrożeniem bronią AI – konieczne natychmiasto",
+      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "International Railway Journal: Dubaj prezentuje plany nowej linii metra Blue Line i laboratorium",
+      "url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/"
+    },
+    {
+      "title": "France 24: Francja ogranicza wizy turystyczne dla obywateli Rosji",
+      "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference"
+    },
+    {
+      "title": "Deutsche Welle: Niemcy w poszukiwaniu nowego samolotu bojowego",
+      "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Dezeen: Nowy dom kultury wodnej w Kopenhadze",
+      "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/"
+    },
+    {
+      "title": "BBC: Transkrypcja zeznań szefa Nvidii ujawnia unikanie odpowiedzi",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR: Trump zmienia nazwy zabytków w Kalifornii",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
+    },
+    {
+      "title": "NPR: Nowy rzecznik prasowy Białego Domu",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+    },
+    {
+      "title": "MercoPress: Mercosur krytykuje obostrzenia handlowe UE",
+      "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC: Wenezuelski opozycjonista wraca do kraju",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC: Aresztowania w sprawie korupcji w Meksyku",
+      "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Atak na kopalnię w Pakistanie",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Pożar w tunelu w Chinach",
+      "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Śmierć po spożyciu nielegalnego alkoholu w Indiach",
+      "url": "https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC: Spór o dziedzictwo kulturowe między Marokiem a Algierią",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC: Młodzi Afrykańczycy wybierają Chiny",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Wybory prezydenckie w Gambii",
+      "url": "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/"
+    },
+    {
+      "title": "ABC News: Australia zdobywa brąz w rugby na wózkach",
+      "url": "https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462"
+    },
+    {
+      "title": "Radio New Zealand: Upadek piosenkarki Annie Crummer",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3042882/annie-crummer-taken-to-hospital-after-serious-fall-at-auckland-show"
+    }
+  ],
+  "issue_number": 13
+}
