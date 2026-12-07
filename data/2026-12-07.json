@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-07",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg dramatycznych wydarzeń – od incydentu przyjaznego ognia nad cieśniną Hormuz po wybuch w rosyjskim ośrodku nuklearnym. Jednocześnie świat zwrócił uwagę na postępy w technologii, nowe projekty kolejowe i fascynujące odkrycia w dziedzinie zegarmistrzostwa.",
+  "top5": [
+    {
+      "title": "Amerykański samolot F-16 zestrzelony w wyniku przyjaznego ognia w pobliżu Hormuzu",
+      "category": "Militaria",
+      "region": "Bliski Wschód",
+      "summary": "Pilot F-16 musiał ewakuować się i został uratowany przez dronowy statek ratunkowy. Amerykańskie wojsko potwierdziło, że incydent był wynikiem pomyłki własnych sił powietrznych.",
+      "body": "Wczesnym rankiem samolot F-16 został przypadkowo trafiony przez inny amerykański myśliwiec podczas ćwiczeń w pobliżu cieśniny Hormuz.\\n\\nPilot, po automatycznym ewakuowaniu, wylądował w wodzie, gdzie został podniesiony przez autonomiczny dron‑łódź ratunkową, co podkreśla rosnącą rolę robotyki w operacjach ratunkowych.\\n\\nAmerykańskie władze wydały oświadczenie, że incydent jest \"przyjaznym ogniem\" i podjęto natychmiastowe dochodzenie w celu zapobieżenia podobnym zdarzeniom w przyszłości.",
+      "image_query": "F-16 friendly fire",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Banner%2C_friendly_society_%28parade%29_%28AM_1991.314.2-10%29.jpg/960px-Banner%2C_friendly_society_%28parade%29_%28AM_1991.314.2-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Malezja repatriuje migrantów do objętego konfliktem Myanmaru",
+      "category": "Migracje",
+      "region": "Azja Południowo-Wschodnia",
+      "summary": "Malezja rozpoczęła drugą falę zwrotu migrantów do wojennego Myanmaru. Decyzja spotkała się z krytyką organizacji praw człowieka.",
+      "body": "Rząd Malezji ogłosił, że kolejna grupa migrantów została przetransportowana z powrotem do stref objętych konfliktem w Myanmarzie, podkreślając potrzebę ochrony granic i bezpieczeństwa narodowego.\\n\\nOrganizacje międzynarodowe ostrzegają, że powrót może narazić ludzi na dalsze prześladowania i brak podstawowych praw.\\n\\nMimo krytyki, malezyjskie władze utrzymują, że proces jest zgodny z międzynarodowymi standardami i odbywa się przy współpracy z ONZ.",
+      "image_query": "Myanmar migrants",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/A_Lemon_Migrant_is_spotted_in_Dehing_Patkai_National_Park%2C_Assam.jpg/960px-A_Lemon_Migrant_is_spotted_in_Dehing_Patkai_National_Park%2C_Assam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Wybuch w rosyjskim ośrodku nuklearnym pochłonął pięć ofiar",
+      "category": "Bezpieczeństwo",
+      "region": "Rosja",
+      "summary": "W wyniku eksplozji w centrum badawczym broni jądrowej w Rosji zginęło pięć osób. Władze zapewniły, że nie ma zagrożenia dla ludności cywilnej.",
+      "body": "Eksplozja nastąpiła w jednym z najważniejszych rosyjskich ośrodków zajmujących się rozwojem i badaniami broni jądrowej, powodując śmierć pięciu pracowników i poważne uszkodzenia infrastruktury.\\n\\nSłużby ratunkowe szybko opuściły teren, a władze rosyjskie podkreśliły, że sytuacja jest pod pełną kontrolą i nie ma ryzyka emisji materiałów radioaktywnych.\\n\\nŚwiatowe organizacje monitorujące rozprzestrzenianie broni jądrowej wezwały Rosję do przejrzystego wyjaśnienia przyczyn incydentu oraz podjęcia działań zapobiegawczych.",
+      "image_query": "nuclear explosion Russia",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Destruction_of_KIWI_Nuclear_Reactor_-_GPN-2002-000145.jpg/960px-Destruction_of_KIWI_Nuclear_Reactor_-_GPN-2002-000145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Atak Huti na wieżowiec w Rijadzie",
+      "category": "Terroryzm",
+      "region": "Bliski Wschód",
+      "summary": "Iranowsko‑backowane Huti przeprowadziły atak na wysoką budowlę w stolicy Arabii Saudyjskiej. Atak podkreśla rosnące napięcia w regionie.",
+      "body": "W niedzielę grupa Huti, wspierana przez Iran, przeprowadziła precyzyjny atak rakietowy na wieżowiec w Rijadzie, powodując częściowe zniszczenie fasady i ewakuację pracowników.\\n\\nSaudyjskie służby bezpieczeństwa potwierdziły, że atak został odnotowany jako kolejny element szerszej kampanii przeciwko strategicznym celom w kraju.\\n\\nIncydent wywołał międzynarodowe potępienie i podkreślił potrzebę wzmocnienia systemów obrony przeciwlotniczej w regionie.",
+      "image_query": "Riyadh skyscraper attack",
+      "sources": [
+        "NPR News"
+      ],
+      "source_url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Partia pro-reunifikacyjna wygrywa wybory w północnym Cyprze",
+      "category": "Polityka",
+      "region": "Europa",
+      "summary": "Pro-reunifikacyjna opozycja zdobyła większość miejsc w parlamencie Północnego Cypru. Wynik może przyspieszyć rozmowy o zjednoczeniu wyspy.",
+      "body": "W niedzielne wybory parlamentarne w Północnym Cyprze, partia Republikańska Partia Turecka (Republican Turkish Party) uzyskała 25 z 50 mandatów, co zapewnia jej przewagę w nowym ustawodawstwie.\\n\\nZwycięstwo jest postrzegane jako sygnał poparcia dla ponownego zjednoczenia wyspy z południową częścią, kontrolowaną przez rząd greckiego Cypru.\\n\\nMiędzynarodowi obserwatorzy podkreślają, że wynik może otworzyć nowe drogi dyplomatyczne i zwiększyć presję na negocjacje pokojowe.",
+      "image_query": "Northern Cyprus election",
+      "sources": [
+        "France 24 Europe"
+      ],
+      "source_url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Northern_Cyprus_2020_election_first_round_map.png/960px-Northern_Cyprus_2020_election_first_round_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Przewodnik zakupowy: pięć najpiękniejszych zegarków z tarczami Grand Feu Enamel poniżej 5000 EUR",
+      "category": "Zegarmistrzostwo",
+      "region": "Świat",
+      "summary": "Monochrome Watches prezentuje pięć wyjątkowych modeli z tarczami Grand Feu Enamel w przystępnych cenach. Każdy z nich łączy tradycyjne rzemiosło z nowoczesnym designem.",
+      "body": "Wśród wybranych modeli znajduje się Seiko z klasycznym, ręcznie malowanym emaliowanym tarczem, który zachwyca precyzją i głębią koloru.\\n\\nKolejnym przykładem jest zegarek marki A. Lange & Söhne, którego tarcza łączy tradycyjną technikę Grand Feu z nowoczesnym szkłem szafirowym, zapewniając wyjątkową trwałość.\\n\\nOstatnie dwa modele pochodzą od mniejszych manufaktur, które wprowadzają limitowane edycje, podkreślając unikalność i ekskluzywność każdego egzemplarza, co czyni je atrakcyjnymi dla kolekcjonerów.",
+      "image_query": "Grand Feu enamel watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/buying-guide-enamel-dials-selten-de-rijke-and-co-o-hora-pictor-ukiyo-seiko-value-proposition/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Louis_George_Feuer-Emaille-Zifferblatt_01.jpg/960px-Louis_George_Feuer-Emaille-Zifferblatt_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-6"
+    },
+    {
+      "title": "Przełom w fuzji jądrowej: nowa teoria stabilizacji plazmy",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Naukowcy z EPFL opracowali nową teorię, która może rozwiązać problem stabilności plazmy w reaktorach fuzyjnych. Odkrycie przybliża realizację czystej, nieograniczonej energii.",
+      "body": "Zespół badawczy zaproponował innowacyjne podejście do kontrolowania turbulencji w supergorącej plazmie, wykorzystując pola magnetyczne o zmiennym kształcie.\\n\\nTesty symulacyjne wykazały, że metoda może zwiększyć czas utrzymania stabilnej plazmy nawet o 30%, co jest kluczowe dla efektywnego wytwarzania energii.\\n\\nEksperci podkreślają, że choć technologia wymaga dalszych eksperymentów, wyniki otwierają nowe perspektywy dla komercjalizacji reaktorów fuzyjnych w nadchodzących dekadach.",
+      "image_query": "nuclear fusion breakthrough",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/A_Better_Name_for_Nuclear_Fusion%3F_%2850219863022%29.jpg/960px-A_Better_Name_for_Nuclear_Fusion%3F_%2850219863022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Grecki portal podatkowy wyłączony po cyberataku",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Europa",
+      "summary": "Greckie władze tymczasowo wyłączyły krajowy serwis podatkowy po wykryciu szeroko zakrojonego ataku hakerskiego. Trwają dochodzenia w sprawie źródeł i zakresu incydentu.",
+      "body": "Atak, który sparaliżował dostęp do platformy e‑tax, został sklasyfikowany jako zaawansowane zagrożenie typu ransomware, wymuszające od władz szybką reakcję i przywrócenie usług.\\n\\nSpecjaliści ds. cyberbezpieczeństwa współpracują z międzynarodowymi partnerami, aby zidentyfikować sprawców i zabezpieczyć wrażliwe dane podatników.\\n\\nRząd Grecji zapowiedział wprowadzenie dodatkowych środków ochronnych oraz programów edukacyjnych dla urzędników, aby zapobiec podobnym incydentom w przyszłości.",
+      "image_query": "Greek tax website hack",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Dubaj prezentuje plany nowej linii metra Blue Line",
+      "category": "Transport",
+      "region": "Bliski Wschód",
+      "summary": "Miasto Dubaj ujawniło szczegóły dotyczące 30‑kilometrowej linii metra Blue Line, w tym nowoczesne pociągi i laboratorium sygnalizacyjne. Projekt ma przyspieszyć rozwój transportu publicznego w regionie.",
+      "body": "Budowa linii jest już w 29% ukończenia, a prace nad tunelowaniem i instalacją systemów sygnalizacji postępują zgodnie z harmonogramem.\\n\\nNowe pociągi zostaną wyposażone w zaawansowane systemy zarządzania ruchem, które zwiększą przepustowość i bezpieczeństwo pasażerów.\\n\\nWładze podkreślają, że Blue Line przyczyni się do zmniejszenia korków, poprawy jakości powietrza oraz wzmocni pozycję Dubaju jako lidera innowacji w transporcie miejskim.",
+      "image_query": "Dubai Blue Line metro",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Creek_Metro_Station_interior_%28Blue_Line%29.png/960px-Creek_Metro_Station_interior_%28Blue_Line%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Niemcy w poszukiwaniu nowego myśliwca po fiasku projektu z Francją",
+        "category": "Obronność",
+        "region": "Europa",
+        "summary": "Niemieckie siły zbrojne desperacko szukają alternatywy dla wspólnego z Francją programu myśliwca, który upadł w tym roku. Czas jest kluczowy, a koszty potencjalnych nowych rozwiązań są bardzo wysokie.",
+        "body": "Niemiecki przemysł zbrojeniowy stoi przed poważnym wyzwaniem, gdy plany rozwoju wspólnego myśliwca szóstej generacji we współpracy z Francją zostały anulowane. Rząd w Berlinie musi teraz szybko znaleźć nowego partnera lub rozważyć samodzielny rozwój technologii, co rodzi obawy o opóźnienia w modernizacji sił powietrznych.\n\nEksperci wskazują, że okno czasowe na wdrożenie nowych platform bojowych jest coraz węższe, co zwiększa presję na decydentów politycznych. Wysokie koszty badań i rozwoju mogą stanowić barierę budżetową, szczególnie w obliczu innych wydatków obronnych w Europie.\n\nSytuacja ta otwiera drzwi dla innych producentów zbrojeniowych, którzy mogą zaproponować gotowe rozwiązania lub hybrydowe modele współpracy. Ostateczna decyzja może zdefiniować przyszły kierunek europejskiej autonomii obronnej na dekady.",
+        "image_query": "german fighter jet development",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gloster_Meteor_%2852577102516%29.jpg/960px-Gloster_Meteor_%2852577102516%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Naukowcy ostrzegają przed wpływem gazu łzawiącego na zdrowie reprodukcyjne",
+        "category": "Zdrowie publiczne",
+        "region": "Europa",
+        "summary": "Francuskie badania sugerują, że ekspozycja na gaz łzawiący może być powiązana z problemami ginekologicznymi, w tym poronieniami. Wzbudza to dyskusję o bezpieczeństwie środków przymusu stosowanych przez policję.",
+        "body": "Nowe dane z francuskiego badania ankietowego wskazują na niepokojący związek między ekspozycją na gaz łzawiący a występowaniem skurczów, krwawień oraz poronień u kobiet. Wyniki te podważają wcześniejsze założenia o względnej bezpieczeństwie tego środka w kontekście długofalowych skutków zdrowotnych.\n\nOrganizacje zdrowia publicznego domagają się pilnego przeglądu protokołów użycia gazu łzawiącego przez służby porządkowe w Europie. Wiele państw rozważa teraz wprowadzenie surowszych ograniczeń lub całkowity zakaz stosowania tych substancji w strefach mieszkalnych.\n\nDebatę tę komplikuje fakt, że mechanizmy metaboliczne odpowiedzialne za te szkody nie są jeszcze w pełni zrozumiałe. Dalsze badania kliniczne będą kluczowe dla ustalenia, czy gaz łzawiący powinien zostać zaklasyfikowany jako substancja szkodliwa dla zdrowia reprodukcyjnego.",
+        "image_query": "tear gas health impact",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Armenia wprowadza projekt ustawy o równości, ale społeczność LGBTQ+ pozostaje sceptyczna",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Projekt ustawy w Armenii po raz pierwszy uwzględnia orientację seksualną, co ma ograniczyć wnioski o azyl w UE. Mieszkańcy obawiają się jednak braku realnych mechanizmów egzekucji przepisów.",
+        "body": "Przywództwo w Armenii promuje nowy projekt ustawy o równości, który formalnie chroni osoby LGBTQ+ przed dyskryminacją. Rząd twierdzi, że zmiana ta ma na celu zmniejszenie liczby wniosków o azyl polityczny składanych przez obywateli w krajach Unii Europejskiej.\n\nMimo oficjalnego poparcia premiera, lokalne organizacje praw człowieka wyrażają głębokie wątpliwości co do skuteczności nowych regulacji. Podkreślają, że bez niezależnych sądów i mechanizmów raportowania incydentów, ustawa pozostanie jedynie zapisem na papierze.\n\nSytuacja ta ilustruje szerszy trend w regionie Kaukazu, gdzie reformy prawne często służą celom geopolitycznym, a nie rzeczywistej poprawie statusu mniejszości. Obserwatorzy międzynarodowi będą śledzić, czy w praktyce zmieni się traktowanie obywateli o innej orientacji seksualnej.",
+        "image_query": "armenia equality law protest",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Jensen Huang i przyszłość regulacji Big Tech w Kongresie USA",
+        "category": "Technologia i polityka",
+        "region": "Ameryka Północna",
+        "summary": "Słuchanie prezesa Nvidii w Senacie może być zapowiedzią ostrzejszego kursu wobec korporacji technologicznych. Demokraci, którzy przejmą kontrolę nad Kongresem, planują nowe regulacje.",
+        "body": "Intensywne przesłuchanie Jensa Huanga w Senacie USA sygnalizuje zmianę nastrojów politycznych wobec gigantów technologicznych. Po okresie sojuszu z administracją Trumpa, nadchodząca zmiana władzy w Kongresie otwiera drogę dla bardziej restrykcyjnych przepisów antymonopolowych.\n\nDyrektorzy generalni największych firm technologicznych zaczynają przemyślać swoje strategie prawne i polityczne, przygotowując się na potencjalne konfrontacje z nową większością demokratyczną. Eksperci przewidują, że nadchodzące lata przyniosą intensywną walkę o regulację sztucznej inteligencji i ochrony danych osobowych.\n\nTa zmiana dynamiki politycznej może mieć daleko idące konsekwencje dla innowacji w Stanach Zjednoczonych. Firmy będą musiały balansować między presją regulacyjną a koniecznością utrzymania przewagi konkurencyjnej na globalnym rynku.",
+        "image_query": "jensen huang senate hearing",
+        "sources": [
+          "BBC World"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg/960px-Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Nowojorczycy oddają hołd kucharzowi zamordowanemu w ataku na metrze",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Tysiące osób wzięły udział w marszu upamiętniającym Lianga Jie Cai, chińskiego imigranta i kucharza. Jego śmierć w wyniku ataku nastolatków wzbudziła falę oburzenia w Nowym Jorku.",
+        "body": "W Nowym Jorku odbył się uroczysty marsz, podczas którego mieszkańcy oddali hołd Liangowi Jie Cai, 42-letniemu kucharzowi i imigrantowi z Chin. Mężczyzna został zaatakowany przez trzech nastolatków podczas powrotu z pracy metrem w listopadzie.\n\nTragedia ta zaostrzyła debatę publiczną na temat bezpieczeństwa w nowojorskim transporcie publicznym oraz przemocy wśród młodzieży. Rodzina ofiary apeluje o surowsze kary dla sprawców oraz lepsze zabezpieczenia stacji metra.\n\nWspólnota chińsko-amerykańska w Nowym Jorku zjednoczyła się wokół żałoby, organizując liczne inicjatywy wspierające ofiary przemocy. Incydent ten stał się symbolem walki o bezpieczeństwo imigrantów w dużych miastach USA.",
+        "image_query": "new york subway memorial march",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Church_of_Sweden_%282329185243%29.jpg/960px-Church_of_Sweden_%282329185243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Chuck Schumer ogłasza koniec kariery politycznej",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Lider Demokratów w Senacie, Chuck Schumer, zapowiedział, że nie będzie ubiegał się o reelekcję w 2028 roku. Po ponad 50 latach służby publicznej przekazuje pałeczkę następnemu pokoleniu.",
+        "body": "Chuck Schumer, długoletni lider Demokratów w Senacie Stanów Zjednoczonych, oficjalnie ogłosił, że nie wystartuje w wyborach w 2028 roku. Jego decyzja kończy erę jednego z najbardziej wpływowych polityków w historii Kongresu.\n\nSchumer, który po raz pierwszy wybrany został w 1974 roku, podkreślił, że czas na przekazanie odpowiedzialności za kształtowanie polityki federalnej. Jego odejście otwiera drogę dla nowych liderów w partii demokratycznej, którzy muszą stawić czoła wyzwaniom ekonomicznym i społecznym.\n\nPolitycy obu stron wyrazili szacunek dla wkładu Schumera w amerykańską demokrację, choć jego dziedzictwo jest przedmiotem różnych interpretacji. Nadchodzące wybory wewnętrzne w partii demokratycznej będą kluczowe dla określenia kierunku partii w nadchodzącej dekadzie.",
+        "image_query": "chuck schumer senate retirement",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Kuba oskarża samolot o naruszenie przestrzeni powietrznej",
+        "category": "Bezpieczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydent Kuby Miguel Diaz Canel nazwał zrzucenie ulotek nad Hawaną „kontrrewolucyjną prowokacją”. Incydent pogłębia napięcia w regionie.",
+        "body": "Kubańska władza oficjalnie potępiła incydent, w którym samolot zrzucił ulotki propagandowe nad stolicą kraju, Hawaną. Prezydent Miguel Diaz Canel zakwalifikował to zdarzenie jako naruszenie suwerenności i przestrzeni powietrznej.\n\nRząd kubański nie ujawnił, kto stoi za operacją, ale sugeruje powiązania z siłami opozycyjnymi lub zagranicznymi interesami. Incydent ten może eskalować napięcia dyplomatyczne w regionie Ameryki Łacińskiej.\n\nEksperti ds. bezpieczeństwa ostrzegają, że takie działania mogą prowadzić do nieprzewidywalnych reakcji ze strony reżimu. Sytuacja ta podkreśla ciągłe napięcia ideologiczne i polityczne na Kubie oraz w jej relacjach z sąsiadami.",
+        "image_query": "cuba airspace violation protest",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Edmundo González wraca do Wenezueli po latach wygnania",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Lider opozycji wenezuelskiej, uznawany przez wielu za zwycięzcę spornych wyborów 2024 roku, powrócił do kraju. Jego powrót może zmienić dynamikę polityczną w Wenezueli.",
+        "body": "Edmundo González, który przez lata przebywał na wygnaniu, oficjalnie wrócił do Wenezueli. Wielu obserwatorów politycznych uznaje go za rzeczywistego zwycięzcę wyborów prezydenckich z 2024 roku, które rząd Nicolása Maduro uznał za nieprawomocne.\n\nPowrót Gómeza jest sygnałem rosnącej presji na reżim Maduro oraz możliwych zmian w strukturze władzy w kraju. Jego obecność w kraju może mobilizować ruch opozycyjny i zwiększyć napięcia z rządem.\n\nSpołeczność międzynarodowa uważnie śledzi ten rozwój wydarzeń, rozważając potencjalne konsekwencje dla stabilności regionu. Powrót kluczowej postaci opozycji może otworzyć drogę do negocjacji lub, przeciwnie, do dalszej radykalizacji konfliktu.",
+        "image_query": "edmundo gonzalez venezuela return",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Argentyna: Recesja pogłębia biedę mimo poprawy wskaźników makroekonomicznych",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Jeden na trzech Argentyńczyków żyje w ubóstwie, mimo że główne wskaźniki makroekonomiczne wykazują poprawę. Rząd Javiera Milei'a stoi przed wyzwaniem pogodzenia danych statystycznych z rzeczywistością domostw.",
+        "body": "Argentyna mierzy się z paradoksem ekonomicznym, w którym oficjalne dane makroekonomiczne sugerują stabilizację, podczas gdy poziom ubóstwa dotyka ponad 32% populacji. Trzy lata reform pod rządami prezydenta Javiera Milei'a przyniosły poprawę inflacji, ale nie przełożyły się na poprawę warunków życia zwykłych obywateli.\n\nRozbieżność między danymi statystycznymi a realnymi dochodami domostwami wskazuje na głębokie nierówności strukturalne w argentyńskiej gospodarce. Wiele rodzin boryka się z brakiem dostępu do podstawowych dóbr, mimo że wskaźniki takie jak PKB czy zatrudnienie wyglądają stabilnie.\n\nEkonomiści ostrzegają, że bez dalszych reform socjalnych i wzrostu płac realnych, sytuacja może się pogorszyć. Rząd musi znaleźć sposób na przełożenie sukcesów makroekonomicznych na realne korzyści dla najsłabszych warstw społeczeństwa.",
+        "image_query": "argentina poverty economic crisis",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/960px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Nowy system handlu akcjami Wall Street w Azji zmienia rynek finansowy",
+        "category": "Finanse",
+        "region": "Azja",
+        "summary": "Inwestorzy w kluczowych azjatyckich hubach finansowych mogą teraz łatwiej handlować amerykańskimi akcjami podczas swojego dnia roboczego. Nowy system 23-godzinowego handlu otwiera nowe możliwości.",
+        "body": "Azjatyckie rynki finansowe przechodzą rewolucję dzięki nowemu systemowi handlu akcjami Wall Street, który umożliwia transakcje przez 23 godziny na dobę. Inwestorzy w Tokio, Singapurze i Hongkongu zyskują dostęp do amerykańskich papierów wartościowych w godzinach, które wcześniej były nieaktywne.\n\nZmiana ta ma na celu wyrównanie różnic czasowych między rynkami azjatyckimi a amerykańskimi, co może zwiększyć płynność i obrotowość na obu rynkach. Firmy technologiczne i banki inwestycyjne pracują nad integracją nowych platform handlowych.\n\nEksperci przewidują, że nowy system może zmienić strategię inwestycyjną azjatyckich funduszy, umożliwiając im szybszą reakcję na globalne wydarzenia gospodarcze. To krok w kierunku pełnej globalizacji rynków kapitałowych.",
+        "image_query": "asia wall street trading hub",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/0112421_Gadarmal_42-Yogini_Hindu_temples_complex%2C_Badoh_Pathari%2C_Madhya_Pradesh_142.jpg/960px-0112421_Gadarmal_42-Yogini_Hindu_temples_complex%2C_Badoh_Pathari%2C_Madhya_Pradesh_142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Wznowienie poszukiwań samolotu MH370 budzi nadzieje rodzin",
+        "category": "Nauka i technologia",
+        "region": "Azja",
+        "summary": "Po 12 latach od zniknięcia, podwodne poszukiwania samolotu Malaysia Airlines MH370 zostały wznowione. Rodziny ofiar wyrażają ostrożną nadzieję na odnalezienie wraku.",
+        "body": "Operacja poszukiwawcza samolotu Malaysia Airlines MH370, który zniknął w 2014 roku, została wznowiona z użyciem zaawansowanych technologii sonarowych. Rodziny ofiar, które czekały na odpowiedzi przez ponad dekadę, wyrażają ostrożną nadzieję, że tym razem uda się zlokalizować wrak.\n\nNowa faza poszukiwań koncentruje się na konkretnym obszarze Oceanu Indyjskiego, wyznaczonym na podstawie najnowszych analiz danych. Użycie autonomicznych pojazdów podwodnych zwiększa szanse na skuteczne skanowanie dna morskiego.\n\nZniknięcie MH370 pozostaje jedną z największych tajemnic w historii lotnictwa. Odnalezienie wraku mogłoby nie tylko dać spokój rodzinom, ale też dostarczyć cennych danych dla bezpieczeństwa lotniczego.",
+        "image_query": "mh370 ocean search operation",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Searches_the_water_for_debris_on_a_P-8A_Poseidon_during_a_mission_to_assist_in_search_and_rescue_operations_for_Malaysia_Airlines_flight_MH370_March_20_140320-N-XY761-105.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Atak na kopalnię miedzi w Pakistanie: osiem ofiar, w tym obcokrajowcy",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Militanci zaatakowali kopalnię miedzi w prowincji Baluchistan, zabijając ośmioro ludzi, w tym Australijczyka i dwóch Południowoafrykańczyków. Pakistan oskarża indyjskie służby wywiadowcze o organizację ataku.",
+        "body": "W prowincji Baluchistan w Pakistanie doszło do krwawego ataku na kopalnię miedzi, w którym zginęło ośmioro osób, w tym trzech obcokrajowców. Militanci użyli samochodu-pułapki, a następnie starli się z siłami bezpieczeństwa, które zlikwidowały siedmiu napastników.\n\nRząd pakistański oskarżył indyjską agencję wywiadowczą o stanięcie za atakiem, co Indie stanowczo zaprzeczyły, nazywając te zarzuty „bezzasadnymi”. Incydent pogłębia napięcia dyplomatyczne między dwoma sąsiadującymi mocarstwami nuklearnymi.\n\nAtak na infrastrukturę wydobywczą podkreśla rosnące zagrożenie terrorystyczne w regionie, który jest kluczowy dla globalnych łańcuchów dostaw surowców. Bezpieczeństwo pracowników zagranicznych w Azji Południowej staje się coraz bardziej palącym problemem.",
+        "image_query": "pakistan mine attack security",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Afghan_National_Army_Commandos_from_the_203rd_Kandak_2009_02_09_-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Tragiczny wypadek drogowy zabija dziewięciu członków tanzańskiego zespołu gospel",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Popularny tanzański zespół gospel stracił dziewięciu członków w wypadku drogowym. Grupa była znana z energetycznych występów łączących gospel z afrykańskimi rytmami.",
+        "body": "Tanzania pogrążyła się w żałobie po tragicznym wypadku drogowym, w którym zginęło dziewięciu członków popularnego zespołu gospel. Grupa była szeroko znana z unikalnego stylu muzycznego, łączącego współczesny gospel z tradycyjnymi afrykańskimi rytmami.\n\nWypadek, który miał miejsce na jednej z głównych tras w kraju, wstrząsnął lokalną społecznością i fanami muzyki gospel w całej Afryce Wschodniej. Władze ogłosiły dni żałoby narodowej w hołdzie dla ofiar.\n\nTragedia ta zwraca uwagę na problem bezpieczeństwa dróg w Tanzanii, gdzie wypadki są częstą przyczyną śmierci. Wiele organizacji pozarządowych apeluje o poprawę infrastruktury drogowej i egzekwowanie przepisów ruchu drogowego.",
+        "image_query": "tanzania gospel band tragedy",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "Prezydent Gambii wygrywa trzecią kadencję w zaciętych wyborach",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Adama Barrow pokonał swojego głównego rywala, byłego wiceprezydenta Ousainu Darboe, w ciasnym wyścigu wyborczym. Wyniki potwierdzają jego trzecią kadencję na stanowisku prezydenta.",
+        "body": "Adama Barrow utrzymał władzę w Gambii, wygrywając trzecią kadencję prezydencką w zaciętych wyborach. Jego głównym rywalem był Ousainu Darboe, były wiceprezydent, który prowadził kampanię opartą na reformach gospodarczych.\n\nWyniki wyborów były bardzo bliskie, co sugeruje głęboki podział w społeczeństwie gambijskim. Barrow obiecuje kontynuację polityki stabilizacji gospodarczej i rozwoju infrastruktury turystycznej.\n\nSpołeczność międzynarodowa wyraziła ostrożne uznanie dla przebiegu wyborów, podkreślając jednak potrzebę dalszych reform demokratycznych. Przyszłość Gambii będzie zależała od zdolności prezydenta do jednoczenia narodu i realizacji obietnic kampanijnych.",
+        "image_query": "gambia president election victory",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/960px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      },
+      {
+        "title": "Fale przemocy w nigeryjskim stanie Plateau: dziesiątki zabitych",
+        "category": "Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "Przemoc rozlała się na co najmniej 11 wsi w stanie Plateau w Nigerii, niszcząc domy i zmuszając mieszkańców do ucieczki. Lokalna grupa informuje o dziesiątkach ofiar śmiertelnych.",
+        "body": "W stanie Plateau w Nigerii doszło do eskalacji przemocy, w której zginęło dziesiątki osób, a setki zostały zmuszone do opuszczenia swoich domów. Ataki objęły co najmniej 11 wsi, gdzie doszło do zniszczeń infrastruktury cywilnej.\n\nLokalne grupy praw człowieka oskarżają milicje plemienne o prowadzenie kampanii terroru wobec mniejszości etnicznych. Rząd federalny wysłał dodatkowe siły bezpieczeństwa, ale sytuacja pozostaje niestabilna.\n\nKryzys humanitarny w stanie Plateau wymaga pilnej interwencji międzynarodowej. Organizacje pomocowe apelują o otwarcie korytarzy humanitarnych i zapewnienie schronienia dla uchodźców wewnętrznych.",
+        "image_query": "nigeria plateau state violence",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Auckland mierzy się z rosnącymi kosztami adaptacji do zmian klimatu",
+        "category": "Środowisko",
+        "region": "Australia i Oceania",
+        "summary": "Nowy raport wskazuje, że wysokie koszty przygotowań do ryzyk klimatycznych mogą zmusić radę miasta do podniesienia podatków. Alternatywnie, mogą zostać cięte wydatki na inne usługi publiczne.",
+        "body": "Rada miasta Auckland opublikowała alarmujący raport dotyczący kosztów adaptacji do zmian klimatu. Dokument wskazuje, że inwestycje w ochronę przed powodziami i suszami mogą znacząco obciążyć budżet miejski.\n\nDecydenci stoją przed dylematem: podnieść podatki od nieruchomości, co może wywołać protesty społeczne, lub ograniczyć wydatki na inne kluczowe usługi, takie jak transport publiczny czy edukacja. Sytuacja ta jest typowa dla wielu miast na świecie borykających się z konsekwencjami kryzysu klimatycznego.\n\nRaport podkreśla pilną potrzebę długoterminowego planowania i inwestycji w infrastrukturę odporną na zmiany klimatu. Mieszkańcy Auckland oczekują od władz transparentności w zarządzaniu tymi wyzwaniami.",
+        "image_query": "auckland climate change infrastructure",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/environment/3073067/auckland-s-biggest-climate-change-risks",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "Dunedin promuje się jako globalny ośrodek filmowy",
+        "category": "Kultura i turystyka",
+        "region": "Australia i Oceania",
+        "summary": "Miasto Dunedin zajęło drugie miejsce na globalnych nagrodach turystycznych za kampanię promującą jego możliwości filmowe. Sukces ten przynosi miastu międzynarodową ekspozycję.",
+        "body": "Dunedin, znane ze swojej unikalnej architektury i krajobrazów, odniosło sukces na międzynarodowych nagrodach turystycznych. Miasto zajęło drugie miejsce za showreel promujący jego potencjał jako lokalizacji filmowej.\n\nKampania podkreślała różnorodność lokacji, od historycznych ulic po dzikie tereny naturalne, które przyciągają producentów filmowych z całego świata. Sukces ten ma na celu zwiększenie liczby produkcji filmowych realizowanych w Nowej Zelandii.\n\nLokalne władze widzą w branży filmowej szansę na dywersyfikację gospodarki i tworzenie nowych miejsc pracy. Dunedin dąży do stałego umocnienia swojej pozycji na mapie globalnej produkcji filmowej.",
+        "image_query": "dunedin new zealand filming location",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/regional/3073613/lights-camera-action-otepoti-dunedin-promo-places-second-at-global-tourism-awards",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2013_at_Queenstown_Airport.jpg/960px-2013_at_Queenstown_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      },
+      {
+        "title": "Wypadek autobusu w Wellington: jedna osoba ranna",
+        "category": "Bezpieczeństwo",
+        "region": "Australia i Oceania",
+        "summary": "Do wypadku z udziałem autobusu miejskiego doszło w Wellington, w wyniku czego jedna osoba została ranna. Straż pożarna musiała wycinać poszkodowanego z rozbitego pojazdu.",
+        "body": "W stolicy Nowej Zelandii, Wellington, doszło do poważnego wypadku drogowego z udziałem autobusu miejskiego i samochodu dostawczego. Jedna osoba została ranna, a służby ratunkowe musiały użyć specjalistycznego sprzętu do wycięcia jej z pojazdu.\n\nIncident ten zwraca uwagę na bezpieczeństwo transportu publicznego w Wellington, gdzie ruch uliczny jest intensywny. Władze miejskie zapowiedziały przegląd protokołów bezpieczeństwa dla kierowców autobusów.\n\nMieszkańcy Wellington wyrażają solidarność z poszkodowanym i apelują o zwiększenie inwestycji w infrastrukturę drogową. Wypadek ten jest kolejnym przypomnieniem o potrzebie stałego monitorowania bezpieczeństwa w transporcie publicznym.",
+        "image_query": "wellington bus accident emergency",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/emergencies_local/3062582/person-injured-in-crash-involving-wellington-bus",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hillsborough_War_Memorial_County_Down_Northern_Ireland.jpg/960px-Hillsborough_War_Memorial_County_Down_Northern_Ireland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-27"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Amerykański samolot F-16 zestrzelony w wyniku przyjaznego ognia w",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Malezja repatriuje migrantów do objętego konfliktem Myanmaru",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Wybuch w rosyjskim ośrodku nuklearnym pochłonął pięć ofiar",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Atak Huti na wieżowiec w Rijadzie",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+      "title": "France 24 Europe: Partia pro-reunifikacyjna wygrywa wybory w północnym Cyprze",
+      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+    },
+    {
+      "title": "Monochrome Watches: Przewodnik zakupowy: pięć najpiękniejszych zegarków z tarczami Gr",
+      "url": "https://monochrome-watches.com/buying-guide-enamel-dials-selten-de-rijke-and-co-o-hora-pictor-ukiyo-seiko-value-proposition/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Przełom w fuzji jądrowej: nowa teoria stabilizacji plazmy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+    },
+    {
+      "title": "BBC Europe: Grecki portal podatkowy wyłączony po cyberataku",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "International Railway Journal: Dubaj prezentuje plany nowej linii metra Blue Line",
+      "url": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/"
+    },
+    {
+      "title": "Deutsche Welle: Niemcy w poszukiwaniu nowego myśliwca po fiasku projektu z Francj",
+      "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Naukowcy ostrzegają przed wpływem gazu łzawiącego na zdrowie repr",
+      "url": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Armenia wprowadza projekt ustawy o równości, ale społeczność LGBT",
+      "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC World: Jensen Huang i przyszłość regulacji Big Tech w Kongresie USA",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Nowojorczycy oddają hołd kucharzowi zamordowanemu w ataku na metr",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Chuck Schumer ogłasza koniec kariery politycznej",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Kuba oskarża samolot o naruszenie przestrzeni powietrznej",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Edmundo González wraca do Wenezueli po latach wygnania",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Argentyna: Recesja pogłębia biedę mimo poprawy wskaźników makroek",
+      "url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Nowy system handlu akcjami Wall Street w Azji zmienia rynek finan",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Wznowienie poszukiwań samolotu MH370 budzi nadzieje rodzin",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Atak na kopalnię miedzi w Pakistanie: osiem ofiar, w tym obcokraj",
+      "url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Tragiczny wypadek drogowy zabija dziewięciu członków tanzańskiego",
+      "url": "https://www.bbc.co.uk/news/articles/cme87jz06jyeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Prezydent Gambii wygrywa trzecią kadencję w zaciętych wyborach",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Fale przemocy w nigeryjskim stanie Plateau: dziesiątki zabitych",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Radio New Zealand: Auckland mierzy się z rosnącymi kosztami adaptacji do zmian klima",
+      "url": "https://www.rnz.co.nz/news/environment/3073067/auckland-s-biggest-climate-change-risks"
+    },
+    {
+      "title": "Radio New Zealand: Dunedin promuje się jako globalny ośrodek filmowy",
+      "url": "https://www.rnz.co.nz/news/regional/3073613/lights-camera-action-otepoti-dunedin-promo-places-second-at-global-tourism-awards"
+    },
+    {
+      "title": "Radio New Zealand: Wypadek autobusu w Wellington: jedna osoba ranna",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3062582/person-injured-in-crash-involving-wellington-bus"
+    }
+  ],
+  "issue_number": 14
+}
