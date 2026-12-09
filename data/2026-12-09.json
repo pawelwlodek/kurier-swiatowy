@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-09",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg przełomowych wydarzeń, od ostrzeżeń o ryzyku sztucznej inteligencji po nowe projekty infrastrukturalne i przyrodnicze wyzwania. Światowy krajobraz polityczny i technologiczny wyraźnie odczuwa napięcia, a jednocześnie pojawiają się innowacje, które mogą zmienić codzienne życie.",
+  "top5": [
+    {
+      "title": "Microsoft ostrzega przed katastrofalnym skutkiem braku regulacji AI",
+      "category": "Technologia",
+      "region": "Świat",
+      "summary": "Prezes Microsoft, Brad Smith, wezwał do natychmiastowych działań w zakresie bezpieczeństwa sztucznej inteligencji, podkreślając ryzyko poważnych katastrof. Firma apeluje, by nie czekać na „coś naprawdę katastrofalnego”, zanim wprowadzi się regulacje.",
+      "body": "Brad Smith, prezes Microsoft, podkreślił, że rozwój sztucznej inteligencji postępuje szybciej niż zdolność regulacji państwowych do nadążania. W swoim wystąpieniu zwrócił uwagę na potencjalne zagrożenia, takie jak autonomiczne systemy broni i manipulacje informacyjne. Firma wzywa do międzynarodowej współpracy w celu ustanowienia standardów bezpieczeństwa.\n\nMicrosoft już wprowadził wewnętrzne wytyczne dotyczące etycznego rozwoju AI, ale podkreśla, że samodzielne działania korporacji nie wystarczą. Smith wskazał, że brak globalnych ram prawnych może prowadzić do niekontrolowanego wykorzystania technologii w sektorach krytycznych. Wzywa rządy do szybkiego podjęcia legislacji.\n\nEksperci z branży technologicznej podzielili się obawami, że opóźnienia w regulacjach mogą zwiększyć ryzyko incydentów o globalnym zasięgu. W raporcie Microsoft podkreślono potrzebę transparentności algorytmów i audytów zewnętrznych. Ostrzeżenie to ma stać się impulsem do debaty publicznej i legislacyjnej.",
+      "image_query": "AI safety warning",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7772.jpg/960px-Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Skandal Megaspeed: zarzut przestawienia chipów Nvidia do Chin",
+      "category": "Biznes",
+      "region": "Świat",
+      "summary": "Singapurska firma Megaspeed została powiązana z przestępczym przemieszczeniem chipów Nvidia o wartości miliardów dolarów do Chin. Władze amerykańskie oskarżyły kluczowych menedżerów o naruszenie sankcji eksportowych.",
+      "body": "Śledztwo ujawniło, że kilku wysokich rangą pracowników Megaspeed współpracowało z chińskimi podmiotami, aby obejść restrykcje eksportowe USA. Chipy Nvidia, przeznaczone do zaawansowanych systemów obliczeniowych, zostały sprzedane pod fałszywymi deklaracjami. Prokuratura federalna w USA wystąpiła o aresztowanie osób odpowiedzialnych.\n\nFirma Megaspeed twierdzi, że nie była świadoma nielegalnych działań i współpracuje z organami ścigania. W wyniku skandalu akcje spółki spadły o ponad 30%, a partnerzy biznesowi przeglądają swoje łańcuchy dostaw. Eksperci ostrzegają przed dalszymi reperkusjami w globalnym rynku półprzewodników.\n\nIncydent podkreśla rosnące napięcia w handlu technologicznym między Zachodem a Chinami. Rządy rozważają dodatkowe kontrole eksportowe, aby zapobiec podobnym przypadkom w przyszłości. Sytuacja może wpłynąć na dostępność zaawansowanych chipów dla przemysłu AI.",
+      "image_query": "Nvidia chips China",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Innenleben_der_Nintendo_Switch_20230405_HOF09139_RAW-Export.png/960px-Innenleben_der_Nintendo_Switch_20230405_HOF09139_RAW-Export.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Ruch w sprawie impeachmentu sędziego naczelnika w Korei Południowej",
+      "category": "Prawo",
+      "region": "Azja",
+      "summary": "Demokratyczna Partia w Korei Południowej złożyła wniosek o impeachment sędziego naczelnika Sądu Najwyższego Jo Hee-de, oskarżając go o naruszenia konstytucyjne. Sprawa wywołała szeroką debatę o niezależności wymiaru sprawiedliwości.",
+      "body": "Wniosek impeachmentowy został poparty licznymi dowodami, które według partii wskazują na niezgodne z prawem decyzje sędziego w sprawach politycznych. Ruch ten spotkał się z krytyką ze strony opozycji, która uważa, że jest to próba politycznego nacisku na sądownictwo.\n\nRząd Korei Południowej zapowiedział, że proces będzie prowadzony zgodnie z konstytucyjnymi procedurami, a niezależne komisje zostaną powołane do oceny zarzutów. W mediach społecznościowych pojawiły się liczne komentarze, podkreślające znaczenie zachowania równowagi władzy.\n\nJeśli wniosek zostanie przyjęty, może to doprowadzić do pierwszego w historii kraju usunięcia sędziego naczelnika. Eksperci prawni ostrzegają, że taki precedens może wpłynąć na przyszłe relacje między władzą wykonawczą a sądowniczą.",
+      "image_query": "South Korea justice impeachment",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Judgment_of_Han_Duck-soo%27s_impeachment_in_24_March_2025.jpg/960px-Judgment_of_Han_Duck-soo%27s_impeachment_in_24_March_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Rosyjskie budowle militarne wzdłuż granicy z Finlandią rosną",
+      "category": "Bezpieczeństwo",
+      "region": "Europa",
+      "summary": "Nowe zdjęcia satelitarne ukazują rozbudowę rosyjskich instalacji wojskowych na granicy z Finlandią, obejmując pięć nowych lokalizacji od Leningradzkiego regionu po Arktykę. Rozbudowa budzi niepokój wśród państw NATO.",
+      "body": "Analiza satelitarna przeprowadzona przez agencję Reuters wykazała, że Rosja zwiększa liczbę baz logistycznych, magazynów amunicji i systemów obrony przeciwlotniczej wzdłuż północno-wschodniej flanki NATO. Budowa obejmuje zarówno nowe drogi, jak i infrastrukturę komunikacyjną, co zwiększa mobilność wojsk.\n\nFinlandia, będąca członkiem NATO od 2023 roku, wyraziła zaniepokojenie i wezwała sojusz do zwiększenia gotowości obronnej w regionie. Rząd fiński zapowiedział dodatkowe ćwiczenia i wzmocnienie systemów wczesnego ostrzegania.\n\nEksperci ds. bezpieczeństwa podkreślają, że rozbudowa może być reakcją na zwiększoną obecność NATO w regionie oraz na niedawne manewry wojskowe w Skandynawii. Sytuacja pozostaje napięta, a obserwatorzy międzynarodowi monitorują dalszy rozwój wydarzeń.",
+      "image_query": "Russian military Finland border",
+      "sources": [
+        "France 24 Europe"
+      ],
+      "source_url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Finnish_soldiers_crossing_the_1940-agreed_border_of_the_Moscow_Peace_Treaty%2C_P%C3%A4lksaari-Tohmaj%C3%A4rvi%2C_12_July_1941._%2850641394051%29.jpg/960px-Finnish_soldiers_crossing_the_1940-agreed_border_of_the_Moscow_Peace_Treaty%2C_P%C3%A4lksaari-Tohmaj%C3%A4rvi%2C_12_July_1941._%2850641394051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Cyklon Kaani może przekształcić się w potężny sztorm na Oceanie Indyjskim",
+      "category": "Klimat",
+      "region": "Azja",
+      "summary": "Indyjskie służby meteorologiczne ostrzegają, że cyklon Kaani intensyfikuje się, osiągając prędkość wiatru 110‑120 km/h i grozi przekształceniem w silny sztorm. Zjawisko może wpłynąć na wybrzeża kilku krajów regionu, w tym Indii i Sri Lanki.",
+      "body": "Cyklon Kaani, który powstał w południowo-zachodniej części Oceanu Indyjskiego, przyspiesza pod wpływem ciepłych prądów morskich. Modele prognozowe wskazują na możliwość dalszego wzmocnienia i przybliżenia się do wybrzeży, co może spowodować powodzie i erupcje burzowe.\n\nWładze w Indiach przygotowują się do ewakuacji mieszkańców w strefach zagrożonych oraz mobilizują jednostki ratunkowe. W Sri Lance wprowadzono alerty pogodowe, a porty morskie zostają czasowo zamknięte w celu ochrony infrastruktury.\n\nEksperci klimatyczni podkreślają, że zwiększona częstotliwość i intensywność cyklonów jest powiązana ze zmianami klimatycznymi. Obserwacje z satelitów i modeli komputerowych są kluczowe dla wczesnego ostrzegania i minimalizacji strat ludzkich oraz materialnych.",
+      "image_query": "Cyclone Kaani satellite",
+      "sources": [
+        "Deutsche Welle Asia"
+      ],
+      "source_url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-asia-5133-xml-mrss",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/2026_CIMSS_06B_Kaani_visible_infrared_satellite_loop.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Seiko Presage Japanese Garden – nowe modele zegarków dress",
+      "category": "Zegarmistrzostwo",
+      "region": "Azja",
+      "summary": "Seiko wprowadza dwie nowe wersje kolekcji Presage Japanese Garden, łącząc tradycyjne motywy ogrodowe z nowoczesnym designem. Zegarki dostępne są w wersjach ivory‑black i zielonej, z kalibrem 4R35.",
+      "body": "Nowe modele Presage Japanese Garden podkreślają japońską estetykę, wykorzystując motywy kwiatowe i kamienie ogrodowe jako tarcze. Zegarki wyposażone są w mechanizm automatyczny 4R35, zapewniający 41‑godzinowy rezerwuar chodu oraz precyzyjne wskazania.\n\nSeiko kontynuuje tradycję łączenia tradycji z innowacją, oferując zarówno wersję w klasycznej czerni, jak i w subtelnym odcieniu zieleni, co ma przyciągnąć miłośników minimalistycznego stylu. Limitowana edycja ma być dostępna w wybranych butikach i online.\n\nKolekcja ma na celu przyciągnąć kolekcjonerów oraz entuzjastów zegarków, którzy cenią ręczne wykończenie i artystyczny wyraz. Recenzenci podkreślają wysoką jakość wykonania przy przystępnej cenie, co czyni je atrakcyjną propozycją w segmencie średniej półki.",
+      "image_query": "Seiko Presage Japanese Garden",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Neutrino‑laser: granica fizyki kwantowej poddana nowemu testowi",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Naukowcy z MIT opracowali koncepcję lasera opartego na neutrino‑cząstkach, ale napotkali fundamentalne ograniczenia fizyczne. Badania wykazały, że radioaktywne atomy odrzucają się zbyt gwałtownie, aby utrzymać efekt kwantowy.",
+      "body": "Zespół MIT zaproponował wykorzystanie neutrino jako medium do generowania lasera, co mogłoby otworzyć nowe możliwości w komunikacji i badaniach kosmicznych. Projekt wymagał precyzyjnego kontrolowania emisji i absorpcji cząstek w warunkach laboratoryjnych.\n\nEksperymenty ujawniły, że przy próbach uzyskania spójności falowej, radioaktywne atomy emitujące neutriny wywołują silne odrzuty, które destabilizują proces. To fundamentalne ograniczenie uniemożliwia utrzymanie stałego wzmocnienia potrzebnego do działania lasera.\n\nMimo niepowodzenia, wyniki dostarczają cennych danych o interakcjach neutrino z materią i mogą wpłynąć na przyszłe badania w dziedzinie fizyki cząstek. Naukowcy planują dalsze eksperymenty, aby zrozumieć granice możliwości kwantowych w praktycznych zastosowaniach.",
+      "image_query": "neutrino laser physics",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/U.S._Department_of_Energy_-_Science_-_270_003_006_%2829387785300%29.jpg/960px-U.S._Department_of_Energy_-_Science_-_270_003_006_%2829387785300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Sandbar wprowadza inteligentny pierścień AI do notatek głosowych",
+      "category": "Technologia",
+      "region": "Świat",
+      "summary": "Firma Sandbar wypuściła lekki, AI‑zasilany pierścień, który przetwarza mowę na tekst w czasie rzeczywistym, ułatwiając notowanie w podróży. Urządzenie łączy się z aplikacjami mobilnymi i oferuje funkcje edycji oraz organizacji notatek.",
+      "body": "Nowy produkt Sandbar to niewielki pierścień wykonany z tytanu, wyposażony w mikrofon i układ AI zdolny do rozpoznawania mowy w wielu językach. Użytkownik może aktywować nagrywanie jednym dotknięciem, a transkrypcja pojawia się natychmiast w wybranej aplikacji.\n\nRozwiązanie ma na celu zwiększenie produktywności profesjonalistów, studentów i dziennikarzy, którzy potrzebują szybkiego zapisu pomysłów bez konieczności wyciągania smartfona. AI w pierścieniu potrafi także podkreślać kluczowe fragmenty i sugerować tagi.\n\nBeta‑testy wykazały wysoką dokładność rozpoznawania mowy, nawet w hałaśliwym otoczeniu. Sandbar planuje dalsze aktualizacje o funkcje tłumaczenia i integrację z platformami chmurowymi, co może zrewolucjonizować sposób tworzenia notatek.",
+      "image_query": "AI smart ring",
+      "sources": [
+        "Dezeen Design & Architecture"
+      ],
+      "source_url": "https://www.dezeen.com/2026/12/08/sandbar-stream-ai-smart-ring/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Horse_Crown_Name.png/960px-Horse_Crown_Name.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "CRRC finalizuje projekt pociągu dużych prędkości 400 km/h",
+      "category": "Kolej",
+      "region": "Azja",
+      "summary": "Chiński producent CRRC zakończył fazę projektową nowego pociągu o prędkości 400 km/h, przygotowując się do testów seryjnych. Model CR450 ma rozpocząć komercyjne eksploatacje po zakończeniu 600 000 km testów prototypów.",
+      "body": "Projekt CR450 obejmuje innowacyjne rozwiązania aerodynamiczne, lekkie materiały kompozytowe oraz zaawansowane systemy sterowania, które mają zapewnić stabilność przy maksymalnych prędkościach. Pociąg jest przeznaczony do obsługi tras międzynarodowych w Azji oraz Europie.\n\nCRRC planuje uruchomić pierwsze serie produkcyjne w 2028 roku, po zakończeniu intensywnych testów w warunkach laboratoryjnych i rzeczywistych. Firma podkreśla, że nowy model spełnia najnowsze normy emisji i efektywności energetycznej.\n\nEksperci przewidują, że wprowadzenie CR450 przyczyni się do zwiększenia konkurencyjności kolei wysokich prędkości, zmniejszając czas podróży między kluczowymi miastami i promując zrównoważony transport. Projekt jest częścią szerszej strategii Chin w zakresie eksportu technologii kolejowych.",
+      "image_query": "CRRC high speed train",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/crrc-finalises-design-of-400km-h-high-speed-train/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CRH380A-2664%40SJZ_%2820240119145953%29.jpg/960px-CRH380A-2664%40SJZ_%2820240119145953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Lisnard's Populist Surge Shakes French Presidential Race",
+        "category": "Politics",
+        "region": "Europa",
+        "summary": "Mayor of Cannes, David Lisnard, has entered the presidential race, challenging established right‑wing and left‑wing candidates. His candidacy signals a shift in French politics toward more regional voices.",
+        "body": "Lisnard, known for his charismatic campaigning in the Côte d'Azur, announced his intention to run for president in a move that has surprised many political observers. He promises to focus on local governance and economic revitalization.\n\nThe French electoral landscape is already crowded, with several high‑profile figures vying for the top spot. Lisnard's entry could split the right‑wing vote, potentially altering the balance of power.\n\nAnalysts suggest that his platform, which emphasizes decentralization and tourism development, may resonate with voters tired of national‑level politics. The outcome remains uncertain as the campaign heats up.",
+        "image_query": "French election campaign",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Opinion_polling_for_the_French_presidential_election%2C_2017_Sarkozy%2C_Bayrou%2C_Hollande.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-10"
+      },
+      {
+        "title": "Serbia's Political Calm Amid Presidential Transition",
+        "category": "Politics",
+        "region": "Europa",
+        "summary": "Following a dramatic parliamentary shift, Serbia's political scene remains subdued as the country prepares to elect a new president. The change reflects a broader trend of political recalibration across the Balkans.",
+        "body": "The recent parliamentary elections saw the Student List secure a decisive victory, prompting a swift transition in Serbia's political hierarchy. Despite the electoral upheaval, the presidential race has entered a quiet phase, with potential candidates keeping a low profile.\n\nObservers note that the political atmosphere in Serbia is cautious, as the nation seeks stability after years of turbulence. The upcoming presidential election is expected to be a decisive moment for the country's future direction.\n\nThe subdued mood among political actors suggests a focus on governance and economic recovery rather than partisan rivalry. Analysts predict that the election will be closely contested, reflecting the diverse aspirations of the Serbian electorate.",
+        "image_query": "Serbian politics",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kosovo_Serbia_serb_alb.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-11"
+      },
+      {
+        "title": "UK Announces Youth Social Media Ban",
+        "category": "Society",
+        "region": "Europa",
+        "summary": "The United Kingdom has set a date for a ban on social media use for under‑16s, aiming to protect younger users from harmful content. The policy will take effect in May, following extensive public debate.",
+        "body": "The UK government has announced that children under the age of sixteen will be prohibited from accessing a range of social media platforms starting in May. The decision follows concerns over mental health, privacy, and the spread of misinformation among young users.\n\nThe ban is part of a broader strategy to safeguard digital well‑being, with the government citing research linking excessive social media use to anxiety and depression in adolescents.\n\nCritics argue that the measure could limit digital literacy and social connectivity for youth, while supporters believe it is a necessary step to protect the next generation from online harms.",
+        "image_query": "UK youth social media",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Florence_Watson%2C_domestic_servant%2C_arrested_for_stealing_%2821608305452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "AOC Suspends White House Ambitions for Senate Run",
+        "category": "Politics",
+        "region": "Ameryka Północna",
+        "summary": "Alexandria Ocasio‑Cortez has postponed her presidential aspirations to focus on a Senate campaign, signaling a strategic shift in her political trajectory.",
+        "body": "The Democratic congresswoman announced that she would step back from her White House ambitions to concentrate on a 2028 Senate run. The decision reflects a recalibration of her political goals amid a crowded field.\n\nOcasio‑Cortez's move is seen as a tactical response to the evolving political landscape, where securing a Senate seat could provide a platform for national influence.\n\nThe announcement has sparked debate among supporters and critics alike, with many questioning whether the shift will affect her long‑term influence within the party.",
+        "image_query": "AOC Senate campaign",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/DSA_for_AOC.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-13"
+      },
+      {
+        "title": "NY Subway Teens Face Divergent Legal Outcomes",
+        "category": "Society",
+        "region": "Ameryka Północna",
+        "summary": "Two teenagers charged with a murder in a New York subway incident are expected to receive markedly different sentences, highlighting disparities in the justice system.",
+        "body": "The case involves a boy accused of stomping on a victim's neck, while his co‑accused faces a different legal trajectory. The disparity stems from varying levels of involvement and prior records.\n\nLegal experts point out that the sentencing process takes into account factors such as intent, cooperation with authorities, and prior criminal history.\n\nThe case has drawn public attention to the complexities of juvenile justice and the importance of fair, consistent sentencing practices.",
+        "image_query": "NY subway crime",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "House Panel Accuses CIA of Suppressing Havana Syndrome Findings",
+        "category": "Politics",
+        "region": "Ameryka Północna",
+        "summary": "A House Intelligence Committee panel alleges that the CIA interfered with research on Havana syndrome, raising concerns about transparency in national security investigations.",
+        "body": "The committee's report claims that CIA officials dismissed findings from medical experts regarding mysterious brain injuries among U.S. personnel. The allegations suggest a deliberate attempt to downplay the phenomenon.\n\nExperts argue that such interference undermines scientific integrity and could jeopardize the safety of service members.\n\nThe findings have prompted calls for greater oversight and independent investigations into the origins and implications of Havana syndrome.",
+        "image_query": "Havana syndrome",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/AHI_Laval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Cuba Condemns Leaflet‑Dropping Incident Over Airspace",
+        "category": "Politics",
+        "region": "Ameryka Południowa",
+        "summary": "The Cuban government has denounced a foreign aircraft for dropping leaflets over its airspace, labeling the act a clear provocation against national sovereignty.",
+        "body": "President Miguel Diaz Canel condemned the incident, stating that the leaflet drop violated Cuban airspace and constituted a counterrevolutionary provocation. The event has heightened tensions between Cuba and the country responsible.\n\nCuban officials have demanded an explanation and a formal apology, asserting that such actions undermine regional stability.\n\nThe incident underscores the fragile nature of diplomatic relations in the Caribbean, as nations navigate complex security concerns.",
+        "image_query": "Cuban airspace violation",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Edmundo González Returns to Venezuela Amid Political Tensions",
+        "category": "Politics",
+        "region": "Ameryka Południowa",
+        "summary": "Exiled opposition leader Edmundo González has returned to Venezuela, sparking debate over the legitimacy of the 2024 elections and the country's political climate.",
+        "body": "González, widely regarded as the rightful winner of the disputed 2024 elections, returned to Caracas after years in exile. His arrival has reignited discussions about electoral fairness and democratic processes.\n\nThe Venezuelan government has dismissed his claims, maintaining that the elections were conducted legitimately.\n\nInternational observers have called for transparent investigations into the electoral process, emphasizing the need for credible democratic institutions.",
+        "image_query": "Venezuelan opposition",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Opposition_medic_2014_Venezuelan_protests..jpg/960px-Opposition_medic_2014_Venezuelan_protests..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Mexico Resort Town Mayor Arrested in Corruption Probe",
+        "category": "Society",
+        "region": "Ameryka Południowa",
+        "summary": "The mayor of a popular Mexican resort town was among officials arrested in a corruption investigation, highlighting ongoing challenges in local governance.",
+        "body": "Authorities detained the mayor along with several police chiefs and councilors as part of a broader corruption probe targeting public officials. The investigation focuses on alleged bribery and misappropriation of funds.\n\nThe arrests have raised concerns about the integrity of local governance structures and the need for stronger accountability mechanisms.\n\nLocal residents express mixed reactions, with some demanding reforms and others questioning the motives behind the crackdown.",
+        "image_query": "Mexico corruption",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Arturo_Diez_Gutierrez.jpg/960px-Arturo_Diez_Gutierrez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Papua Riots Leave Over 64 Dead and 11,000 Displaced",
+        "category": "Society",
+        "region": "Azja",
+        "summary": "Deadly riots in Indonesia's Papua region have resulted in at least 64 fatalities and displaced more than 11,000 residents, drawing international attention to the conflict.",
+        "body": "The unrest, sparked by tensions between local communities and security forces, escalated into widespread violence. The death toll has risen as clashes continue in several towns.\n\nHumanitarian organizations have called for immediate ceasefire and assistance for the displaced population, emphasizing the urgent need for safe shelter and medical care.\n\nThe Indonesian government has pledged to investigate the causes of the riots and implement measures to prevent future outbreaks of violence.",
+        "image_query": "Papua riots",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2024_Papua_New_Guinea_One_Month_After_the_Riots_-_1.jpg/960px-2024_Papua_New_Guinea_One_Month_After_the_Riots_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Thailand Detains Myanmar Rebel Commander Amid Diplomatic Tensions",
+        "category": "Politics",
+        "region": "Azja",
+        "summary": "Thailand's detention of a Myanmar rebel commander has intensified diplomatic friction between the two countries, raising questions about regional security dynamics.",
+        "body": "The commander, wanted by Myanmar authorities, was arrested in Thailand after being granted refugee status in the Czech Republic. The move has prompted diplomatic protests from Myanmar.\n\nThailand maintains that it acted within its legal framework to protect national security, while Myanmar accuses it of harboring insurgents.\n\nThe incident highlights the complex interplay of regional politics, refugee rights, and cross‑border security concerns.",
+        "image_query": "Thailand Myanmar tension",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-20"
+      },
+      {
+        "title": "NewJeans Returns as Duo After Record Label Battle",
+        "category": "Culture",
+        "region": "Azja",
+        "summary": "Korean pop group NewJeans has announced a return as a duo following a contentious split with their record label, signaling a new chapter in their musical journey.",
+        "body": "The group, originally five members, will release a new album as a duo, with the remaining members focusing on solo projects. The decision follows a public dispute over contractual terms with their label.\n\nFans have expressed mixed reactions, with some supporting the group's independence and others lamenting the loss of original members.\n\nIndustry analysts suggest that the move could set a precedent for artists seeking greater creative control in the competitive K‑pop market.",
+        "image_query": "NewJeans duo",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Larry_and_Jenny_Keel_VIP_Campfire_Jam_2_Greenville_VA_November_2012.jpg/960px-Larry_and_Jenny_Keel_VIP_Campfire_Jam_2_Greenville_VA_November_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "UN Warns Drug Money Fuels Violence Across Africa",
+        "category": "Society",
+        "region": "Afryka",
+        "summary": "The United Nations has highlighted the escalating role of drug trafficking in fueling violence throughout Africa, calling for coordinated international action.",
+        "body": "UN officials reported that drug trade has increased twentyfold over the past decade, contributing to instability in multiple regions. The report emphasizes the need for comprehensive strategies to curb illicit drug flows.\n\nThe UN has urged member states to strengthen law‑enforcement capacities and enhance cross‑border cooperation to address the root causes of violence linked to drug trafficking.\n\nExperts warn that without decisive measures, the cycle of violence and corruption will continue to undermine development efforts across the continent.",
+        "image_query": "UN drug trafficking",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Af_ur_2005_big.jpg/960px-Af_ur_2005_big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Ethiopian Athlete Frehiwot Gesese Killed at Home",
+        "category": "Society",
+        "region": "Afryka",
+        "summary": "The 20‑year‑old Ethiopian steeplechase athlete Frehiwot Gesese was found dead at her home, shocking the sports community and raising concerns about athlete safety.",
+        "body": "Gesese, who won bronze at the 2024 World Athletics Under‑20 Championships, was discovered with fatal injuries. Authorities are investigating the circumstances surrounding her death.\n\nThe Ethiopian Athletics Federation has called for a thorough inquiry and expressed condolences to her family.\n\nThe incident has sparked discussions about the security and well‑being of athletes both on and off the field.",
+        "image_query": "Ethiopian athlete death",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-23"
+      },
+      {
+        "title": "Polish Bison Rescue: Nine Trapped in Mud Saved",
+        "category": "Society",
+        "region": "Afryka",
+        "summary": "Rescuers battled thick mud to free nine European bison trapped near Lake Gniewosz, showcasing the challenges of wildlife conservation in Poland.",
+        "body": "Firefighters and conservationists worked for three hours to liberate the bison, which had become stuck in a muddy swamp. The rescue operation highlighted the importance of rapid response in wildlife emergencies.\n\nThe incident drew attention to the vulnerability of large mammals in rural areas, prompting discussions on habitat protection and emergency preparedness.\n\nLocal authorities praised the team's efforts and emphasized continued investment in conservation initiatives.",
+        "image_query": "Polish bison rescue",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Tasmanians Say Stadium Project Unaffordable",
+        "category": "Economy",
+        "region": "Australia i Oceania",
+        "summary": "A recent poll reveals that 63% of Tasmanians believe the proposed Hobart stadium is financially unfeasible, reflecting public skepticism about large infrastructure projects.",
+        "body": "The poll, conducted ahead of the expected stadium contract signing, indicates widespread concerns over cost overruns and potential debt burdens.\n\nLocal officials argue that the stadium will boost tourism and create jobs, but critics question the economic viability and prioritization of public funds.\n\nThe findings may influence the final decision on the stadium's construction and funding model, as stakeholders weigh public opinion and fiscal responsibility.",
+        "image_query": "Tasmanian stadium poll",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "NAB Battles Online Banking Outage",
+        "category": "Technology",
+        "region": "Australia i Oceania",
+        "summary": "NAB is racing to restore online banking services after a widespread outage that left customers unable to access accounts, prompting concerns over digital banking reliability.",
+        "body": "The bank reported that a technical glitch disrupted online banking for thousands of customers, leading to frustration and financial inconvenience.\n\nNAB's IT team is working to resolve the issue, with updates indicating that services are gradually being restored.\n\nThe incident underscores the importance of robust cybersecurity measures and contingency planning in the financial sector.",
+        "image_query": "NAB online banking",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/St._Matthew%27s_Church%2C_Halifax%2C_N.S.%2C_1910_%281910%29_%2814764156685%29.jpg/960px-St._Matthew%27s_Church%2C_Halifax%2C_N.S.%2C_1910_%281910%29_%2814764156685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      },
+      {
+        "title": "Weather Warning: Storm Hits New Zealand's South Island",
+        "category": "Society",
+        "region": "Australia i Oceania",
+        "summary": "Meteorological authorities have issued rain and wind warnings as a storm approaches New Zealand's South Island, urging residents to prepare for potential disruptions.",
+        "body": "The storm, characterized by heavy rainfall and strong winds, is expected to impact coastal and inland areas, raising concerns about flooding and infrastructure damage.\n\nAuthorities advise residents to secure outdoor items, monitor updates, and follow safety guidelines to mitigate risks.\n\nThe warning highlights the increasing frequency of severe weather events in the region, prompting discussions on climate resilience and emergency preparedness.",
+        "image_query": "New Zealand storm",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/weather/3105339/weather-rain-and-wind-warnings-as-another-storm-hits-south-island",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/01_New_Zealand_Sunset_Storm.jpg/960px-01_New_Zealand_Sunset_Storm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-27"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Microsoft ostrzega przed katastrofalnym skutkiem braku regulacji ",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Skandal Megaspeed: zarzut przestawienia chipów Nvidia do Chin",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Ruch w sprawie impeachmentu sędziego naczelnika w Korei Południow",
+      "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss"
+    },
+    {
+      "title": "France 24 Europe: Rosyjskie budowle militarne wzdłuż granicy z Finlandią rosną",
+      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border"
+    },
+    {
+      "title": "Deutsche Welle Asia: Cyklon Kaani może przekształcić się w potężny sztorm na Oceanie I",
+      "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Monochrome Watches: Seiko Presage Japanese Garden – nowe modele zegarków dress",
+      "url": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Neutrino‑laser: granica fizyki kwantowej poddana nowemu testowi",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+    },
+    {
+      "title": "Dezeen Design & Architecture: Sandbar wprowadza inteligentny pierścień AI do notatek głosowych",
+      "url": "https://www.dezeen.com/2026/12/08/sandbar-stream-ai-smart-ring/"
+    },
+    {
+      "title": "International Railway Journal: CRRC finalizuje projekt pociągu dużych prędkości 400 km/h",
+      "url": "https://www.railjournal.com/passenger/high-speed/crrc-finalises-design-of-400km-h-high-speed-train/"
+    },
+    {
+      "title": "BBC Europe: Lisnard's Populist Surge Shakes French Presidential Race",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Serbia's Political Calm Amid Presidential Transition",
+      "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Europe: UK Announces Youth Social Media Ban",
+      "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: AOC Suspends White House Ambitions for Senate Run",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: NY Subway Teens Face Divergent Legal Outcomes",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: House Panel Accuses CIA of Suppressing Havana Syndrome Findings",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+    },
+    {
+      "title": "BBC Latin America: Cuba Condemns Leaflet‑Dropping Incident Over Airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Edmundo González Returns to Venezuela Amid Political Tensions",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Mexico Resort Town Mayor Arrested in Corruption Probe",
+      "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Papua Riots Leave Over 64 Dead and 11,000 Displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Thailand Detains Myanmar Rebel Commander Amid Diplomatic Tensions",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: NewJeans Returns as Duo After Record Label Battle",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: UN Warns Drug Money Fuels Violence Across Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Ethiopian Athlete Frehiwot Gesese Killed at Home",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Polish Bison Rescue: Nine Trapped in Mud Saved",
+      "url": "http://www.africanews.com/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison/"
+    },
+    {
+      "title": "ABC News Australia: Tasmanians Say Stadium Project Unaffordable",
+      "url": "https://www.abc.net.au/news/2026-12-09/tasmanians-believe-stadium-unaffordable-polling-shows/107478882"
+    },
+    {
+      "title": "ABC News Australia: NAB Battles Online Banking Outage",
+      "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    },
+    {
+      "title": "Radio New Zealand: Weather Warning: Storm Hits New Zealand's South Island",
+      "url": "https://www.rnz.co.nz/news/weather/3105339/weather-rain-and-wind-warnings-as-another-storm-hits-south-island"
+    }
+  ],
+  "issue_number": 16
+}
