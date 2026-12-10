@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "issue_number": 17,
+      "headline": "Nvidia obniża wynagrodzenie CEO Jensena Huanga do 1 dolara"
+    },
+    {
       "date": "2026-12-09",
       "issue_number": 16,
       "headline": "Microsoft ostrzega przed katastrofalnym skutkiem braku regulacji AI"

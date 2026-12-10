@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-10",
+  "editorial_lead": "Światowy krajobraz dzisiejszych wiadomości zdominował kryzys technologiczny w Nvidia oraz ekstremalne zjawiska klimatyczne, a jednocześnie pojawiły się dramatyczne relacje z konfliktów humanitarnych. Czytelnik znajdzie także przegląd najnowszych trendów w zegarmistrzostwie, fizyce kwantowej i infrastrukturze kolejowej.",
+  "top5": [
+    {
+      "title": "Nvidia obniża wynagrodzenie CEO Jensena Huanga do 1 dolara",
+      "category": "Biznes",
+      "region": "Ameryka Północna",
+      "summary": "Nvidia zredukowała roczne wynagrodzenie swojego dyrektora generalnego, Jensena Huanga, do symbolicznego dolara. Decyzja wiąże się z trwającymi dochodzeniami i potencjalnymi karami za domniemany skandal szpiegowski.",
+      "body": "Firma Nvidia, jeden z liderów w produkcji układów graficznych, ogłosiła drastyczną redukcję wynagrodzenia swojego CEO, Jensena Huanga, do jednego dolara rocznie, co ma być sygnałem odpowiedzialności wobec akcjonariuszy.\\n\\nJednocześnie Huang został zobowiązany do zwrotu 189 milionów dolarów w akcjach oraz utraty dodatkowych premii, po tym jak amerykańskie agencje regulacyjne wszczęły śledztwo w sprawie potencjalnego wycieku technologii do Chin.\\n\\nRuch ten wywołał szeroką dyskusję w branży technicznej o zarządzaniu ryzykiem i etyce korporacyjnej, a także podkreślił rosnącą presję regulacyjną na firmy działające w sektorze sztucznej inteligencji.",
+      "image_query": "Nvidia CEO portrait",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Super El Niño budzi nowe wątpliwości o wpływie zmian klimatu",
+      "category": "Środowisko",
+      "region": "Świat",
+      "summary": "Najnowszy fenomen El Niño osiągnął niespotykaną intensywność, co wywołuje dyskusje o roli antropogenicznych zmian klimatycznych. Naukowcy ostrzegają, że kolejne epizody mogą być jeszcze bardziej destrukcyjne.",
+      "body": "Badacze z całego świata zauważyli, że obecny cykl El Niño jest nie tylko silniejszy, ale i dłużej utrzymuje się niż w poprzednich dekadach, co prowadzi do ekstremalnych opadów i susz w odległych regionach.\\n\\nW raporcie BBC podkreślono, że choć naturalne zmiany oceaniczne odgrywają kluczową rolę, to rosnące temperatury atmosferyczne spowodowane emisją gazów cieplarnianych mogą potęgować siłę tego zjawiska.\\n\\nEksperci apelują o przyspieszenie działań na rzecz redukcji emisji, argumentując, że bez takiego kroku przyszłe fale El Niño mogą stać się jeszcze bardziej nieprzewidywalne i niszczące.",
+      "image_query": "El Nino storm",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/El_Nino_Damages_Marine_Corps_Base_Camp_Pendleton_160115-M-UQ794-004.jpg/960px-El_Nino_Damages_Marine_Corps_Base_Camp_Pendleton_160115-M-UQ794-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Estonia kwestionuje gotowość NATO do obrony przed Rosją do 2030 roku",
+      "category": "Obrona",
+      "region": "Europa",
+      "summary": "Estonia podkreśla wątpliwości co do zdolności NATO do skutecznej obrony przed rosyjską agresją w perspektywie dziesięciu lat. Minister obrony wzywa do przyspieszenia modernizacji sił sojuszniczych.",
+      "body": "Minister obrony Estonii zwrócił uwagę, że obecny plan modernizacji NATO może nie wystarczyć, aby skutecznie przeciwdziałać rosnącej sile militarnej Rosji przed 2030 rokiem.\\n\\nW wywiadzie podkreślono potrzebę zwiększenia inwestycji w systemy obrony powietrznej, cyberbezpieczeństwo oraz interoperacyjność sił lądowych państw członkowskich.\\n\\nEstonia wzywa sojusz do przyspieszenia wdrażania nowych technologii i zwiększenia obecności wojskowej w regionie bałtyckim, aby zapewnić stabilność i bezpieczeństwo wschodniej flanki NATO.",
+      "image_query": "NATO flag Estonia",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/CCDCOE_Estonia_and_NATO_Flags_%2853861557427%29.jpg/960px-CCDCOE_Estonia_and_NATO_Flags_%2853861557427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Awaria systemu Amadeus sparaliżowała loty w Japonii",
+      "category": "Transport",
+      "region": "Azja",
+      "summary": "Awaria oprogramowania Amadeus doprowadziła do odwołania tysięcy lotów w japońskich lotniskach, dotykając około 14 000 podróżnych. Firmy lotnicze starają się przywrócić normalny rozkład w miarę naprawy systemu.",
+      "body": "Wczesnym rankiem w Japonii doszło do masowej awarii systemu rezerwacji Amadeus, który obsługuje wiele linii lotniczych i lotnisk, powodując odwołanie ponad 1 200 lotów i zakłócenia w podróżach setek tysięcy pasażerów.\\n\\nOperatorzy lotnisk oraz linie lotnicze wprowadziły tymczasowe procedury ręcznego zarządzania rezerwacjami, jednocześnie informując podróżnych o opóźnieniach i proponując alternatywne połączenia.\\n\\nEksperci IT podkreślają, że zależność branży lotniczej od jednego dostawcy oprogramowania zwiększa ryzyko systemowych zakłóceń, co może skłonić do rozważenia bardziej rozproszonych rozwiązań w przyszłości.",
+      "image_query": "Japan airport screens",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flight_signage_at_Kansai_Airport_%2853506664532%29.jpg/960px-Flight_signage_at_Kansai_Airport_%2853506664532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Dzieci w Gazie zmuszone do dorastania w warunkach wojny",
+      "category": "Humanitarne",
+      "region": "Bliski Wschód",
+      "summary": "Dzieci w Strefie Gazy codziennie stają w obliczu śmierci, zniszczeń i traumy, co zmusza je do przyjmowania dorosłych ról. Raport Al Jazeera ukazuje ich codzienne wyzwania i brak perspektyw.",
+      "body": "Al Jazeera przedstawiła poruszające wywiady z młodymi mieszkańcami Gazy, którzy muszą przejąć obowiązki opiekuńcze nad rodzeństwem po śmierci rodziców lub ich uwięzieniu.\\n\\nWarunki życia, brak dostępu do edukacji i stałe zagrożenie bombardowaniami sprawiają, że dzieci dorastają w atmosferze ciągłego strachu, co ma długotrwałe konsekwencje psychiczne i społeczne.\\n\\nOrganizacje humanitarne apelują o zwiększenie pomocy międzynarodowej oraz o natychmiastowe zawieszenie działań militarnych, aby umożliwić dzieciom powrót do normalnego dzieciństwa i edukacji.",
+      "image_query": "Gaza children war",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/A_girl_walks_inside_Gaza_during_the_Gaza-Israel_war_to_get_food.png/960px-A_girl_walks_inside_Gaza_during_the_Gaza-Israel_war_to_get_food.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Tissot PRX Powermatic 80 z niebieskim gradientem – limitowana edycja USA",
+      "category": "Zegarmistrzostwo",
+      "region": "Świat",
+      "summary": "Nowa wersja Tissot PRX Powermatic 80 z niebieskim gradientowym cyferblatem trafiła wyłącznie na rynek amerykański. Model łączy klasyczną konstrukcję z nowoczesnym designem, przyciągając kolekcjonerów.",
+      "body": "Monochrome Watches zaprezentowało limitowaną edycję Tissot PRX Powermatic 80, w której zastosowano unikalny niebieski gradient na tarczy, dostępny jedynie w Stanach Zjednoczonych.\\n\\nZegarek zachowuje charakterystyczną 40‑mm obudowę i automatyczny mechanizm Powermatic 80, oferując 80‑godzinną rezerwę chodu, co czyni go atrakcyjnym zarówno dla entuzjastów sportowych, jak i eleganckich stylizacji.\\n\\nEksperci podkreślają, że połączenie tradycyjnego szwajcarskiego rzemiosła z nowoczesnym kolorem może przyciągnąć nową generację miłośników zegarków, a limitowana dostępność zwiększa jego potencjał inwestycyjny.",
+      "image_query": "Tissot PRX blue dial",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Duchy cząstek neutrino ujawniają granice fizyki kwantowej",
+      "category": "Nauka",
+      "region": "Świat",
+      "summary": "Badacze z MIT odkryli, że neutrino, najtrudniejsze do wykrycia cząstki, stawiają fundamentalne ograniczenia przed teorią kwantową. Próby stworzenia lasera z tych cząstek napotykają na nieprzewidziane bariery.",
+      "body": "Zespół z Massachusetts Institute of Technology przeprowadził eksperymenty, które wykazały, że neutrino – najlżejsze i najmniej oddziałujące cząstki – nie mogą być użyte do generowania stabilnego lasera ze względu na ich niezwykle wysoką energię odrzutu.\\n\\nWyniki sugerują, że istnieje nieodkryty limit w zastosowaniach kwantowych, który wymusza rewizję niektórych modeli fizyki cząstek, zwłaszcza w kontekście prób wykorzystania neutrino w technologiach komunikacyjnych.\\n\\nNaukowcy podkreślają, że choć eksperyment nie doprowadził do praktycznego zastosowania, to otworzył nowe pytania o fundamentalne zasady zachowania energii i momentu pędu w skali subatomowej.",
+      "image_query": "neutrino laser experiment",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/U.S._Department_of_Energy_-_Science_-_270_003_006_%2829387785300%29.jpg/960px-U.S._Department_of_Energy_-_Science_-_270_003_006_%2829387785300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Sans AI – czcionka zaprojektowana, by zmylić sztuczną inteligencję",
+      "category": "Technologia",
+      "region": "Świat",
+      "summary": "Studia projektowe Public Letters stworzyły czcionkę Sans AI, której celem jest utrudnienie rozpoznawania tekstu przez algorytmy AI. Projekt ma na celu ochronę prywatności i testowanie granic uczenia maszynowego.",
+      "body": "Public Letters, we współpracy z Royal Melbourne Institute of Technology, opracowało czcionkę Sans AI, której litery zostały celowo zdeformowane, aby uniemożliwić algorytmom rozpoznawanie wzorców tekstowych.\\n\\nProjekt ma służyć jako narzędzie ochrony prywatności w erze masowego przetwarzania danych oraz jako eksperyment badawczy, który pozwoli ocenić, jak daleko sztuczna inteligencja może się posunąć w rozumieniu zniekształconych znaków.\\n\\nEksperci od cyfrowego designu wskazują, że takie innowacje mogą stać się częścią szerszej strategii obrony przed nieautoryzowanym zbieraniem danych, jednocześnie wywołując debatę o granicach kreatywności i użyteczności w projektowaniu typograficznym.",
+      "image_query": "Sans AI font design",
+      "sources": [
+        "Dezeen"
+      ],
+      "source_url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Brazil_population_pyramid_1950-2100_UN_WPP2024_medium_pt.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "id": "art-8"
+    },
+    {
+      "title": "Rozbudowa Hokkaido Shinkansen podwaja koszty",
+      "category": "Transport",
+      "region": "Azja",
+      "summary": "Planowana rozbudowa linii Shinkansen na Hokkaido przewyższyła pierwotny budżet, osiągając koszt 21 miliardów dolarów. Władze lokalne apelują o dodatkowe wsparcie finansowe, aby projekt mógł ruszyć.",
+      "body": "Międzynarodowy dziennik kolejowy poinformował, że szacowany koszt przedłużenia linii Hokkaido Shinkansen wzrósł z pierwotnych 10 miliardów dolarów do ponad 21 miliardów, co wynika z rosnących cen materiałów i konieczności budowy dodatkowych tuneli w trudnym terenie.\\n\\nProjekt, mający na celu połączenie Sapporo z Tokio w czasie nieprzekraczającym trzech godzin, jest kluczowy dla rozwoju gospodarczego północnej Japonii, ale wymaga znacznego wsparcia finansowego ze strony rządu centralnego.\\n\\nWładze regionalne zwracają się do parlamentu o przyznanie dodatkowych funduszy oraz o rozważenie partnerstw publiczno‑prywatnych, podkreślając, że bez tych środków realizacja projektu może zostać opóźniona o kilka lat.",
+      "image_query": "Hokkaido Shinkansen train",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/hokkaido-shinkansen-extension-costs-more-than-double/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/JR_Hokkaido_Shinkansen_Kikonai_Station-name_signboard.jpg/960px-JR_Hokkaido_Shinkansen_Kikonai_Station-name_signboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "AfD przejmuję władzę w Saksonii-Anhalt, kanclerz Merz pod ostrzałem",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Partia AfD wygrała głosowanie o przejęcie kontroli nad landem Saksonia-Anhalt, co wywołało falę krytyki wobec kanclerza Friedricha Merza. Przeciwnicy oskarżają go o brak przywództwa w obliczu rosnącej siły skrajnej prawicy w Niemczech.",
+        "body": "Wybory w Saksonii-Anhalt stały się symbolem politycznego kryzysu w Niemczech, gdzie skrajnie prawicowa AfD po raz pierwszy przejęła pełną kontrolę nad jednym z landów. Kanclerz Friedrich Merz, który próbował zablokować ten scenariusz, spotkał się z gwałtowną krytyką ze strony opozycji oraz własnej partii, zarzucającej mu bierność i nieumiejętność budowania szerokiego frontu przeciwko radykalizacji.\n\nEksperci polityczni wskazują, że sukces AfD w Saksonii-Anhalt może mieć daleko idące konsekwencje dla stabilności rządu federalnego. Partie rządzące muszą teraz zdecydować, czy będą współpracować z nowym rządem landowym, czy też postawią na konfrontację, co może podważyć spójność polityki wewnętrznej Niemiec w kluczowym momencie gospodarczym.\n\nSytuacja ta zmusza Berlin do przemyślenia strategii komunikacyjnej i politycznej wobec elektoratu, który czuje się pomijany przez tradycyjne partie. Przyszłe wybory w innych landach wschodnich mogą przynieść podobne rezultaty, co stawia pod znakiem zapytania długoterminową stabilność demokratycznego porządku w kraju.",
+        "image_query": "German politics AfD",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2013-07_Alternative_f%C3%BCr_Deutschland_Bocholt.JPG/960px-2013-07_Alternative_f%C3%BCr_Deutschland_Bocholt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Rosyjskie ataki na Ukrainę: tragedia w Komyshuwakha i port Chornomorsk",
+        "category": "Konflikt zbrojny",
+        "region": "Europa",
+        "summary": "Miesiąc po rosyjskich uderzeniach w Komyshuwakha, BBC rozmawia z bliskimi ofiar, w tym pielęgniarek i ratowników. Tymczasem Rosja zaatakowała statki w porcie Chornomorsk tuż przed konferencją prasową Putina.",
+        "body": "Tragiczne wydarzenia w Komyshuwakha, gdzie rosyjskie ataki zabiły dziesiątki cywilów, w tym personel medyczny i ratowników, pozostawiają głębokie rany w ukraińskim społeczeństwie. Rozmowy BBC z rodzinami ofiar ujawniają skalę traumy i determinację do pamięci o tych, którzy zginęli, pełniąc służbę w czasie wojny.\n\nW tym samym czasie, tuż przed coroczną konferencją prasową Władimira Putina, rosyjskie siły uderzyły w dwa statki z ładunkiem wojskowym w porcie Chornomorsk. Atak ten ma wymiar symboliczny i strategiczny, mający na celu osłabienie ukraińskiej infrastruktury logistycznej oraz wywarcie presji psychologicznej przed wystąpieniem prezydenta Rosji.\n\nKonferencja Putina jest uważnie śledzona przez analityków na całym świecie, którzy szukają sygnałów dotyczących dalszej strategii militarnej Rosji po niemal pięciu latach konfliktu. Ukraińskie władze ostrzegają, że eskalacja ataków na infrastrukturę portową może wpłynąć na globalne łańcuchy dostaw i bezpieczeństwo energetyczne Europy.",
+        "image_query": "Ukraine war port attack",
+        "sources": [
+          "BBC Europe",
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_US_Congress._%2851942801840%29.jpg/960px-Address_by_President_of_Ukraine_Volodymyr_Zelenskyy_to_the_US_Congress._%2851942801840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Turcja Cypryjska: zwycięstwo lewicy wzmacnia oboz federalny przed rozmowami ONZ",
+        "category": "Dyplomacja",
+        "region": "Europa",
+        "summary": "Wyniki niedzielnych wyborów w tureckiej części Cypru sprzyjają zwolennikom rozwiązania federalnego. Wygrana lewicy może wpłynąć na przebieg czwartkowych rozmów w Nowym Jorku mających na celu wznowienie negocjacji pokojowych.",
+        "body": "Wybory w tureckiej części Cypru przyniosły zwycięstwo lewicowej partii, co jest interpretowane jako sygnał poparcia dla dalszych negocjacji w kierunku rozwiązania kwestii cypryjskiej. Wynik ten wzmacnia pozycję obozu federalnego, który dąży do jedności wyspy w ramach federacji, zamiast utrzymywania status quo podziału.\n\nCzwartkowe rozmowy w Nowym Jorku pod auspicjami ONZ staną się kluczowym testem dla nowych władz tureckich Cypru. Dyplomaci liczą, że zmiana polityczna w Nikozji może przełamać impas, który trwał od lat, i otworzyć drogę do wznowienia konstruktywnego dialogu z grecką częścią wyspy.\n\nMimo optymizmu, wyzwania pozostają ogromne, zwłaszcza w kwestii gwarancji bezpieczeństwa i statusu tureckich sił zbrojnych na wyspie. Sukces negocjacji będzie zależał od gotowości obu stron do kompromisów oraz wsparcia społeczności międzynarodowej, w tym Unii Europejskiej i Stanów Zjednoczonych.",
+        "image_query": "Cyprus UN negotiations",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Fed podnosi stopy procentowe mimo presji Trumpa, sygnalizując dalsze wzrosty",
+        "category": "Gospodarka",
+        "region": "Ameryka Północna",
+        "summary": "Rezerwa Federalna podniosła główną stopę procentową o ćwierć punktu procentowego, ignorując apele prezydenta Trumpa o obniżki. Decyzja ma na celu opanowanie rosnących cen, a Fed sygnalizuje możliwość dalszych podwyżek w 2027 roku.",
+        "body": "Rezerwa Federalna podjęła decyzję o podniesieniu stóp procentowych, co jest bezpośrednim sprzeciwem wobec polityki prezydenta Donalda Trumpa, który nazywał wysokie stopy „bardzo niesprawiedliwymi”. Bank centralny uzasadnia swoją decyzję koniecznością walki z inflacją, która mimo wcześniejszych spadków nadal pozostaje powyżej docelowego poziomu.\n\nPrezydent Trump publicznie krytykował decyzję Fed, argumentując, że niższe stopy pomogłyby rządowi spłacać rosnący dług publiczny. Jednak analitycy podkreślają, że niezależność banku centralnego jest kluczowa dla stabilności gospodarczej i zaufania inwestorów, a polityczne naciski mogą osłabić tę pozycję.\n\nSygnalizacja dalszych podwyżek w 2027 roku sugeruje, że Fed nie zamierza ustępować pod presją polityczną. Decyzja ta może wpłynąć na koszty kredytów hipotecznych i konsumpcyjnych, co z kolei może spowolnić wzrost gospodarczy w nadchodzących miesiącach, ale jest niezbędna dla długoterminowej stabilizacji cen.",
+        "image_query": "Federal Reserve interest rates",
+        "sources": [
+          "BBC US & Canada",
+          "NPR News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2_to_10_year_treasury_spread_vs_federal_funds_rate.png/960px-2_to_10_year_treasury_spread_vs_federal_funds_rate.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Izba Reprezentantów przegłosowała zakaz kupowania akcji przez kongresmenów",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Izba Reprezentantów przyjęła projekt ustawy zakazującej członkom Kongresu kupowania akcji. Przepisy mają również obejmować prezydenta, wiceprezydenta oraz sędziów Sądu Najwyższego, co ma zwiększyć przejrzystość finansową.",
+        "body": "Izba Reprezentantów USA przegłosowała kontrowersyjny projekt ustawy, który zakazuje członkom Kongresu dokonywania transakcji na rynku akcji. Celem tej regulacji jest eliminacja konfliktu interesów i zwiększenie zaufania publicznego do instytucji demokratycznych, które często są oskarżane o wykorzystywanie stanowisk do zysków finansowych.\n\nProjekt ustawy ma również obejmować najwyższe stanowiska w państwie, w tym prezydenta, wiceprezydenta oraz sędziów Sądu Najwyższego. Taki zakres regulacji jest bezprecedensowy i ma na celu zapewnienie, że decyzje polityczne nie są motywowane osobistymi zyskami z rynku kapitałowego.\n\nPrzeciwnicy ustawy argumentują, że ogranicza ona wolność obywatelską i utrudnia zarządzanie majątkiem, podczas gdy zwolennicy twierdzą, że jest to niezbędny krok w kierunku etycznego rządzenia. Ustawa musi teraz przejść przez Senat, gdzie może napotkać opór ze strony senatorów obawiających się utraty swobody finansowej.",
+        "image_query": "US Congress stock trading ban",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Congressional_stock_trading_press_conference.jpg/960px-Congressional_stock_trading_press_conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Rubio nazywa Zełenskiego „niewdzięcznym” za kwestionowanie wsparcia Trumpa",
+        "category": "Dyplomacja",
+        "region": "Ameryka Północna",
+        "summary": "Sekretarz stanu Marco Rubio ostro skrytykował prezydenta Ukrainy Wołodymyra Zełenskiego, nazywając go „niewdzięcznym” za publiczne kwestionowanie wsparcia administracji Trumpa. Kontrowersje narosły po wywiadzie, w którym Zełenski oskarżył USA o brak chęci do wygrania wojny.",
+        "body": "Relacje między Waszyngtonem a Kijowem przechodzą przez trudny okres, gdy sekretarz stanu Marco Rubio publicznie skrytykował prezydenta Zełenskiego. Rubio nazwał ukraińskiego przywódcę „niewdzięcznym” za jego wypowiedzi, w których sugerował, że administracja Trumpa nie chce, aby Ukraina wygrała wojnę z Rosją.\n\nWywiad Zełenskiego wywołał burzę dyplomatyczną, a reakcja Rubio zaostrzyła ton w komunikacji między dwoma krajami. Dla Ukrainy, która zależy od amerykańskiego wsparcia militarnego i finansowego, takie napięcia mogą mieć poważne konsekwencje dla dalszych dostaw broni i pomocy humanitarnej.\n\nAnalitycy wskazują, że spór ten odzwierciedla głębsze różnice w ocenie strategii wojennej i celów politycznych obu stron. Z jednej strony Ukraina dąży do pełnego odzyskania terytorium, z drugiej zaś administracja USA szuka sposobów na zakończenie konfliktu, co często jest interpretowane jako nacisk na kompromisy terytorialne.",
+        "image_query": "Rubio Zelensky diplomatic tension",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Milei podpisuje reformę Banku Centralnego, zakazując finansowania państwa",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydent Javier Milei podpisał ustawę reformującą statut Banku Centralnego Argentyny, ograniczając jego mandat do ochrony wartości waluty. Reforma zakazuje bankowi centralnemu finansowania deficytu budżetowego, co ma wzmocnić dyscyplinę fiskalną.",
+        "body": "Prezydent Javier Milei dokonał kluczowego kroku w swojej reformie gospodarczej, podpisując ustawę, która zakazuje Bankowi Centralnemu Argentyny finansowania wydatków państwa. Ta zmiana ma na celu eliminację inflacji monetarnej, która od lat nęka argentyńską gospodarkę, i wzmocnienie niezależności banku centralnego.\n\nReforma ogranicza mandat banku centralnego wyłącznie do „zachowania wartości waluty”, co jest zgodne z ortodoksyjnymi zasadami ekonomii wolnorynkowej. Eksperci uważają, że jest to niezbędny warunek do stabilizacji peso i przyciągnięcia zagranicznych inwestorów, którzy obawiali się niekontrolowanego druku pieniędzy.\n\nMimo entuzjazmu zwolenników reform, ich wdrożenie napotka opór ze strony sektora publicznego, który przyzwyczajony był do łatwego dostępu do kredytów. Sukces tej polityki będzie zależał od zdolności rządu do cięcia wydatków i utrzymania dyscypliny budżetowej w obliczu rosnących kosztów społecznych reform.",
+        "image_query": "Argentina central bank reform",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PIIGS_Mk_4_map.png/960px-PIIGS_Mk_4_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Rubio ostrzega Wenezuelę przed zerwaniem umów naftowych z USA",
+        "category": "Polityka zagraniczna",
+        "region": "Ameryka Południowa",
+        "summary": "Sekretarz stanu Marco Rubio ostrzegł, że zerwanie umów naftowych z USA przez przyszły rząd Wenezueli byłoby „bardzo destrukcyjne”. Ostrzeżenie padło w kontekście powrotu lidera opozycji Edmundo Gonzáleza do kraju.",
+        "body": "Sekretarz stanu USA Marco Rubio wysłał wyraźne ostrzeżenie do Wenezueli, sugerując, że zerwanie istniejących umów naftowych z Waszyngtonem miałoby katastrofalne skutki dla gospodarki kraju. Ostrzeżenie to ma na celu zabezpieczenie interesów energetycznych Stanów Zjednoczonych oraz wywarcie presji na przyszłe władze Wenezueli.\n\nKontekstem dla tych wypowiedzi jest powrót do kraju Edmundo Gonzáleza, lidera opozycji, którego wielu uznaje za prawowitego zwycięzcę spornych wyborów z 2024 roku. Jego obecność w Wenezueli zwiększa szanse na zmianę polityki zagranicznej kraju, co może wpłynąć na relacje z USA.\n\nPrzemysł naftowy Wenezueli, choć zniszczony przez lata sankcji i nieefektywności, pozostaje kluczowym aktywem strategicznym. USA dążą do utrzymania kontroli nad tym sektorem, aby zapobiec wzmocnieniu pozycji innych mocarstw, takich jak Chiny czy Rosja, w regionie Ameryki Łacińskiej.",
+        "image_query": "Venezuela oil deals US",
+        "sources": [
+          "MercoPress",
+          "BBC Latin America"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/10/rubio-warns-it-would-be-very-destructive-for-venezuela-to-break-oil-deals-with-the-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Kuba potępia zrzut ulotek nad Hawaną jako „prowokację kontrrewolucyjną”",
+        "category": "Bezpieczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydent Miguel Diaz Canel oskarżył niezidentowany samolot o naruszenie przestrzeni powietrznej Kuby i zrzut ulotek nad Hawaną. Incydent został nazwany „jasną prowokacją kontrrewolucyjną”, co może zaostrzyć napięcia w regionie.",
+        "body": "Kubańska władza zareagowała gwałtownie na incydent, w którym samolot zrzucił ulotki nad stolicą kraju, Hawaną. Prezydent Miguel Diaz Canel nazwał to zdarzenie „jasną prowokacją kontrrewolucyjną” i oskarżył o naruszenie suwerenności powietrznej, co jest rzadkim przypadkiem publicznego oskarżenia o akt sabotażu.\n\nIncydent ma miejsce w okresie wzrastających napięć politycznych w Ameryce Łacińskiej, gdzie Kuba szuka sojuszników w obliczu izolacji międzynarodowej. Rząd kubański wykorzystuje ten incydent do mobilizacji wewnętrznej i przedstawienia się jako ofiara zewnętrznych zagrożeń.\n\nEksperci bezpieczeństwa ostrzegają, że takie incydenty mogą prowadzić do eskalacji konfliktu, jeśli nie zostaną jasno zidentyfikowane i skomentowane przez wszystkie strony. Brak oficjalnego potwierdzenia tożsamości sprawcy pozostawia pole do spekulacji i może wpłynąć na dyplomatyczne relacje Kuby z sąsiadami i mocarstwami.",
+        "image_query": "Cuba airspace violation",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Indonezja: najkrwawsze zamieszki w Papui od dekady po ataku na studentów",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "Co najmniej 64 osoby zginęły, a ponad 11 000 zostało przesiedlonych po ataku na studentów w Papui. Zamieszki są najkrwawsze w regionie od ponad dziesięciu lat i wskazują na głębokie napięcia etniczne.",
+        "body": "Papua w Indonezji pogrążyła się w najkrwawszych zamieszkach od ponad dekady, po tym jak doszło do ataku na grupę studentów, co wywołało falę przemocy etnicznej. Co najmniej 64 osoby straciły życie, a tysiące mieszkańców musiały opuścić swoje domy, szukając schronienia w ośrodkach tymczasowych.\n\nZamieszki ujawniają głębokie napięcia między rdzennymi mieszkańcami Papui a imigrantami z innych części Indonezji, które narastały od lat. Brak skutecznej interwencji władz centralnych i poczucie marginalizacji przez rząd w Dżakarcie przyczyniły się do eskalacji przemocy.\n\nSytuacja humanitarna w regionie jest krytyczna, z brakiem dostępu do podstawowych usług medycznych i żywności. Rząd indonezyjski musi teraz zdecydować, czy zastosuje siłę do przywrócenia porządku, czy też postawi na dialog i reformy, które mogą złagodzić napięcia etniczne.",
+        "image_query": "Indonesian Papua riots",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "UE ogłasza środki ochrony gospodarczej, celując w Chiny",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Unia Europejska przedstawiła pakiet środków ochrony gospodarczej, które, choć nie nazwane wprost, mają na celu ograniczenie zależności od Chin. Bruksela twierdzi, że nie szuka zemsty, lecz dywersyfikacji łańcuchów dostaw.",
+        "body": "Unia Europejska ogłosiła nowy pakiet środków ochrony gospodarczej, który ma na celu zabezpieczenie europejskiego przemysłu przed nadmierną zależnością od importu z Chin. Choć Bruksela oficjalnie nie wskazuje Chin jako celu, analitycy są zgodni, że to właśnie Pekin jest głównym adresatem tych regulacji.\n\nŚrodki te obejmują cła, subsydia dla europejskich producentów oraz wymogi dotyczące pochodzenia komponentów. Celem jest przyspieszenie „dywersyfikacji” łańcuchów dostaw i budowa bardziej odpornego przemysłu europejskiego, który nie będzie podatny na szantaż handlowy ze strony mocarstw azjatyckich.\n\nChiny zareagowały z oburzeniem, nazywając te działania protekcjonizmem i naruszeniem zasad wolnego handlu. Konflikt handlowy między UE a Chinami może wpłynąć na globalne ceny dóbr konsumpcyjnych i spowolnić wzrost gospodarczy w obu regionach, zmuszając firmy do przemyślenia swoich strategii lokalizacyjnych.",
+        "image_query": "EU China trade protection",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/NHM._10_Dollar.jpg/960px-NHM._10_Dollar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Malezja przyspiesza deportacje Rohingya, mimo wyroku Międzynarodowego Trybunału Sprawiedliwości",
+        "category": "Prawa człowieka",
+        "region": "Azja",
+        "summary": "Malezja planuje deportować około 6 800 uchodźców Rohingya do Myanmar, mimo wcześniejszego wyroku Międzynarodowego Trybunału Sprawiedliwości. Uchodźcy obawiają się o swoje życie, wracając do kraju, gdzie toczą się działania wojenne.",
+        "body": "Malezja zdecydowała się na przyspieszenie deportacji tysięcy uchodźców Rohingya do Myanmar, co budzi obawy o naruszenie prawa międzynarodowego. Mimo wcześniejszego wyroku Międzynarodowego Trybunału Sprawiedliwości, który nakazywał ochronę tej grupy etnicznej, malezyjski rząd twierdzi, że musi egzekwować swoje prawa imigracyjne.\n\nUchodźcy Rohingya, którzy uciekli przed prześladowaniami i wojną w Myanmar, obawiają się, że powrót oznacza dla nich śmierć lub ponowne prześladowania. Organizacje humanitarne apelują o wstrzymanie deportacji i znalezienie trwałego rozwiązania dla tej kryzysowej grupy ludności.\n\nSytuacja ta podważa autorytet Międzynarodowego Trybunału Sprawiedliwości i pokazuje ograniczenia jego możliwości egzekwowania wyroków. Malezja, balansując między presją międzynarodową a wewnętrzną polityką imigracyjną, stawia uchodźców w beznadziejnej sytuacji, bez realnej gwarancji bezpieczeństwa.",
+        "image_query": "Rohingya refugees Malaysia",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/My_brother_Dettian_in_Malaysia_Dettention_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Wschodnia RDC: ONZ ostrzega przed pogarszającym się bezpieczeństwem przed wygaśnięciem mandatu MONUSCO",
+        "category": "Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "Szef misji ONZ w Demokratycznej Republice Konga ostrzegł Radę Bezpieczeństwa przed pogarszającą się sytuacją bezpieczeństwa na wschodzie kraju. Mandat misji MONUSCO zbliża się do wygaśnięcia, a walki nie ustają.",
+        "body": "Sytuacja bezpieczeństwa na wschodzie Demokratycznej Republiki Konga pozostaje „głęboko niepokojąca”, jak ostrzegł szef misji ONZ MONUSCO przed Radą Bezpieczeństwa. Pomimo wieloletnich wysiłków, walki między różnymi grupami zbrojnymi i siłami rządowymi nie ustają, co prowadzi do dalszej destabilizacji regionu.\n\nWygaśnięcie mandatu misji MONUSCO stawia przed społecznością międzynarodową trudne pytanie o przyszłość zaangażowania w tym konflikcie. Bez obecności sił pokojowych ONZ, istnieje ryzyko, że walki mogą przybrać na sile, a liczba ofiar cywilnych wzrośnie.\n\nRząd RDC apeluje o wsparcie regionalne i międzynarodowe, aby wypełnić lukę bezpieczeństwa, która powstanie po wycofaniu MONUSCO. Eksperci podkreślają, że rozwiązanie konfliktu wymaga nie tylko interwencji militarnej, ale także reform politycznych i gospodarczych, które adresują przyczyny przemocy.",
+        "image_query": "DR Congo UN mission",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/10/un-warns-of-worsening-insecurity-in-eastern-dr-congo-as-monusco-mandate-nears-expiry/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ten_Egyptian_policewomen_join_DR_Congo_UN_mission.jpg/960px-Ten_Egyptian_policewomen_join_DR_Congo_UN_mission.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Nigeria: uzbrojeni napastnicy zabijają nauczyciela i porywają 25 uczniów",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "W Nigerii doszło do kolejnego ataku na szkołę, w którym zginął nauczyciel, a 25 uczniów zostało porwanych. Incydent pogłębia obawy o bezpieczeństwo dzieci w kraju, gdzie grupy zbrojne regularnie atakują placówki edukacyjne.",
+        "body": "Nigeria zmaga się z rosnącą falą przemocy skierowanej przeciwko instytucjom edukacyjnym, co prowadzi do paraliżu systemu oświaty w wielu regionach. Najnowszy atak, w którym zginął nauczyciel, a 25 uczniów zostało porwanych, jest kolejnym dowodem na bezsilność władz wobec grup zbrojnych.\n\nPorwania uczniów są często motywowane żądaniem okupu, co tworzy cyrkulację pieniędzy finansującą dalsze działania przestępcze. Rodziny ofiar żyją w ciągłym strachu, a wielu rodziców decyduje się na zamknięcie dzieci w domach, zamiast wysyłać je do szkoły.\n\nRząd nigeryjski musi podjąć zdecydowane działania, aby przywrócić bezpieczeństwo w szkołach, co wymaga nie tylko interwencji wojskowej, ale także rozwiązywania problemów społecznych i ekonomicznych, które napędzają przestępczość. Bez tego, przyszłość edukacji w Nigerii pozostaje zagrożona.",
+        "image_query": "Nigeria school attack",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Osita_Ryan_Arihalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-23"
+      },
+      {
+        "title": "Kabo Werde: Jose Maria Neves zaprzysiężony na drugą kadencję prezydenta",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Jose Maria Neves został zaprzysiężony na drugą pięcioletnią kadencję prezydenta Kabo Werde po wygraniu wyborów w listopadzie. Jego powrót do władzy jest uznawany za kontynuację stabilnej polityki demokratycznej w archipelagu.",
+        "body": "Jose Maria Neves, doświadczony polityk, został oficjalnie zaprzysiężony na drugą kadencję prezydenta Kabo Werde, potwierdzając swoją popularność wśród wyborców. Jego zwycięstwo w listopadowych wyborach jest odbierane jako poparcie dla kontynuacji polityki stabilności i rozwoju, która charakteryzowała jego poprzednią kadencję.\n\nKabo Werde, mimo swoich rozmiarów, jest uważane za wzór demokracji w Afryce, z regularnymi wyborami i pokojowymi transferami władzy. Neves obiecuje kontynuację reform gospodarczych i inwestycji w infrastrukturę, aby utrzymać wzrost gospodarczy i poprawić standard życia obywateli.\n\nWyzwaniem dla nowego rządu będzie dalsza dywersyfikacja gospodarki, która wciąż zależy od turystyki i rybołówstwa. Neves musi również radzić sobie z wyzwaniami klimatycznymi, które zagrażają wyspiarskiemu charakterowi kraju, oraz z integracją regionalną w ramach Unii Afrykańskiej.",
+        "image_query": "Cabo Verde president inauguration",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/09/jose-maria-neves-sworn-in-as-cabo-verdes-president/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Stamp_of_Brazil_-_1960_-_Colnect_189469_-_President_s_Palace_of_the_Plateau.jpeg/960px-Stamp_of_Brazil_-_1960_-_Colnect_189469_-_President_s_Palace_of_the_Plateau.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Yoshua Bengio ostrzega przed „złym zamiarem” modeli AI i cyberatakami",
+        "category": "Technologia",
+        "region": "Australia i Oceania",
+        "summary": "Jeden z „ojców sztucznej inteligencji”, Yoshua Bengio, ostrzega rządy przed rosnącym zagrożeniem ze strony cyberataków i „złego zamiaru” niektórych modeli AI. Wzywa do pilnych działań regulacyjnych, aby zapobiec eskalacji zagrożeń.",
+        "body": "Yoshua Bengio, uznawany za jednego z twórców nowoczesnej sztucznej inteligencji, wydał poważne ostrzeżenie dotyczące rosnących zagrożeń związanych z rozwojem AI. W kontekście zwiększonej liczby cyberataków, Bengio podkreśla, że rządy muszą działać szybko, aby regulować rozwój technologii i zapobiec jej wykorzystaniu do celów destrukcyjnych.\n\nBengio zwraca uwagę na „zły zamiar” niektórych modeli AI, które mogą być zaprojektowane lub wykorzystane do generowania dezinformacji, ataków hakerskich lub manipulacji opinii publicznej. Jego ostrzeżenie jest odpowiedzią na rosnące obawy ekspertów, że AI może stać się narzędziem w rękach państw i organizacji przestępczych.\n\nWzywając do międzynarodowej współpracy, Bengio sugeruje, że regulacje muszą być globalne, aby były skuteczne. Australia, jako członek grupy G20, może odegrać kluczową rolę w kształtowaniu globalnych standardów bezpieczeństwa AI, co jest szczególnie ważne w obliczu rosnącej zależności gospodarek od tej technologii.",
+        "image_query": "AI security warning Bengio",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+        "image_url": "",
+        "id": "art-25"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Nvidia obniża wynagrodzenie CEO Jensena Huanga do 1 dolara",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Super El Niño budzi nowe wątpliwości o wpływie zmian klimatu",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Estonia kwestionuje gotowość NATO do obrony przed Rosją do 2030 r",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Awaria systemu Amadeus sparaliżowała loty w Japonii",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Dzieci w Gazie zmuszone do dorastania w warunkach wojny",
+      "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss"
+    },
+    {
+      "title": "Monochrome Watches: Tissot PRX Powermatic 80 z niebieskim gradientem – limitowana edy",
+      "url": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/"
+    },
+    {
+      "title": "ScienceDaily: Duchy cząstek neutrino ujawniają granice fizyki kwantowej",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+    },
+    {
+      "title": "Dezeen: Sans AI – czcionka zaprojektowana, by zmylić sztuczną inteligencj",
+      "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/"
+    },
+    {
+      "title": "International Railway Journal: Rozbudowa Hokkaido Shinkansen podwaja koszty",
+      "url": "https://www.railjournal.com/passenger/high-speed/hokkaido-shinkansen-extension-costs-more-than-double/"
+    },
+    {
+      "title": "BBC Europe: AfD przejmuję władzę w Saksonii-Anhalt, kanclerz Merz pod ostrzał",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Rosyjskie ataki na Ukrainę: tragedia w Komyshuwakha i port Chorno",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Turcja Cypryjska: zwycięstwo lewicy wzmacnia oboz federalny przed",
+      "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Fed podnosi stopy procentowe mimo presji Trumpa, sygnalizując dal",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Izba Reprezentantów przegłosowała zakaz kupowania akcji przez kon",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+    },
+    {
+      "title": "BBC US & Canada: Rubio nazywa Zełenskiego „niewdzięcznym” za kwestionowanie wsparc",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Milei podpisuje reformę Banku Centralnego, zakazując finansowania",
+      "url": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Rubio ostrzega Wenezuelę przed zerwaniem umów naftowych z USA",
+      "url": "https://en.mercopress.com/2026/12/10/rubio-warns-it-would-be-very-destructive-for-venezuela-to-break-oil-deals-with-the-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Kuba potępia zrzut ulotek nad Hawaną jako „prowokację kontrrewolu",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Indonezja: najkrwawsze zamieszki w Papui od dekady po ataku na st",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: UE ogłasza środki ochrony gospodarczej, celując w Chiny",
+      "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Malezja przyspiesza deportacje Rohingya, mimo wyroku Międzynarodo",
+      "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Africanews: Wschodnia RDC: ONZ ostrzega przed pogarszającym się bezpieczeństw",
+      "url": "http://www.africanews.com/2026/12/10/un-warns-of-worsening-insecurity-in-eastern-dr-congo-as-monusco-mandate-nears-expiry/"
+    },
+    {
+      "title": "BBC Africa: Nigeria: uzbrojeni napastnicy zabijają nauczyciela i porywają 25 ",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Kabo Werde: Jose Maria Neves zaprzysiężony na drugą kadencję prez",
+      "url": "http://www.africanews.com/2026/12/09/jose-maria-neves-sworn-in-as-cabo-verdes-president/"
+    },
+    {
+      "title": "ABC News Australia: Yoshua Bengio ostrzega przed „złym zamiarem” modeli AI i cyberata",
+      "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322"
+    }
+  ],
+  "issue_number": 17
+}
