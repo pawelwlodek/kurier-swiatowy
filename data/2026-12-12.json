@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-12",
+  "editorial_lead": "Światowy krajobraz 12 grudnia 2026 roku pełen jest napięć i przełomowych decyzji – od rozmów o rozejmach w Ukrainie po nowe inicjatywy technologiczne. Jednocześnie kultura i nauka wciąż inspirują, a innowacje w transporcie i zegarmistrzostwie przyciągają uwagę miłośników nowoczesności.",
+  "top5": [
+    {
+      "title": "Negocjacje w sprawie rozejmu świątecznego w Ukrainie nabierają tempa",
+      "category": "Polityka międzynarodowa",
+      "region": "Ukraina",
+      "summary": "Prezydent Ukrainy Wołodymyr Zełenski i prezydent Rosji Władimir Putin prowadzą odrębne rozmowy z Donaldem Trumpem w sprawie wymiany jeńców i rozejmu na Święta. Propozycje rozejmu budzą nadzieję, ale sytuacja pozostaje napięta.",
+      "body": "W ostatnich dniach Zełenski i Putin odbyli osobne rozmowy telefoniczne z prezydentem USA, które miały na celu wypracowanie warunków wymiany jeńców oraz wprowadzenie krótkotrwałego rozejmu w okresie świątecznym. Obie strony podkreśliły, że dialog jest kluczowy dla zmniejszenia liczby ofiar cywilnych.\n\nMimo że rozejmy mają charakter tymczasowy, ich wprowadzenie mogłoby otworzyć drogę do dalszych negocjacji pokojowych. Eksperci ostrzegają jednak, że brak zaufania i ciągłe naruszenia zawieszenia broni mogą utrudnić realizację planów.\n\nSpołeczność międzynarodowa wyraziła poparcie dla inicjatywy, podkreślając, że każdy krok w kierunku deeskalacji konfliktu jest ważny dla stabilizacji regionu i ochrony ludności cywilnej.",
+      "image_query": "peace talks Ukraine",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jeremy_Corbyn_-3_addressing_Peace_Now_Demonstrators_%2852717179634%29.jpg/960px-Jeremy_Corbyn_-3_addressing_Peace_Now_Demonstrators_%2852717179634%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Strzelanina w meczecie w Milwaukee – ofiary i reakcje przywódców",
+      "category": "Bezpieczeństwo",
+      "region": "Stany Zjednoczone",
+      "summary": "W Milwaukee doszło do ataku skierowanego przeciwko społeczności muzułmańskiej, w wyniku którego zginęła jedna osoba. Przywódcy religijni potępili przemoc i wezwali do jedności.",
+      "body": "19-letni podejrzany, uzbrojony w pistolet i noszący kamizelkę z symbolem swastyki, otworzył ogień przy wejściu do meczetu, zabijając jedną osobę i raniąc kilku uczestników modlitwy. Policja szybko interweniowała, a napastnik został zastrzelony.\n\nLiderzy Islamskiego Stowarzyszenia w Milwaukee wyrazili głęboki żal i wezwali do solidarności oraz potępili wszelkie formy nienawiści religijnej. W ich oświadczeniu podkreślono potrzebę ochrony miejsc kultu przed przemocą.\n\nIncydent wywołał szeroką dyskusję w mediach o rosnącym zagrożeniu ze strony ekstremistów oraz o konieczności wzmocnienia bezpieczeństwa w miejscach publicznych w USA.",
+      "image_query": "mosque shooting USA",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/March_Against_Racism_and_Fascism_%2832458886717%29.jpg/960px-March_Against_Racism_and_Fascism_%2832458886717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Premier Modi spotyka protestujących Sikhow w Toronto",
+      "category": "Sprawy międzynarodowe",
+      "region": "Kanada",
+      "summary": "W Toronto premier Indii Narendra Modi został zakłócony przez protestujących Sikhow, którzy domagają się większych praw. Demonstranci zostali przytłumieni, ale incydent przyciągnął międzynarodową uwagę.",
+      "body": "Podczas swojego pierwszego od kilku lat wystąpienia w Kanadzie, Modi został otoczony przez grupę aktywistów sikijskich, którzy wykrzykiwali hasła przeciwko jego polityce wobec mniejszości w Indiach. Policja rozproszyła tłum, a premier kontynuował przemówienie.\n\nProtesty podkreśliły napięcia w diasporze indyjskiej, zwłaszcza w kontekście rosnących żądań autonomii i praw człowieka. Organizatorzy wydarzenia zapewnili, że demonstranci nie zakłócą dalszych części programu.\n\nIncydent wywołał debatę na temat wolności słowa i bezpieczeństwa podczas międzynarodowych wizyt przywódców, a także zwrócił uwagę mediów na sytuację Sikhow w Indiach.",
+      "image_query": "Modi protest Toronto",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "UE przyjmuje kluczową umowę w sprawie cyfrowego euro",
+      "category": "Gospodarka",
+      "region": "Unia Europejska",
+      "summary": "Europejscy przywódcy osiągnęli porozumienie w sprawie wprowadzenia cyfrowego euro, które ma uzupełnić tradycyjne gotówkowe płatności. Decyzja ma wzmocnić niezależność Europy od amerykańskich systemów płatniczych.",
+      "body": "Po długich negocjacjach Komisja Europejska przedstawiła projekt regulacji, który został przyjęty przez państwa członkowskie. Cyfrowe euro ma funkcjonować jako legalny środek płatniczy, dostępny dla obywateli i firm w całej UE.\n\nNowy system ma na celu zwiększenie efektywności transakcji, obniżenie kosztów oraz zapewnienie większej kontroli nad polityką monetarną. Eksperci podkreślają, że wprowadzenie cyfrowego euro może przyspieszyć rozwój fintechów w Europie.\n\nKrytycy ostrzegają jednak przed ryzykiem cyberataków i koniecznością zapewnienia wysokiego poziomu bezpieczeństwa danych. UE zapowiada dodatkowe środki ochronne oraz współpracę z międzynarodowymi partnerami w celu zabezpieczenia infrastruktury.",
+      "image_query": "digital euro EU",
+      "sources": [
+        "Deutsche Welle Europe"
+      ],
+      "source_url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-xml-mrss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Gda%C5%84sk%2C_Plac_Zebra%C5%84_Ludowych_-_Euro_2012_-_fotopolska.eu_%28317648%29.jpg/960px-Gda%C5%84sk%2C_Plac_Zebra%C5%84_Ludowych_-_Euro_2012_-_fotopolska.eu_%28317648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-4"
+    },
+    {
+      "title": "Alstom wygrywa kontrakt na system peoplemover w lotnisku CDG w Paryżu",
+      "category": "Transport",
+      "region": "Francja",
+      "summary": "Francuska firma Alstom otrzymała zamówienie o wartości 1,2 mld euro na nowy system transportowy w lotnisku Charles de Gaulle. Projekt obejmuje nowoczesną kolejkę automatyczną oraz 14 lat obsługi i utrzymania.",
+      "body": "Alstom zaprojektuje i dostarczy zautomatyzowany system peoplemover, który połączy terminale pasażerskie z parkingami i stacjami kolejowymi, zwiększając przepustowość lotniska. Inwestycja ma na celu usprawnienie ruchu pasażerów oraz redukcję emisji CO2.\n\nUmowa przewiduje także rozbudowę floty pojazdów oraz kompleksowy serwis techniczny przez najbliższe 14 lat. Eksperci podkreślają, że projekt może stać się modelem dla innych dużych hubów lotniczych w Europie.\n\nRealizacja prac ma rozpocząć się w 2027 roku, a pierwsze testy systemu planowane są na koniec 2029 roku, co ma przyczynić się do zwiększenia konkurencyjności CDG na rynku międzynarodowym.",
+      "image_query": "Alstom people mover",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/europe/alstom-wins-e1-2bn-paris-cdg-airport-peoplemover-contract/",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Vacheron Constantin FiftySix – szara wersja klasycznego kalendarza",
+      "category": "Zegarmistrzostwo i design",
+      "region": "Szwajcaria",
+      "summary": "Nowa wersja Vacheron Constantin FiftySix w stalowej obudowie z szarym cyferblatem łączy tradycyjny mechanizm z nowoczesnym designem. Model skierowany jest do miłośników elegancji i dyskretnego luksusu.",
+      "body": "Wprowadzenie szarej wersji FiftySix podkreśla dążenie marki do łączenia klasyki z nowoczesnym stylem, zachowując jednocześnie wysoką precyzję mechanizmu kalendarzowego. Zegarek posiada stalową kopertę i dwukolorowy cyferblat, który przyciąga uwagę subtelnym kontrastem.\n\nModel jest dostępny w limitowanej serii, co zwiększa jego atrakcyjność wśród kolekcjonerów. Vacheron Constantin podkreśla, że zegarek jest zarówno praktyczny, jak i wyrazisty element garderoby, idealny na codzienne noszenie.\n\nRecenzenci chwalą wyważoną proporcję między tradycyjnym rzemiosłem a nowoczesnym wykończeniem, wskazując, że FiftySix może stać się nowym klasykiem w świecie haute horlogerie.",
+      "image_query": "Vacheron Constantin FiftySix grey",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Magnetyczne burze gwiazdowe mogą być przyczyną powstania Ziemi",
+      "category": "Nauka",
+      "region": "Kosmos",
+      "summary": "Naukowcy odkryli, że potężne burze magnetyczne na umierających gwiazdach mogą rozpraszać materiały budulcowe planetarnych układów. Badanie to rzuca nowe światło na proces formowania się Ziemi i innych planet.",
+      "body": "Zespół badaczy przeanalizował dane z teleskopu kosmicznego, wykazując, że erupcje magnetyczne na czerwonych olbrzymach, takich jak Mira, rozprzestrzeniają pierwiastki niezbędne do powstania planet. Mechanizm ten może wyjaśniać, dlaczego niektóre układy planetarne są bogatsze w materiały skalne.\n\nWyniki sugerują, że burze te odgrywały kluczową rolę w rozprzestrzenianiu się pierwiastków ciężkich w galaktyce, przyczyniając się do formowania się skalistych planet, w tym Ziemi. Badacze podkreślają, że proces ten może być powszechny w innych częściach Wszechświata.\n\nOdkrycie otwiera nowe drogi badań nad historią formowania się planet i może pomóc w identyfikacji egzoplanet o podobnym pochodzeniu, co ma znaczenie dla poszukiwań życia poza naszą planetą.",
+      "image_query": "stellar magnetic storms",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/August_2010_CME_SDO_Multi-Wavelength.jpg/960px-August_2010_CME_SDO_Multi-Wavelength.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-7"
+    },
+    {
+      "title": "Discord przechodzi na klienta Rust – co to oznacza dla użytkowników?",
+      "category": "Technologia",
+      "region": "Globalny",
+      "summary": "Popularna platforma komunikacyjna Discord zapowiada przejście z technologii Electron na nowy klient oparty na języku Rust. Zmiana ma przynieść szybsze działanie i mniejsze zużycie pamięci.",
+      "body": "Zespół Discord Phoenix opracował nową wersję aplikacji, wykorzystującą język Rust, który jest znany z wysokiej wydajności i bezpieczeństwa. Dzięki temu aplikacja ma ładować się szybciej, zużywać mniej zasobów systemowych i oferować lepszą stabilność.\n\nPrzejście na Rust ma również na celu zwiększenie bezpieczeństwa kodu, co jest kluczowe w kontekście rosnących zagrożeń cybernetycznych. Użytkownicy mogą spodziewać się płynniejszego doświadczenia, zwłaszcza na starszych urządzeniach.\n\nDiscord planuje stopniowe wdrażanie nowego klienta, zaczynając od wersji beta, aby zebrać opinie społeczności i wprowadzić ewentualne poprawki przed pełnym uruchomieniem w kolejnych miesiącach.",
+      "image_query": "Discord Rust client",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Alstom wygrywa kontrakt na system peoplemover w lotnisku CDG – nowy rozdział w transporcie kolejowym",
+      "category": "Kolej i transport",
+      "region": "Francja",
+      "summary": "System ma zwiększyć przepustowość i skrócić czas przesiadek, jednocześnie redukując emisję CO2 w porównaniu z tradycyjnymi rozwiązaniami. To kolejny krok w kierunku zrównoważonego transportu kolejowego w Europie.",
+      "body": "Alstom zaprojektuje i wdroży zautomatyzowany system peoplemover, łączący terminale pasażerskie z parkingami i stacjami kolejowymi, co ma znacznie usprawnić przepływ podróżnych w lotnisku Charles de Gaulle. Inwestycja ma przyczynić się do redukcji emisji CO2 oraz zwiększyć efektywność operacyjną.\n\nUmowa obejmuje nie tylko dostawę i instalację, ale także 14-letni okres serwisowy, zapewniający wysoką niezawodność i ciągłość działania systemu. Eksperci podkreślają, że projekt może stać się wzorem dla innych dużych hubów lotniczych.\n\nRealizacja prac ma rozpocząć się w 2027 roku, a pierwsze testy systemu planowane są na koniec 2029 roku, co przyczyni się do podniesienia konkurencyjności CDG na rynku międzynarodowym.",
+      "image_query": "Alstom CDG people mover",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/europe/alstom-wins-e1-2bn-paris-cdg-airport-peoplemover-contract/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Puigdemont wraca do Katalonii w cieniu słabnącej pozycji separatystów",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Były prezydent Katalonii Carles Puigdemont powrócił do regionu po dziewięciu latach pobytu w Belgii. Jego powrót zbiega się z utratą przez jego partię znacznego wpływu w madryckim parlamencie.",
+        "body": "Carles Puigdemont, który uciekł z Hiszpanii w obawie przed aresztowaniem po nielegalnym referendum niepodległościowym, oficjalnie wrócił do Katalonii. Jego powrót ma na celu ożywienie ruchu niepodległościowego, choć analitycy wskazują, że jego partia straciła wiele z lewarów politycznych, które posiadała w przeszłości.\n\nW Madrycie obserwatorzy polityczni uważają, że powrót Puigdemonta może być próbą odzyskania inicjatywy w momencie, gdy rząd centralny zyskuje na stabilności. Mimo to, sam fakt jego obecności w regionie stanowi silny sygnał dla zwolenników niepodległości, którzy czują, że ich lider nie poddał się presji prawnej.\n\nEksperci przewidują, że najbliższe miesiące przyniosą intensywną debatę publiczną w Katalonii. Kluczowe będzie to, czy Puigdemontowi uda się zjednoczyć rozdrobnione środowiska separatystyczne i zaproponować nową, realistyczną ścieżkę działania, która nie będzie natychmiastowo blokowana przez hiszpańskie sądy.",
+        "image_query": "Carles Puigdemont Catalonia",
+        "sources": [
+          "Al Jazeera"
+        ],
+        "source_url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carles_Puigdemont%2C_President_of_the_Generalitat_of_Catalonia_%2826712597590%29.jpg/960px-Carles_Puigdemont%2C_President_of_the_Generalitat_of_Catalonia_%2826712597590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Dzieci w Niemczech zachowują złotą biżuterię wartą 28 000 euro",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Niemieckie sądy orzekły, że dzieci, które znalazły ukrytą w lesie złotą biżuterię, mają prawo zachować znalezisko. Wartość skarbu została oszacowana na 28 000 euro.",
+        "body": "W niemieckim lesie dzieci odkryły szklaną słoik owinięty w dwie plastikowe torby, w którym znajdowała się złota biżuteria. Zgodnie z lokalnymi przepisami dotyczącymi znalezisk, sąd uznał, że skoro właściciel nie zgłosił się w wyznaczonym terminie, przedmiot przechodzi na własność znalazców.\n\nPrzypadek ten wywołał dyskusję o etyce i prawie własności w kontekście znalezisk wartościowych przedmiotów. Wiele osób zastanawia się, czy dzieci powinny być obciążone takimi decyzjami, czy też sprawa powinna być rozstrzygana przez ich opiekunów prawnych.\n\nEksperci prawni wskazują, że to orzeczenie może stać się precedensem w podobnych sprawach w innych landach. Podkreślają jednak, że każdy przypadek jest rozpatrywany indywidualnie, z uwzględnieniem okoliczności znalezienia przedmiotu oraz prób jego identyfikacji przez służby.",
+        "image_query": "gold jewelry glass jar",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Broken_sarcophagi_next_to_the_Acharnean_Street_in_Kotzia_Square_on_November_11%2C_2019.jpg/960px-Broken_sarcophagi_next_to_the_Acharnean_Street_in_Kotzia_Square_on_November_11%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Von der Leyen wyklucza trzecią kadencję na czele Komisji Europejskiej",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Ursula von der Leyen oświadczyła, że nie zamierza kandydować na trzecią kadencję jako przewodnicząca Komisji Europejskiej. Podkreśliła chęć spędzenia więcej czasu z rodziną po zakończeniu obecnej kadencji w 2029 roku.",
+        "body": "Przewodnicząca Komisji Europejskiej Ursula von der Leyen oficjalnie wykluczyła możliwość ubiegania się o trzecią kadencję. W swoim oświadczeniu zaznaczyła, że po zakończeniu obecnej kadencji w 2029 roku chce skupić się na życiu prywatnym i rodzinie.\n\nTa decyzja otwiera drogę do nowych wyścigów politycznych w Brukseli. Partie polityczne w Unii Europejskiej już teraz zaczynają rozważać, kto mógłby przejąć stery w kluczowym momencie dla przyszłości integracji europejskiej.\n\nObserwatorzy uważają, że odejście von der Leyen może wpłynąć na tempo prac nad kluczowymi projektami, takimi jak cyfrowe euro czy polityka klimatyczna. Nowy przewodniczący będzie musiał szybko zbudować autorytet i zjednać sobie poparcie zarówno w Radzie, jak i w Parlamencie Europejskim.",
+        "image_query": "Ursula von der Leyen EU",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Senat USA przegłosował ustawę budżetową, unikając paraliżu rządu",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Senat Stanów Zjednoczonych zatwierdził projekt ustawy wydatkowej, który został już wcześniej przyjęty przez Izbę Reprezentantów. Dokument trafił teraz do prezydenta Trumpa do podpisu.",
+        "body": "Po intensywnych negocjacjach między partiami, Senat USA przegłosował ustawę budżetową, która zapobiega zamknięciu rządu federalnego. Głosowanie było kluczowe dla utrzymania ciągłości działania agencji rządowych i wypłat świadczeń socjalnych.\n\nPrezydent Donald Trump ma teraz czas na podpisanie dokumentu, co formalnie zakończy kryzys budżetowy. Analitycy polityczni wskazują, że ten kompromis może mieć wpływ na przyszłe relacje między Białym Domem a Kongresem w nadchodzących miesiącach.\n\nUstawa obejmuje finansowanie kluczowych programów, w tym obronnych i socjalnych. Jej przyjęcie jest odbierane jako sygnał gotowości do współpracy mimo trwających podziałów politycznych w kraju.",
+        "image_query": "US Senate voting chamber",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Members_of_the_Senate_Minority_Bloc_walked_out_over_clashes_with_the_majority_over_rule_allowing_online_voting.jpg/960px-Members_of_the_Senate_Minority_Bloc_walked_out_over_clashes_with_the_majority_over_rule_allowing_online_voting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "Miliony Amerykanów bez dostępu do kont emerytalnych przez awarię systemu",
+        "category": "Gospodarka",
+        "region": "Ameryka Północna",
+        "summary": "Firma Principal Financial Group poinformowała o dziewięciodniowej awarii, która uniemożliwiła milionom klientów dostęp do ich kont emerytalnych. Brak szczegółowych informacji o przyczynach awarii wywołał krytykę ze strony konsumentów.",
+        "body": "Miliony Amerykanów przez dziewięć dni nie mogli uzyskać dostępu do swoich oszczędności emerytalnych zarządzanych przez Principal Financial Group. Awaria systemu informatycznego zablokowała logowanie oraz realizację transakcji, co wywołało ogromne oburzenie wśród klientów.\n\nFirma nie ujawniła szczegółowych przyczyn awarii, co doprowadziło do fal krytyki w mediach społecznościowych i wśród organizacji konsumenckich. Wiele osób obawia się, że utrata dostępu do środków w krytycznym momencie może mieć długofalowe konsekwencje finansowe.\n\nEksperci ds. bezpieczeństwa IT wskazują, że takie incydenty podkreślają wrażliwość infrastruktury finansowej na awarie cyfrowe. Wymagają one od instytucji finansowych inwestycji w bardziej odporne systemy i transparentną komunikację kryzysową.",
+        "image_query": "financial data center servers",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Iceberg_C-39_Has_Calved_From_the_Scott_Glacier_area_of_the_Shackleton_Ice_Shelf_DVIDS7163928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-14"
+      },
+      {
+        "title": "Losowanie Mistrzostw Świata Kobiet w Piłce Nożnej 2027: USA trafiły na Szwecję",
+        "category": "Sport",
+        "region": "Ameryka Północna",
+        "summary": "Reprezentacja Stanów Zjednoczonych trafiła do grupy H, gdzie zmierzy się m.in. z Szwecją podczas Mistrzostw Świata Kobiet w Piłce Nożnej 2027. Turniej odbędzie się w Brazylii w czerwcu przyszłego roku.",
+        "body": "Losowanie grup Mistrzostw Świata Kobiet w Piłce Nożnej 2027 wyłoniło rywali dla reprezentacji USA. Podopieczne selekcjonera trafiły do grupy H, w której czeka je trudne starcie z wicemistrzyniami świata, Szwecją, oraz dwoma innymi zespołami.\n\nTurniej odbędzie się w Brazylii, co oznacza, że drużyny będą musiały dostosować się do specyficznych warunków klimatycznych i logistycznych. Dla amerykańskiej drużyny będzie to kolejna szansa na obronę tytułu lub sięgnięcie po złoto po latach rywalizacji.\n\nFIFA podkreśla, że turniej ma na celu dalszą promocję kobiecej piłki nożnej na świecie. Organizatorzy zapowiadają rekordową frekwencję i nowoczesną infrastrukturę sportową, która ma przyciągnąć kibiców z całego globu.",
+        "image_query": "women soccer world cup",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/FIFA_U-17_Women%27s_World_Cup_2012_23.JPG/960px-FIFA_U-17_Women%27s_World_Cup_2012_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Kryzys zdrowia psychicznego na Kubie na tle blokady USA",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Polityka „maksymalnej presji” administracji Trumpa pogłębiła kryzys energetyczny na Kubie, co odbiło się na zdrowiu psychicznym mieszkańców. Eksperci alarmują o granicy wytrzymałości społeczeństwa.",
+        "body": "Na Kubie rośnie liczba przypadków zaburzeń lękowych i depresji, co lekarze łączą z chronicznym brakiem prądu i dostępu do podstawowych dóbr. Polityka izolacji gospodarczej prowadzona przez Stany Zjednoczone znacząco pogorszyła sytuację humanitarną na wyspie.\n\nMieszkańcy Kuby zmagają się z codziennymi trudnościami, takimi jak brak lodówek do przechowywania leków czy niemożność korzystania z internetu. Ta ciągła niepewność i stres prowadzą do wyczerpania psychicznego całego społeczeństwa.\n\nOrganizacje pozarządowe apelują o międzynarodową pomoc humanitarną i łagodzenie sankcji. Podkreślają, że kryzys energetyczny ma bezpośredni wpływ na system opieki zdrowotnej, który nie jest w stanie sprostać rosnącemu zapotrzebowaniu na wsparcie psychologiczne.",
+        "image_query": "Havana Cuba power outage",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Power_Blackouts_in_Western_Cuba_%28CIRA_2026-03-05_-_labels%29.gif/960px-Power_Blackouts_in_Western_Cuba_%28CIRA_2026-03-05_-_labels%29.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Prezydent Kolumbii: helikopter był celem ataku drona",
+        "category": "Bezpieczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Prezydent Abelardo de la Espriella oświadczył, że jego helikopter został zaatakowany przez dron, co doprowadziło do śmierci jednej osoby. Incydent został zakwalifikowany jako atak terrorystyczny.",
+        "body": "W Kolumbii doszło do dramatycznego incydentu, w którym dron uderzył w budynek w pobliżu miejsca, gdzie przebywał prezydent. Prezydent de la Espriella oskarżył grupy terrorystyczne o przeprowadzenie ataku, który kosztował życie jednej kobiety.\n\nRząd ogłosił stan gotowości i wzmocnił ochronę obiektów rządowych. Śledztwo ma na celu ustalenie tożsamości sprawców oraz źródła, z którego pochodził dron.\n\nIncydent ten podkreśla trwające wyzwania bezpieczeństwa w regionie, gdzie aktywność grup przestępczych i paramilitarnych wciąż stanowi zagrożenie dla stabilności politycznej. Eksperci ostrzegają, że eskalacja przemocy może wpłynąć na procesy demokratyczne w kraju.",
+        "image_query": "Colombia drone attack",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Sąd w Argentynie blokuje odwołanie od wyroku w sprawie kryptowaluty LIBRA",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Federalny Sąd Karny Kasacyjny w Argentynie odrzucił apelacje inwestorów kryptowaluty $LIBRA, którzy chcieli przywrócić status powoda w sprawie przeciwko prezydentowi Milei. Decyzja ta zamyka drogę do dalszych roszczeń cywilnych w tej sprawie.",
+        "body": "Sąd w Argentynie podtrzymał decyzję o wykluczeniu trzech inwestorów kryptowaluty $LIBRA z postępowania sądowego przeciwko prezydentowi Javierowi Milei. Inwestorzy twierdzili, że stracili swoje oszczędności w wyniku nieprawidłowości w funkcjonowaniu platformy.\n\nSąd uznał, że odwołania są niedopuszczalne, co oznacza, że inwestorzy nie będą mogli dochodzić swoich roszczeń w tej konkretnej procedurze. Decyzja ta wywołała kontrowersje w środowisku kryptowalutowym.\n\nEksperci prawni wskazują, że sprawa ta może mieć wpływ na regulacje dotyczące kryptowalut w Argentynie. Rząd Milei dąży do liberalizacji rynku finansowego, ale incydenty takie jak ten podważają zaufanie inwestorów do nowych instrumentów finansowych.",
+        "image_query": "Argentina court building",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg/960px-199_-_Buenos_Aires_-_A%C3%A9roport_international_Ezeiza_-_Janvier_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Kanada i Indie naprawiają relacje handlowe podczas wizyty Modiego",
+        "category": "Dyplomacja",
+        "region": "Azja",
+        "summary": "Premier Indii Narendra Modi rozpoczął pierwszą oficjalną wizytę w Kanadzie od ponad dekady. Spotkanie z premierem Carneyem skupiło się na odbudowie więzi handlowych, pomijając trudne kwestie dwustronne.",
+        "body": "Wizyta premiera Modiego w Kanadzie ma na celu odbudowę relacji, które uległy pogorszeniu w ostatnich latach. Oba rządy zgodziły się, że priorytetem jest wznowienie wymiany handlowej i inwestycji, co ma przynieść korzyści gospodarcze obu stronom.\n\nPodczas rozmów unika się poruszania kontrowersyjnych tematów, takich jak kwestie imigracyjne czy polityka wewnętrzna. Taki pragmatyczny podejście ma umożliwić stabilizację relacji dyplomatycznych.\n\nEksperci uważają, że ta wizyta może otworzyć nowy rozdział w relacjach indyjsko-kanadyjskich. Kluczowe będzie jednak to, czy ustalenia z szczytu przełożą się na konkretne umowy handlowe i inwestycyjne w nadchodzących miesiącach.",
+        "image_query": "Modi Carney meeting",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_and_the_Prime_Minister_of_Canada%2C_Mr._Mark_Carney.jpg/960px-Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_and_the_Prime_Minister_of_Canada%2C_Mr._Mark_Carney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Wyrok Międzynarodowego Trybunału Sprawiedliwości w sprawie ludobójstwa w Mjanmie",
+        "category": "Prawo międzynarodowe",
+        "region": "Azja",
+        "summary": "MTS uznał Mjanmę za odpowiedzialną za ludobójstwo wobec Rohingyów. Wyrok ten ujawnia jednak ograniczenia prawa międzynarodowego w zakresie egzekwowania decyzji sądowych.",
+        "body": "Międzynarodowy Trybunał Sprawiedliwości wydał historyczny wyrok, uznając Mjanmę za winną ludobójstwa wobec mniejszości Rohingyów. Decyzja ta jest ważnym precedensem w prawie międzynarodowym, choć jej wdrożenie napotyka na trudności.\n\nBrak mechanizmów przymusowych w strukturze ONZ oznacza, że egzekwowanie wyroku zależy od woli politycznej państw członkowskich. Mjanma może ignorować decyzję trybunału, co podważa autorytet instytucji międzynarodowych.\n\nOrganizacje praw człowieka apelują o nałożenie nowych sankcji na Mjanmę. Podkreślają, że wyrok powinien być sygnałem dla innych państw, że przestępstwa przeciwko ludzkości nie mogą pozostać bezkarne.",
+        "image_query": "International Court of Justice",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Den_Haag_-_Vredespaleis_-_International_Court_of_Justice_-_Front_Gate.jpg/960px-Den_Haag_-_Vredespaleis_-_International_Court_of_Justice_-_Front_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Chińska wizja globalnego porządku gospodarczego na szczycie G20",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Chiny przygotowują się do prominentnej roli na szczycie G20 w Miami. Kraj ten chce promować swoją wizję przyszłości globalnego systemu ekonomicznego, konkurując z modelem zachodnim.",
+        "body": "Na nadchodzącym szczycie G20 w Miami Chiny planują przedstawić swoją wizję reformy globalnego systemu finansowego. Pekin dąży do zwiększenia roli walut lokalnych w handlu międzynarodowym i reformy instytucji takich jak MFW.\n\nChińskie władze chcą wykorzystać forum G20, by zyskać poparcie dla inicjatyw, które osłabią dominację dolara amerykańskiego. To strategiczny element szerszej rywalizacji geopolitycznej między Pekinem a Waszyngtonem.\n\nEkonomiści obserwują, czy Chiny zdołają zjednać sojuszników wśród krajów Globalnego Południa. Sukces na szczycie G20 może wpłynąć na przyszłe decyzje inwestycyjne i handlowe w skali globalnej.",
+        "image_query": "G20 summit China",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Russia%E2%80%93India%E2%80%93China_meeting_on_the_sidelines_of_the_2018_G20_summit_02.jpg/960px-Russia%E2%80%93India%E2%80%93China_meeting_on_the_sidelines_of_the_2018_G20_summit_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Erytrejczycy uciekają do gór przed intensyfikacją poboru do wojska",
+        "category": "Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "Władze Erytrei zwiększyły skalę poboru do wojska, obejmując nim nawet osoby w wieku 70 lat i uczniów. Wielu obywateli ucieka do górskich regionów, by uniknąć rekrutacji.",
+        "body": "Erytrea wprowadza coraz bardziej restrykcyjne zasady poboru do wojska, co prowadzi do masowych ucieczek obywateli. Władze celują w grupy wiekowe, które tradycyjnie były wyłączone z służby, w tym seniorów i młodzież szkolną.\n\nUciekinierzy szukają schronienia w odległych, górskich rejonach kraju, gdzie kontrola państwowa jest słabsza. Sytuacja humanitarna w tych regionach jest krytyczna, z brakiem dostępu do żywności i opieki medycznej.\n\nOrganizacje międzynarodowe apelują o natychmiastowe wstrzymanie poboru i otwarcie dialogu z władzami. Podkreślają, że polityka ta destabilizuje kraj i pogłębia kryzys uchodźczy w regionie.",
+        "image_query": "Eritrea mountains refugees",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "Nigeria: Sztuczna inteligencja zablokowała miliony ataków cybernetycznych",
+        "category": "Technologia",
+        "region": "Afryka",
+        "summary": "Po wycieku danych paszportowych, Nigeria wykorzystała sztuczną inteligencję do zablokowania milionów prób ataków cybernetycznych. Wyciek dotknął obywateli z sześciu krajów, w tym przywódców państw.",
+        "body": "Nigeryjskie służby bezpieczeństwa poinformowały, że systemy oparte na AI wykryły i zablokowały miliony prób włamań do systemów rządowych po wycieku danych paszportowych. Technologia ta okazała się kluczowa w ochronie infrastruktury krytycznej.\n\nWyciek danych objął obywateli z sześciu krajów, w tym wysokich rangą urzędników i przywódców państw. Incydent ten podważył zaufanie do bezpieczeństwa danych osobowych w regionie.\n\nEksperci ds. cyberbezpieczeństwa chwalą Nigeryę za szybkie wdrożenie zaawansowanych technologii obronnych. Wskazują jednak, że incydent ten powinien być lekcją dla innych państw afrykańskich, które muszą inwestować w cyberochronę.",
+        "image_query": "cybersecurity AI defense",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Identiqa_AuraLink_2U_edge_security_appliance.jpg/960px-Identiqa_AuraLink_2U_edge_security_appliance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      },
+      {
+        "title": "Największy średniowieczny kościół w Sudanie odkopany z piasków pustyni",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "W Sudanie odkryto największy średniowieczny kościół, który przez lata był ukryty pod piaskami pustyni. Wykopaliska w Old Dongola przywracają ważny rozdział afrykańskiej historii chrześcijańskiej.",
+        "body": "Archeolodzy w Sudanie dokonali niezwykłego odkrycia, odsłaniając ruiny największego średniowiecznego kościoła w regionie. Obiekt ten, zlokalizowany w Old Dongola, świadczy o silnych związkach kulturowych i religijnych Sudanu z resztą świata.\n\nWykopaliska prowadzone są w trudnych warunkach, ale ich wyniki są niezwykle cenne dla zrozumienia historii Afryki. Kościół ten był centrum życia religijnego i kulturalnego przez wiele stuleci.\n\nOchrona tego dziedzictwa jest priorytetem, zwłaszcza w kontekście trwającej wojny w Sudanie. Międzynarodowe organizacje kulturalne apelują o zabezpieczenie stanowiska archeologicznego przed dalszą degradacją.",
+        "image_query": "Sudan ancient church ruins",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/11/sudans-largest-medieval-church-emerges-from-the-desert-after-years-of-war/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rambles_in_Rome_-_an_arch%C3%A6ological_and_historical_guide_to_the_museums%2C_galleries%2C_villas%2C_churches%2C_and_antiquities_of_Rome_and_the_Campagna_%281887%29_%2814581466958%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Protesty przeciwko wycince drzew w Adelajdzie przed MotoGP",
+        "category": "Ekologia",
+        "region": "Australia i Oceania",
+        "summary": "W Adelajdzie wycięto około 300 drzew w parku, by zrobić miejsce na nową nawierzchnię toru wyścigowego. Protestujący zapowiadają kontynuację walki o ochronę zieleni miejskiej.",
+        "body": "W Adelajdzie doszło do kontrowersyjnej wycinki drzew w parku, co ma umożliwić przygotowanie toru do pierwszego wyścigu MotoGP w 2027 roku. Decyzja ta wywołała oburzenie wśród ekologów i mieszkańców miasta.\n\nProtestujący argumentują, że zysk ekonomiczny z wyścigów nie uzasadnia niszczenia cennych drzew, które regulują klimat miejski. Zapowiadają dalsze akcje protestacyjne i pozwy sądowe.\n\nWładze miasta bronią swojej decyzji, wskazując na korzyści turystyczne i wizerunkowe. Eksperci ds. urbanistyki sugerują, że można było znaleźć kompromis, który by zachował część zieleni, nie rezygnując z projektu sportowego.",
+        "image_query": "Adelaide parkland trees",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Flickr_-_brewbooks_-_Araucaria_heterophylla.jpg/960px-Flickr_-_brewbooks_-_Araucaria_heterophylla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-25"
+      },
+      {
+        "title": "Wyciek danych w Queensland: dotknięci ofiary i świadkowie przestępstw",
+        "category": "Bezpieczeństwo",
+        "region": "Australia i Oceania",
+        "summary": "W Queensland doszło do naruszenia bezpieczeństwa danych w Departamencie Sprawiedliwości. Prywatne informacje co najmniej 12 ofiar i świadków przestępstw zostały nieautoryzowanie odczytane.",
+        "body": "Departament Sprawiedliwości w Queensland potwierdził wyciek danych, który dotknął osoby zaangażowane w postępowania kryminalne. Wyciek objął poufne informacje, co naraża te osoby na potencjalne zagrożenia.\n\nSłużby bezpieczeństwa prowadzą śledztwo, by ustalić źródło wycieku i skalę naruszenia. Rząd stanowy zapewnia, że podjęto środki, by zapobiec dalszemu wyciekowi danych.\n\nEksperci ds. ochrony danych osobowych ostrzegają, że takie incydenty mogą podważyć zaufanie obywateli do systemu prawnego. Wymagają one wzmocnienia zabezpieczeń cyfrowych w instytucjach publicznych.",
+        "image_query": "data breach cybersecurity",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Data_breaches_by_cause.png/960px-Data_breaches_by_cause.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      },
+      {
+        "title": "Nowa Zelandia: Ostrzeżenia przed powodzią na południu kraju",
+        "category": "Klimat",
+        "region": "Australia i Oceania",
+        "summary": "Po intensywnych opadach deszczu na południu Nowej Zelandii obowiązuje ostrzeżenie przed powodzią. Mieszkańcy są proszeni o ostrożność w pobliżu rzek i cieków wodnych.",
+        "body": "Na południu Nowej Zelandii, w regionie Otago, obowiązuje ostrzeżenie przed powodzią po silnych opadach deszczu. Poziomy rzek szybko rosną, co stwarza zagrożenie dla mieszkańców i infrastruktury.\n\nSłużby ratunkowe apelują o unikanie przebywania w pobliżu cieków wodnych i monitorowanie komunikatów pogodowych. W niektórych miejscach wprowadzono zakaz kąpieli i żeglugi.\n\nKlimatologowie wskazują, że takie ekstremalne zjawiska pogodowe stają się coraz częstsze w regionie. Wymagają one od władz inwestycji w infrastrukturę przeciwpowodziową i edukację społeczeństwa.",
+        "image_query": "New Zealand flood warning",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/weather/3174277/southlanders-urged-to-be-careful-around-rivers-and-waterways",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Flooding_in_New_Zealand_%28MODIS_2025-05-12%29.jpg/960px-Flooding_in_New_Zealand_%28MODIS_2025-05-12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-27"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Negocjacje w sprawie rozejmu świątecznego w Ukrainie nabierają te",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Strzelanina w meczecie w Milwaukee – ofiary i reakcje przywódców",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Premier Modi spotyka protestujących Sikhow w Toronto",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: UE przyjmuje kluczową umowę w sprawie cyfrowego euro",
+      "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "International Railway Journal: Alstom wygrywa kontrakt na system peoplemover w lotnisku CDG w Pa",
+      "url": "https://www.railjournal.com/regions/europe/alstom-wins-e1-2bn-paris-cdg-airport-peoplemover-contract/"
+    },
+    {
+      "title": "Monochrome Watches: Vacheron Constantin FiftySix – szara wersja klasycznego kalendarz",
+      "url": "https://monochrome-watches.com/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Magnetyczne burze gwiazdowe mogą być przyczyną powstania Ziemi",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "title": "Ars Technica: Discord przechodzi na klienta Rust – co to oznacza dla użytkownik",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "title": "Al Jazeera: Puigdemont wraca do Katalonii w cieniu słabnącej pozycji separaty",
+      "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Dzieci w Niemczech zachowują złotą biżuterię wartą 28 000 euro",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Von der Leyen wyklucza trzecią kadencję na czele Komisji Europejs",
+      "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Senat USA przegłosował ustawę budżetową, unikając paraliżu rządu",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Miliony Amerykanów bez dostępu do kont emerytalnych przez awarię ",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+    },
+    {
+      "title": "NPR News: Losowanie Mistrzostw Świata Kobiet w Piłce Nożnej 2027: USA trafi",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+    },
+    {
+      "title": "BBC Latin America: Kryzys zdrowia psychicznego na Kubie na tle blokady USA",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Prezydent Kolumbii: helikopter był celem ataku drona",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Sąd w Argentynie blokuje odwołanie od wyroku w sprawie kryptowalu",
+      "url": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Kanada i Indie naprawiają relacje handlowe podczas wizyty Modiego",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Wyrok Międzynarodowego Trybunału Sprawiedliwości w sprawie ludobó",
+      "url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Chińska wizja globalnego porządku gospodarczego na szczycie G20",
+      "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Erytrejczycy uciekają do gór przed intensyfikacją poboru do wojsk",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Nigeria: Sztuczna inteligencja zablokowała miliony ataków cyberne",
+      "url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Największy średniowieczny kościół w Sudanie odkopany z piasków pu",
+      "url": "http://www.africanews.com/2026/12/11/sudans-largest-medieval-church-emerges-from-the-desert-after-years-of-war/"
+    },
+    {
+      "title": "ABC News Australia: Protesty przeciwko wycince drzew w Adelajdzie przed MotoGP",
+      "url": "https://www.abc.net.au/news/2026-12-12/sa-parklands-trees-cut-amid-protest-traders-challenges/107492658"
+    },
+    {
+      "title": "ABC News Australia: Wyciek danych w Queensland: dotknięci ofiary i świadkowie przestę",
+      "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+    },
+    {
+      "title": "Radio New Zealand: Nowa Zelandia: Ostrzeżenia przed powodzią na południu kraju",
+      "url": "https://www.rnz.co.nz/news/weather/3174277/southlanders-urged-to-be-careful-around-rivers-and-waterways"
+    }
+  ],
+  "issue_number": 19
+}
