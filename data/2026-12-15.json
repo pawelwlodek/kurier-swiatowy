@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-15",
+  "editorial_lead": "Światowy dzień wypełniony intensywnymi debatami na szczycie G20, nowymi inicjatywami technologicznymi i dramatycznymi wydarzeniami, od katastrofy w Serbii po przełomowe odkrycia astronomiczne.",
+  "top5": [
+    {
+      "title": "Szczyt G20 w Miami: Trump i branding w centrum uwagi",
+      "category": "International Relations",
+      "region": "North America",
+      "summary": "Prezydent USA Donald Trump wykorzystał G20 do promocji własnej marki, organizując spotkanie na swoim ośrodku golfowym. Spotkanie zakończyło się przekazaniem prezydencji G20 Wielkiej Brytanii.",
+      "body": "Podczas trwania szczytu w Miami, Trump National Doral stał się nieformalnym centrum wydarzeń, przyciągając uwagę mediów i uczestników. Prezydent wykorzystał okazję, by podkreślić amerykańskie osiągnięcia w rolnictwie, obronie i lotnictwie, obiecując obniżenie taryf. Ostatni dzień rozmów zapowiadał płynne przekazanie przywództwa nad G20 nowemu gospodararzowi – Wielkiej Brytanii, co ma kształtować agendę na kolejny rok.",
+      "image_query": "G20 summit Miami",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Putin twierdzi, że wojna w Ukrainie nie była inwazją",
+      "category": "Diplomacy",
+      "region": "Europe",
+      "summary": "Prezydent Rosji w swoim wystąpieniu na szczycie G20 podkreślił, że działania w Ukrainie nie stanowią inwazji. Zarzucił zachodnim sankcjom deindustrializację Europy.",
+      "body": "W trakcie transmisji wideo, Putin odrzucił międzynarodowe oskarżenia o agresję, argumentując, że operacje militarne mają charakter obronny. Jednocześnie wskazał na negatywne skutki sankcji, które, według niego, doprowadziły do spadku produkcji przemysłowej w Europie. Jego wypowiedź wywołała liczne reakcje w mediach i dalsze dyskusje na temat przyszłości konfliktu.",
+      "image_query": "Putin G20 speech",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
+      "image_url": "",
+      "id": "art-2"
+    },
+    {
+      "title": "Nowy projekt banknotów euro z motywem ptaków i rzek",
+      "category": "Economy/Finance",
+      "region": "Europe",
+      "summary": "Europejski Bank Centralny przedstawił pierwszą poważną modernizację banknotów euro, uwzględniającą motywy przyrody. Nowe projekty mogą trafić do obiegu już na początku lat 30. XXI wieku.",
+      "body": "Projekt zakłada wprowadzenie nowych zabezpieczeń oraz odświeżonego designu, w którym na banknotach pojawią się charakterystyczne ptaki i rzeki reprezentujące różne regiony UE. Zmiany mają zwiększyć odporność na fałszerstwa i odświeżyć wizerunek wspólnej waluty. Eksperci przewidują, że nowa emisja przyczyni się do większego zaufania konsumentów do euro.",
+      "image_query": "new euro banknotes design",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Tragiczna eksplozja w fabryce materiałów wybuchowych w Baric, Serbia",
+      "category": "Disaster",
+      "region": "Europe",
+      "summary": "W sobotę w fabryce w Baric wybuchła potężna eksplozja, w wyniku której zginęło co najmniej 14 osób. Przyczyny zdarzenia nadal nie są znane, a śledztwo trwa.",
+      "body": "Eksplozja wstrząsnęła małym miastem Baric, pozostawiając mieszkańców w żałobie i szukających odpowiedzi. Władze serbskie rozpoczęły dochodzenie, rozważając możliwość sabotażu, błędu ludzkiego lub awarii technicznej. Trzy dni żałoby zostały ogłoszone, a społeczność międzynarodowa wyraziła solidarność z ofiarami.",
+      "image_query": "Serbian factory explosion",
+      "sources": [
+        "France 24 Europe",
+        "Deutsche Welle Europe"
+      ],
+      "source_url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "CEO Anthropic przyznaje, że nie rozumie działania modeli AI",
+      "category": "Technology",
+      "region": "North America",
+      "summary": "Dyrektor Anthropic, Dario Amodei, przyznał, że twórcy sztucznej inteligencji nie mają pełnej wiedzy o tym, jak ich modele funkcjonują. Porównuje proces uczenia się AI do uprawy roślin, a nie projektowania mostów.",
+      "body": "W wywiadzie dla BBC, Amodei wyraził zaniepokojenie rosnącą złożonością modeli językowych, które coraz trudniej jest przewidzieć. Stwierdził, że brak pełnej przejrzystości może prowadzić do nieprzewidzianych konsekwencji w zastosowaniach komercyjnych. Eksperci podkreślają potrzebę dalszych badań nad interpretowalnością i bezpieczeństwem AI.",
+      "image_query": "Anthropic AI research",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Tissot PRX Automatic Chronograph w nowej gradientowo-niebieskiej wersji",
+      "category": "Watch Design",
+      "region": "Switzerland",
+      "summary": "Tissot wprowadził limitowaną edycję PRX Automatic Chronograph z niebieskim, gradientowym tarczą w stylu „waffle”. Model łączy klasyczną estetykę z nowoczesnym wykończeniem.",
+      "body": "Nowa wersja PRX zachwyca unikalnym połączeniem niebieskiego gradientu i charakterystycznego wzoru kratki, które przyciągają miłośników mikrobrandów. Zegarek wyposażony jest w automatyczny mechanizm chronografu, zapewniający precyzyjny pomiar czasu. Limitowana edycja ma być dostępna w wybranych butikach, co podnosi jej atrakcyjność kolekcjonerską.",
+      "image_query": "Tissot PRX blue waffle dial",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/tissot-prx-automatic-chronograph-gradient-blue-waffle-dial-t1374271104101-integrated-bracelet-accessible-review-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Hipotetyczna planeta X2 – potencjalny gigant poza Neptunem",
+      "category": "Astronomy",
+      "region": "Global",
+      "summary": "Naukowcy sugerują, że w odległej części Układu Słonecznego może istnieć planeta o masie dwukrotnie większej od Ziemi. Obiekt, nazwany tymczasowo Planet X2, mógłby wyjaśniać nietypowe orbity lodowych ciał transneptunowych.",
+      "body": "Symulacje komputerowe wskazują, że dodatkowa masa w zewnętrznej części Układu może stabilizować niektóre orbitujące obiekty, które dotychczas były trudne do wyjaśnienia. Badacze planują dalsze obserwacje przy użyciu teleskopów podczerwieni, aby potwierdzić obecność takiego ciała. Odkrycie miałoby istotny wpływ na naszą wiedzę o formowaniu się planet w systemach gwiezdnych.",
+      "image_query": "hypothetical Planet X2",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Krytyczna luka w systemie Windows – NemesIIS nadal atakowana",
+      "category": "Cybersecurity",
+      "region": "Global",
+      "summary": "Jedna z najpoważniejszych podatności w systemie Windows, znana jako NemesIIS, wciąż jest wykorzystywana przez cyberprzestępców. Luka umożliwia zdalne wykonanie kodu i eskalację uprawnień.",
+      "body": "Mimo że Microsoft wydał poprawki, wiele systemów pozostaje niezałatanych, co zwiększa ryzyko masowych ataków. Eksperci zalecają natychmiastowe zastosowanie najnowszych aktualizacji oraz wprowadzenie dodatkowych warstw ochrony, takich jak monitorowanie zachowań aplikacji. Długotrwałe zagrożenie podkreśla potrzebę stałego monitorowania i szybkiego reagowania na nowe podatności.",
+      "image_query": "Windows vulnerability NemesIIS",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Malajski East Coast Rail Link – pierwsza faza otwarta",
+      "category": "Rail Transport",
+      "region": "Asia",
+      "summary": "Nowa linia kolejowa 523 km łączy Gombak z Kota Bharu, przyspieszając transport wschodniego wybrzeża Malezji. Projekt został ukończony przed terminem, co jest ważnym krokiem w rozwoju infrastruktury kraju.",
+      "body": "East Coast Rail Link ma na celu zwiększenie pojemności przewozowej oraz skrócenie czasu podróży między północą a południem Malezji. Inwestycja przyczyni się do rozwoju regionalnego, wspierając turystykę i handel. Władze planują dalsze etapy, które połączą linię z istniejącą siecią kolejową, tworząc kompleksowy system transportowy.",
+      "image_query": "East Coast Rail Link Malaysia",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/regions/asia/malaysia-opens-first-phase-of-east-coast-rail-link/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Niemiecka reforma transplantologii: Dlaczego pacjenci czekają dłużej?",
+        "category": "Zdrowie",
+        "region": "Europa",
+        "summary": "Niemcy utrzymują surowe przepisy zakazujące pobierania organów po śmierci krążeniowej, co prowadzi do dłuższych czasów oczekiwania na przeszczepy. Eksperci wskazują, że liberalizacja tych zasad, podobnie jak w Wielkiej Brytanii czy Francji, mogłaby znacząco zwiększyć liczbę dostępnych organów.",
+        "body": "Niemiecki system transplantologiczny opiera się na modelu w pełni dobrowolnym, w którym pobieranie organów jest dozwolone wyłącznie po stwierdzeniu śmierci mózgowej. Taka regulacja prawna, choć chroni wolę dawcy, sprawia, że Niemcy notują znacznie niższe wskaźniki donacji niż kraje sąsiednie, takie jak Hiszpania czy Włochy, gdzie dopuszcza się pobieranie po śmierci krążeniowej. W rezultacie tysiące pacjentów na listach oczekujących umiera, zanim uda się im znaleźć odpowiedni dawca.\n\nKrytycy obecnego systemu argumentują, że restrykcyjność przepisów jest przestarzała i nieadekwatna do współczesnych możliwości medycznych. W krajach, które zezwalają na pobieranie organów od dawców po śmierci krążeniowej, odnotowuje się wyższą liczbę udanych transplantacji, co przekłada się na ratowanie większej liczby istnień ludzkich. Dyskusja nad zmianą prawa nabiera tempa, szczególnie w obliczu rosnącej listy oczekujących na nerki, wątroby i serca.\n\nEksperci medyczni podkreślają, że wprowadzenie mechanizmu domniemanej zgody lub liberalizacja przepisów dotyczących śmierci krążeniowej wymagałoby szerokiej debaty społecznej i edukacyjnej. Niemniej jednak, dane z innych europejskich państw sugerują, że zmiana podejścia mogłaby odwrócić negatywny trend w niemieckiej transplantologii i skrócić czas oczekiwania na ratujące życie zabiegi.",
+        "image_query": "organ donation hospital",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Szwedzka kolej podziemna West Link zwiększa przepustowość w Göteborgu",
+        "category": "Infrastruktura",
+        "region": "Europa",
+        "summary": "Szwecja otworzyła pierwszą fazę projektu West Link, tunelu kolejowego pod centrum Göteborga. Nowa infrastruktura ma znacząco zwiększyć pojemność połączeń podmiejskich i odciążyć zatłoczone linie miejskie.",
+        "body": "Otwarcie pierwszej fazy projektu West Link stanowi kamień milowy w rozwoju szwedzkiej infrastruktury transportowej. Tunel pod centralną częścią Göteborga pozwala na wydłużenie pociągów i zwiększenie częstotliwości kursowania składów, co jest kluczowe dla rosnącej metropolii. Inwestycja ta ma na celu rozwiązanie chronicznych problemów z przepełnieniem na głównych trasach podmiejskich.\n\nProjekt West Link jest częścią szerszej strategii modernizacji sieci kolejowej w regionie Västra Götaland. Dzięki nowemu tunelowi pociągi mogą omijać wąskie gardła na powierzchni, co przekłada się na punktualność i komfort pasażerów. Szwedzkie władze transportowe podkreślają, że inwestycja ta jest zgodna z celami zrównoważonego rozwoju i promocji transportu publicznego jako alternatywy dla ruchu samochodowego.\n\nEksperci oceniają, że sukces pierwszej fazy otwiera drogę do dalszych etapów rozbudowy sieci kolejowej w Szwecji. Zwiększona przepustowość w Göteborgu może stać się modelem dla innych dużych miast w Skandynawii, borykających się z podobnymi wyzwaniami demograficznymi i urbanistycznymi. Projekt ten jest również przykładem skutecznej współpracy między rządem centralnym a samorządami lokalnymi w realizacji dużych inwestycji infrastrukturalnych.",
+        "image_query": "underground railway tunnel",
+        "sources": [
+          "International Railway Journal"
+        ],
+        "source_url": "https://www.railjournal.com/passenger/main-line/swedens-west-link-phase-1-opens/",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Frankfurt RheinMain jako Światowa Stolica Projektowania 2026",
+        "category": "Kultura",
+        "region": "Europa",
+        "summary": "Frankfurt RheinMain przyjęło tytuł Światowej Stolicy Projektowania na 2026 rok, promując ideę „demokratycznego” designu. Wydarzenie skupia się na jedności w obliczu konfliktów politycznych oraz adaptacji do zmieniającego się środowiska i gospodarki.",
+        "body": "Tytuł Światowej Stolicy Projektowania nadany przez Światową Organizację Projektowania (WDO) stawia Frankfurt RheinMain w centrum globalnej dyskusji o roli designu w społeczeństwie. Tegoroczna edycja koncentruje się na temacie „demokratycznego” designu, który ma służyć wszystkim warstwom społecznym, a nie tylko elitom. Organizatorzy podkreślają, że design może być narzędziem budowania mostów między różnymi grupami społecznymi i politycznymi.\n\nPodczas trwających wydarzeń omawiano kwestie adaptacji do zmieniającego się otoczenia, w tym wyzwań klimatycznych i gospodarczych. Projektanci i urbaniści z całego świata dyskutowali o tym, jak tworzyć przestrzenie publiczne, które są odporne na kryzysy i sprzyjają włączeniu społecznemu. Frankfurt, dzięki swojej pozycji finansowej i technologicznej, jest idealnym miejscem do testowania nowych koncepcji projektowych.\n\nWydarzenie to przyciągnęło uwagę mediów i specjalistów, podkreślając rosnącą wagę designu w kształtowaniu przyszłości miast. Inicjatywa ta nie tylko promuje lokalną kulturę projektową, ale również pozycjonuje region jako lidera w dziedzinie zrównoważonego rozwoju i innowacji społecznych. Sukces Frankfurtu może zainspirować inne miasta europejskie do integracji designu w polityce miejskiej.",
+        "image_query": "modern city architecture design",
+        "sources": [
+          "Dezeen"
+        ],
+        "source_url": "https://www.dezeen.com/2026/12/15/frankfurt-rheinmain-democratic-design-as-world-design-capital/",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Sąd Najwyższy USA utrzymuje przepisy o Dziesięciu Przykazaniach w szkołach",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Sąd Najwyższy Stanów Zjednoczonych zaskakująco utrzymał w mocy przepisy stanowe wymagające umieszczania Dziesięciu Przykazaniach w publicznych szkołach w Teksasie i Luizjanie. Decyzja ta wywołuje spory o granice separacji kościoła i państwa w edukacji.",
+        "body": "Decyzja Sądu Najwyższego USA, która utrzymuje w mocy przepisy o obecności Dziesięciu Przykazaniach w salach lekcyjnych, jest odbierana jako zaskakująca przez prawników i komentatorów. W Teksasie ustawa wymaga umieszczania konkretnego, królewsko-jakubowego przekładu tekstu, co podkreśla religijny charakter regulacji. Przeciwnicy decyzji argumentują, że narusza ona konstytucyjną zasadę świeckości państwa w sferze edukacji publicznej.\n\nSprawa ta dotyka głębokich podziałów ideologicznych w amerykańskim społeczeństwie, gdzie kwestia obecności symboli religijnych w przestrzeni publicznej jest przedmiotem wieloletnich sporów. Utrzymanie przepisów w dwóch dużych stanach może otworzyć drogę do podobnych regulacji w innych częściach kraju, co wywoła dalsze procesy sądowe. Dla zwolenników decyzji, jest to potwierdzenie dziedzictwa moralnego i historycznego, które powinno być widoczne w szkołach.\n\nEksperci prawni wskazują, że wyrok ten może mieć daleko idące konsekwencje dla interpretacji Pierwszej Poprawki Konstytucji USA. Niezależnie od intencji legislatorów, obecność religijnych tekstów w szkołach publicznych może być postrzegana jako faworyzowanie jednej tradycji religijnej nad innymi. Sprawa ta pozostaje jednym z najbardziej polarizujących tematów w amerykańskim dyskursie publicznym.",
+        "image_query": "US Supreme Court building",
+        "sources": [
+          "NPR"
+        ],
+        "source_url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Czujniki neutronów kosmicznych jako narzędzie w walce z suszą",
+        "category": "Nauka",
+        "region": "Ameryka Północna",
+        "summary": "Nowa technologia oparta na czujnikach neutronów kosmicznych pozwala precyzyjnie mierzyć wilgotność gleby. Jest to kluczowe narzędzie dla rolnictwa i zarządzania kryzysami suszy oraz odbudowy po pożarach lasów.",
+        "body": "Czujniki neutronów kosmicznych, które jeszcze niedawno wydawały się elementem science-fiction, stają się praktycznym narzędziem w rękach naukowców i rolników. Technologia ta pozwala na nieinwazyjne i precyzyjne pomiar wilgotności gleby na dużych obszarach, co jest niezwykle cenne w warunkach rosnącej zmienności klimatu. Dane pozyskiwane w ten sposób pomagają w optymalizacji nawadniania i prognozowaniu plonów.\n\nW kontekście odbudowy terenów po pożarach lasów, czujniki te umożliwiają monitorowanie regeneracji ekosystemów i dostępności wody dla nowych nasadzeń. W regionach dotkniętych suszą, takich jak zachodnie stany USA, technologia ta wspiera zarządzanie zasobami wodnymi, które stają się coraz bardziej ograniczone. Dzięki niej można podejmować bardziej świadome decyzje dotyczące użycia wody w rolnictwie.\n\nWdrożenie tej technologii ma potencjał, aby zrewolucjonizować zarządzanie zasobami naturalnymi w Ameryce Północnej. Koszty operacyjne czujników są stosunkowo niskie w porównaniu z korzyściami płynącymi z precyzyjnego monitoringu środowiska. Naukowcy przewidują, że w najbliższych latach technologia ta zostanie szeroko zastosowana w programach adaptacji do zmian klimatu.",
+        "image_query": "soil moisture sensor field",
+        "sources": [
+          "NPR"
+        ],
+        "source_url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Zgon szefa Raoni Metuktire, globalnego symbolu walki o Amazonię",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Zmarł szef Raoni Metuktire, który przez dekady był międzynarodowym symbolem walki o ochronę Amazonii i praw rdzennych. Jego śmierć wywołuje refleksję nad stanem środowiska i losami ludów tubylczych w Ameryce Południowej.",
+        "body": "Śmierć szefa Raoni Metuktire w wieku 94 lat to koniec ery dla globalnego ruchu na rzecz ochrony środowiska i praw ludów rdzennych. Raoni stał się rozpoznawalną postacią na arenie międzynarodowej, angażując się w kampanie przeciwko wylesianiu Amazonii i eksploatacji zasobów naturalnych. Jego działalność przyciągnęła uwagę przywódców politycznych i organizacji ekologicznych z całego świata.\n\nRaoni Metuktire był nie tylko liderem swojego ludu, ale też ambasadorem sprawiedliwości klimatycznej. Jego wystąpienia na forach międzynarodowych, w tym na konferencjach klimatycznych, podkreślały zależność między ochroną lasów deszczowych a stabilnością klimatu globalnego. Jego głos był kluczowy w budowaniu świadomości na temat roli Amazonii jako „płuc planety”.\n\nPo jego śmierci organizacje ekologiczne i przedstawiciele ludów rdzennych wyrażają smutek, ale deklarują kontynuację jego dzieła. W obliczu rosnących zagrożeń dla Amazonii, dziedzictwo Raoni pozostaje inspiracją do dalszej walki o ochronę środowiska i poszanowanie praw człowieka. Jego życie jest przypomnieniem o konieczności integracji wiedzy tradycyjnej z nowoczesnymi rozwiązaniami ekologicznymi.",
+        "image_query": "indigenous leader portrait",
+        "sources": [
+          "NPR"
+        ],
+        "source_url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Wenezuela: Największy w historii amnestyjny akt dla więźniów politycznych",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "P.o. prezydenta Wenezueli Delcy Rodríguez ogłosiła ułaskawienie ponad 1000 osób związanych z konfliktem politycznym. Jest to największa amnestia w historii kraju, obejmująca również ponad 300 osób pozostających w areszcie.",
+        "body": "Decyzja o ułaskawieniu ponad tysiąca osób w Wenezueli jest postrzegana jako znaczący gest polityczny, który może wpłynąć na dynamikę wewnętrznych napięć w kraju. Delcy Rodríguez, pełniąca funkcję p.o. prezydenta, nazwała to wydarzenie „największą amnestią w historii” Wenezueli. Ułaskawienie obejmuje osoby skazane lub oskarżone w związku z protestami i konfliktami politycznymi, które trwają od lat.\n\nRuch ten może być interpretowany jako próba stabilizacji sytuacji społecznej i politycznej przed nadchodzącymi wyborami lub w odpowiedzi na presję międzynarodową. Uwolnienie więźniów politycznych może poprawić wizerunek rządu w oczach organizacji praw człowieka i społeczności międzynarodowej. Jednak krytycy zwracają uwagę, że amnestia nie rozwiązuje fundamentalnych problemów strukturalnych w systemie prawnym i politycznym Wenezueli.\n\nRodziny uwolnionych osób wyrażają ulgę, ale apelują o dalsze reformy gwarantujące wolności obywatelskie. Obserwatorzy uważają, że ten krok może otworzyć drogę do dialogu politycznego, choć jego długofalowe skutki pozostają niepewne. Wenezuelskie społeczeństwo, zmęczone latami kryzysu, czeka na konkretne zmiany, które przełożą się na poprawę warunków życia.",
+        "image_query": "venezuela political protest",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Urugwaj i Boliwia podpisują umowę o usługach lotniczych",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Na szczycie Urupabol w Tarija Urugwaj i Boliwia podpisały umowę o usługach lotniczych. Prezydent Urugwaju zaproponował również utworzenie trójstronnego forum nawigacyjnego i portowego z udziałem Paragwaju.",
+        "body": "Podpisanie umowy o usługach lotniczych między Urugwajem a Boliwią jest kolejnym krokiem w kierunku integracji gospodarczej i transportowej w regionie Ameryki Południowej. Umowa ta ma ułatwić ruch pasażerski i towarowy między dwoma krajami, co może stymulować handel i turystykę. Jest to przykład wzmacniania więzi regionalnych poza ramami tradycyjnych bloków gospodarczych.\n\nInicjatywa prezydenta Yamandú Orsi dotycząca utworzenia trójstronnego forum z Paragwajem wskazuje na dążenie do głębszej współpracy infrastrukturalnej. Wspólne zarządzanie nawigacją i portami może zwiększyć efektywność logistyczną w regionie, który ma ograniczony dostęp do oceanów. Taka kooperacja może przyciągnąć inwestycje zagraniczne i poprawić konkurencyjność lokalnych firm.\n\nEkonomiści oceniają, że takie bilateralne i trilateralne porozumienia są kluczowe dla rozwoju Ameryki Południowej w obliczu globalnych wyzwań. Zwiększenie przepustowości transportowej może przyspieszyć integrację rynków i poprawić dostępność dóbr dla konsumentów. Region ten coraz częściej stawia na innowacyjne rozwiązania logistyczne, aby przezwyciężyć bariery geograficzne.",
+        "image_query": "airplane cargo logistics",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/14/uruguay-and-bolivia-sign-air-services-agreement-at-urupabol-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Kryzys zdrowia psychicznego na Kubie w obliczu blokady",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Polityka „maksymalnej presji” administracji USA pogłębia kryzys energetyczny na Kubie, co prowadzi do załamania systemu zdrowia psychicznego. Mieszkańcy wyspy borykają się z ekstremalnym stresem i brakiem dostępu do podstawowej opieki medycznej.",
+        "body": "Sytuacja na Kubie staje się coraz bardziej krytyczna, ponieważ polityka sankcyjna Stanów Zjednoczonych prowadzi do nasilenia się kryzysu energetycznego. Brak stabilnego dostępu do prądu wpływa bezpośrednio na działanie szpitali i klinik, w tym tych specjalizujących się w psychiatrii. Mieszkańcy Kuby doświadczają chronicznego stresu wynikającego z niepewności codziennego życia, co przekłada się na wzrost przypadków depresji i lęku.\n\nSystem opieki zdrowotnej, który kiedyś był chwalony za swoją dostępność, teraz boryka się z brakiem leków, sprzętu i wykwalifikowanego personelu, który często emigruje w poszukiwaniu lepszych warunków. Zdrowie psychiczne staje się priorytetem, który jest ignorowany na rzecz walki o przetrwanie fizyczne. Rodziny i społeczności lokalne próbują kompensować braki w systemie, ale ich zasoby są ograniczone.\n\nEksperci ds. zdrowia publicznego ostrzegają, że długotrwały stres i brak wsparcia psychologicznego mogą mieć katastrofalne skutki dla społeczeństwa kubańskiego. Sytuacja ta ilustruje, jak polityka zagraniczna może mieć bezpośredni i destrukcyjny wpływ na zdrowie ludności cywilnej. Międzynarodowe organizacje humanitarne apelują o złagodzenie sankcji, aby umożliwić dostarczenie pomocy medycznej i psychologicznej.",
+        "image_query": "cuba city street life",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Młodzi Indusi ryzykują majątki na rynku pochodnych",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Coraz więcej młodych Indusów angażuje się w handel na rynku instrumentów pochodnych, traktując go jako drogę do szybkiego zysku. Wielu z nich ponosi jednak poważne straty finansowe, ucząc się kosztów wysokiego ryzyka.",
+        "body": "W Indiach obserwuje się rosnący trend, w którym młode pokolenie traktuje rynek instrumentów pochodnych jako sposób na szybkie wzbogacenie się. Dostępność aplikacji do handlu i niska bariera wejścia przyciągają setki tysięcy nowych inwestorów, którzy często nie mają wystarczającej wiedzy o ryzyku związanym z dźwignią finansową. Media społecznościowe pełnią rolę nieformalnych doradców, promując agresywne strategie inwestycyjne.\n\nWyniki tego zjawiska bywają dramatyczne. Wielu młodych ludzi traci oszczędności życia, a w skrajnych przypadkach popada w długi, które są trudne do spłacenia. Edukacja finansowa w Indiach nie nadąża za rozwojem rynku, co prowadzi do masowych strat wśród początkujących traderów. Rząd i regulatorzy rynku starają się zwiększać świadomość, ale skala problemu jest ogromna.\n\nEkonomiści ostrzegają, że taki model inwestowania może destabilizować finanse osobiste milionów rodzin. Zamiast budować długoterminowe portfele, młodzi Indusi grają na krótką metę, co jest nieodpowiednie dla rynku o tak dużej zmienności. Potrzebna jest kompleksowa reforma edukacji finansowej, aby chronić młodych inwestorów przed pułapką szybkiego zysku.",
+        "image_query": "stock market trading screen",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Wybuch w kopalni węgla w Indiach: Setki osób mogą być uwięzione",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Do śmiertelnego wybuchu doszło w indyjskiej kopalni węgla, prawdopodobnie spowodowanym nagromadzeniem gazu metanu. Wstępne ustalenia wskazują, że w kopalni może znajdować się wielu górników, co budzi obawy o ich los.",
+        "body": "Wybuch w indyjskiej kopalni węgla jest kolejnym tragicznym zdarzeniem, które podkreśla problemy z bezpieczeństwem pracy w sektorze wydobywczym tego kraju. Wstępne śledztwo sugeruje, że przyczyną katastrofy było nagromadzenie gazu metanu podczas procesu wydobycia. Tego typu wypadki są niestety częste w Indiach, gdzie standardy bezpieczeństwa bywają niedostatecznie egzekwowane.\n\nObawy rosną, ponieważ w momencie wybuchu w kopalni mogło przebywać wielu górników. Operacje ratunkowe są utrudnione przez ryzyko kolejnych wybuchów i zapadania się tuneli. Historia tej kopalni jest tragiczna, ponieważ w 1958 roku doszło tu do katastrofy, w której zginęło co najmniej 175 osób. Powtórzenie się tak poważnego incydentu po tylu latach wskazuje na systemowe problemy.\n\nRząd indyjski i organizacje związkowe apelują o pilną modernizację infrastruktury kopalnianej i wzmocnienie kontroli nad przestrzeganiem przepisów BHP. W obliczu rosnącego zapotrzebowania na energię, sektor wydobywczy musi znaleźć równowagę między produkcją a bezpieczeństwem pracowników. Katastrofa ta wywołała falę oburzenia w społeczeństwie indyjskim, które domaga się sprawiedliwości i reform.",
+        "image_query": "coal mine rescue operation",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-20"
+      },
+      {
+        "title": "Atak na pracowników kampanii szczepień przeciwko polio w Pakistanie",
+        "category": "Zdrowie",
+        "region": "Azja",
+        "summary": "Zbrojni napastnicy zabili dwóch pracowników prowadzących kampanię szczepień przeciwko polio w Pakistanie. Atak ten jest drugim od rozpoczęcia kampanii i jest związany z szerzącą się dezinformacją o szczepionkach.",
+        "body": "Zabójstwo pracowników kampanii szczepień przeciwko polio w Pakistanie jest kolejnym przykładem tego, jak dezinformacja i ekstremizm zagrażają zdrowiu publicznemu. W wiejskich regionach Pakistanu krążą fałszywe teorie spiskowe, zgodnie z którymi szczepionki mają na celu sterylizację muzułmanów. Taka narracja, promowana przez radykalne grupy, prowadzi do nienawiści i przemocy wobec personelu medycznego.\n\nKampania szczepień jest kluczowa dla eliminacji polio, choroby, która wciąż stanowi zagrożenie w niektórych częściach świata. Ataki na pracowników utrudniają osiągnięcie odporności stadnej i narażają dzieci na ryzyko zakażenia. Organizacje zdrowia publicznego apelują o ochronę personelu medycznego i walkę z dezinformacją za pomocą edukacji i dialogu.\n\nSytuacja ta ilustruje złożoność wyzwań zdrowotnych w regionie, gdzie bariery kulturowe i polityczne nakładają się na problemy logistyczne. Władze pakistańskie muszą podjąć zdecydowane działania, aby chronić pracowników kampanii i budować zaufanie społeczności lokalnych. Bez tego, walka z polio może zostać opóźniona o kolejne lata, co będzie miało tragiczne konsekwencje dla zdrowia dzieci.",
+        "image_query": "vaccination campaign workers",
+        "sources": [
+          "Deutsche Welle"
+        ],
+        "source_url": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Nigeria drugim najniebezpieczniejszym krajem konfliktowym na świecie",
+        "category": "Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "Raport wskazuje, że Nigeria stała się drugim najniebezpieczniejszym krajem na świecie pod względem konfliktów, zaraz po Ukrainie. Wzrost przemocy budzi obawy przed styczniowymi wyborami prezydenckimi w 2027 roku.",
+        "body": "Wzrost przemocy w Nigerii jest alarmującym sygnałem dla stabilności regionu Afryki Zachodniej. Raporty międzynarodowe plasują ten kraj na drugim miejscu pod względem liczby ofiar konfliktów, co jest bezpośrednio związane z działaniem grup rebelianckich, bandytów i ekstremistów. Sytuacja jest szczególnie napięta w północnych i środkowych częściach kraju, gdzie dochodzi do regularnych ataków na wioski i infrastrukturę.\n\nNadchodzące wybory prezydenckie w 2027 roku stanowią dodatkowe wyzwanie, ponieważ napięcia polityczne mogą eskalować przemoc. Partie polityczne często wykorzystują narrację bezpieczeństwa do mobilizacji elektoratu, co może prowadzić do dalszej polaryzacji społeczeństwa. Bezpieczeństwo wyborcze staje się priorytetem, ale zasoby policyjne są niewystarczające do opanowania sytuacji.\n\nMiędzynarodowa społeczność apeluje o wsparcie dla nigerijskich władz w walce z przestępczością zorganizowaną i ekstremizmem. Konieczne jest również inwestowanie w rozwój gospodarczy i edukację, aby zmniejszyć przyczyny konfliktów. Nigeria, jako największa gospodarka Afryki, odgrywa kluczową rolę w stabilności kontynentu, a jej problemy mają wpływ na cały region.",
+        "image_query": "african conflict zone",
+        "sources": [
+          "BBC"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "ONZ wycofuje ostatnie siły wojskowe z Sahary Zachodniej",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Misja ONZ w Saharze Zachodniej (MINURSO) zakończyła wycofanie wszystkich pozostałych obserwatorów wojskowych. Decyzja ta nastąpiła po niewygaśnięciu mandatu przez Radę Bezpieczeństwa w październiku.",
+        "body": "Wycofanie sił ONZ z Sahary Zachodniej oznacza nowy rozdział w długotrwałym konflikcie terytorialnym w tym regionie. Misja MINURSO, która działała od dekad, została rozwiązana po decyzji Rady Bezpieczeństwa o niewygaśnięciu mandatu. To wydarzenie ma istotne konsekwencje dla bezpieczeństwa i dyplomacji w Afryce Północnej.\n\nBrak obecności międzynarodowych obserwatorów może zwiększyć ryzyko eskalacji napięć między Marokiem a Frontem Polisario. Strony konfliktu będą musiały polegać na własnych mechanizmach bezpieczeństwa, co może prowadzić do nowych incydentów. Społeczność międzynarodowa będzie musiała znaleźć nowe sposoby monitorowania sytuacji i wspierania procesu pokojowego.\n\nEkspertzy ds. bezpieczeństwa ostrzegają, że wycofanie sił ONZ może destabilizować region, który już boryka się z problemami migracyjnymi i terrorystycznymi. Konieczne jest natychmiastowe podjęcie działań dyplomatycznych, aby zapobiec eskalacji konfliktu. Sahary Zachodnia pozostaje jednym z najbardziej zaciętych sporów terytorialnych na świecie, a jej rozwiązanie wymaga zaangażowania wszystkich zainteresowanych stron.",
+        "image_query": "un peacekeeping mission",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/15/un-withdraws-all-remaining-military-personnel-from-western-sahara/",
+        "image_url": "",
+        "id": "art-23"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Szczyt G20 w Miami: Trump i branding w centrum uwagi",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Putin twierdzi, że wojna w Ukrainie nie była inwazją",
+      "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Nowy projekt banknotów euro z motywem ptaków i rzek",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "France 24 Europe: Tragiczna eksplozja w fabryce materiałów wybuchowych w Baric, Ser",
+      "url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast"
+    },
+    {
+      "title": "BBC US & Canada: CEO Anthropic przyznaje, że nie rozumie działania modeli AI",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Tissot PRX Automatic Chronograph w nowej gradientowo-niebieskiej ",
+      "url": "https://monochrome-watches.com/tissot-prx-automatic-chronograph-gradient-blue-waffle-dial-t1374271104101-integrated-bracelet-accessible-review-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Hipotetyczna planeta X2 – potencjalny gigant poza Neptunem",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    },
+    {
+      "title": "Ars Technica: Krytyczna luka w systemie Windows – NemesIIS nadal atakowana",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    },
+    {
+      "title": "International Railway Journal: Malajski East Coast Rail Link – pierwsza faza otwarta",
+      "url": "https://www.railjournal.com/regions/asia/malaysia-opens-first-phase-of-east-coast-rail-link/"
+    },
+    {
+      "title": "Deutsche Welle: Niemiecka reforma transplantologii: Dlaczego pacjenci czekają dłu",
+      "url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "International Railway Journal: Szwedzka kolej podziemna West Link zwiększa przepustowość w Göteb",
+      "url": "https://www.railjournal.com/passenger/main-line/swedens-west-link-phase-1-opens/"
+    },
+    {
+      "title": "Dezeen: Frankfurt RheinMain jako Światowa Stolica Projektowania 2026",
+      "url": "https://www.dezeen.com/2026/12/15/frankfurt-rheinmain-democratic-design-as-world-design-capital/"
+    },
+    {
+      "title": "NPR: Sąd Najwyższy USA utrzymuje przepisy o Dziesięciu Przykazaniach w",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+    },
+    {
+      "title": "NPR: Czujniki neutronów kosmicznych jako narzędzie w walce z suszą",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
+    },
+    {
+      "title": "NPR: Zgon szefa Raoni Metuktire, globalnego symbolu walki o Amazonię",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+      "title": "MercoPress: Wenezuela: Największy w historii amnestyjny akt dla więźniów poli",
+      "url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Urugwaj i Boliwia podpisują umowę o usługach lotniczych",
+      "url": "https://en.mercopress.com/2026/12/14/uruguay-and-bolivia-sign-air-services-agreement-at-urupabol-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC: Kryzys zdrowia psychicznego na Kubie w obliczu blokady",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle: Młodzi Indusi ryzykują majątki na rynku pochodnych",
+      "url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Wybuch w kopalni węgla w Indiach: Setki osób mogą być uwięzione",
+      "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle: Atak na pracowników kampanii szczepień przeciwko polio w Pakistan",
+      "url": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC: Nigeria drugim najniebezpieczniejszym krajem konfliktowym na świe",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: ONZ wycofuje ostatnie siły wojskowe z Sahary Zachodniej",
+      "url": "http://www.africanews.com/2026/12/15/un-withdraws-all-remaining-military-personnel-from-western-sahara/"
+    }
+  ],
+  "issue_number": 22
+}
