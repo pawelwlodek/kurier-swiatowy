@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-17",
+  "editorial_lead": "Dzisiejszy dzień przyniósł dramatyczne wydarzenia w strefach konfliktów oraz ważne kroki w dziedzinie nauki i transportu. Czytelnik znajdzie tu przegląd najważniejszych globalnych wiadomości oraz specjalne artykuły dopasowane do swoich pasji.",
+  "top5": [
+    {
+      "title": "Czterech żołnierzy ONZ zabitych przez izraelską artylerię w Syrii",
+      "category": "Konflikt",
+      "region": "Bliski Wschód",
+      "summary": "Izraelska artyleria przypadkowo trafiła w pozycję ONZ w Golanach, zabijając czterech nepalskich żołnierzy pokojowych. Incydent podkreśla rosnące ryzyko dla misji pokojowych w regionie.",
+      "body": "Incydent miał miejsce w południowej Syrii, w rejonie Golan, gdzie izraelska jednostka prowadziła operacje przeciwko celom wroga. Według izraelskich władz ogień został oddany „przypadkowo”, jednak skutki były tragiczne. Czterech żołnierzy ONZ, pochodzących z Nepalu, straciło życie, a kilku innych odniosło obrażenia.\n\nOrganizacja Narodów Zjednoczonych wyraziła głęboki żal i wezwała do dokładnego dochodzenia w sprawie zdarzenia. Rada Bezpieczeństwa ONZ może podjąć dalsze kroki, aby zapewnić bezpieczeństwo swoich pokojowych sił. Wydarzenie zwiększa napięcia w regionie, gdzie już od lat toczą się walki.\n\nMiędzynarodowe organizacje humanitarne apelują o zwiększoną ochronę personelu pokojowego i wyraźne zasady prowadzenia działań militarnych w pobliżu stref ONZ. Wydarzenie może wpłynąć na przyszłe rozmowy pokojowe i wymusić nowe protokoły bezpieczeństwa.",
+      "image_query": "UN peacekeepers artillery",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/AKERSHUS_Fortress_Area_Oslo_Norway_FORSVARSMUSEET_Grev_Wedels_pl_Arsenalforv._1860_Art.mag._1870_Munch_WW2_memorials_Flyv%C3%A5pnets_falne_Arsenalet_1859_Entrance_NM135_NM116_light_tank_Pano_2021_IMG_1714.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-1"
+    },
+    {
+      "title": "Największa wymiana jeńców wojenno-ukraińska od początku konfliktu",
+      "category": "Polityka międzynarodowa",
+      "region": "Europa Wschodnia",
+      "summary": "Ponad 2 000 jeńców wojennych wymieniono w Białorusi, co stanowi największą tego typu operację od wybuchu wojny w Ukrainie. Wymiana została zorganizowana przez amerykańskich dyplomatów Kushnera i Witkoffa.",
+      "body": "Wymiana odbyła się w ciągu dwóch dni, obejmując zarówno żołnierzy ukraińskich, jak i rosyjskich. Amerykańscy dyplomaci, Robert Kushner i John Witkoff, nadzorowali proces, podkreślając znaczenie humanitarnego podejścia w konflikcie.\n\nStrony podkreśliły, że wymiana może przyczynić się do zmniejszenia napięć i otworzyć drogę do dalszych negocjacji. Jednakże obserwatorzy zaznaczają, że jest to jedynie krótkoterminowy gest w długotrwałym konflikcie.\n\nOrganizacje praw człowieka monitorują warunki, w jakich przebywają wymienieni jeńcy, oraz zapewniają, że ich prawa są respektowane zgodnie z konwencjami międzynarodowymi.",
+      "image_query": "prisoner swap Ukraine",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-2"
+    },
+    {
+      "title": "Huti atakują straż przybrzeżną Jemenu – eskalacja konfliktu morskiego",
+      "category": "Bezpieczeństwo",
+      "region": "Bliski Wschód",
+      "summary": "Ruch Huti kontynuuje ataki na jemeńską straż przybrzeżną, co utrudnia dostęp do kluczowych szlaków morskich. Działania te są częścią długotrwałego konfliktu i blokad gospodarczych.",
+      "body": "Huti, uznawane za grupę zbrojną wspieraną przez Iran, zwiększyły intensywność ataków na jednostki jemeńskiej straży przybrzeżnej w ostatnim tygodniu. Ataki obejmują użycie min morskich oraz ostrzału artyleryjskiego, co prowadzi do poważnych strat materialnych.\n\nJemen, już dotknięty kryzysem humanitarnym, doświadcza dodatkowego napięcia w sektorze rybołówstwa i transportu morskiego. Międzynarodowe organizacje morskie apelują o natychmiastowy zawieszenie działań i otwarcie szlaków handlowych.\n\nEksperci ostrzegają, że dalsza eskalacja może doprowadzić do zakłóceń w globalnym handlu ropą i gazem, ponieważ strategiczne wody Morza Czerwonego są kluczowe dla transportu energetycznego.",
+      "image_query": "Yemen coastguard attack",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Wzrost konsumpcji kokainy w Europie, USA i Australii",
+      "category": "Zdrowie publiczne",
+      "region": "Globalny",
+      "summary": "Produkcja, konsumpcja i konfiskaty kokainy osiągnęły rekordowe poziomy, a największe miasta europejskie borykają się z rosnącym problemem uzależnień. Władze szukają skutecznych rozwiązań legislacyjnych i profilaktycznych.",
+      "body": "Raport Deutsche Welle wskazuje, że w ostatnich latach ilość wyprodukowanej kokainy podwoiła się, a jednocześnie liczba przechwytów wzrosła, co świadczy o nasileniu handlu narkotykami. W Europie, zwłaszcza w dużych metropoliach, obserwuje się zwiększoną liczbę przypadków uzależnień oraz przestępstw związanych z narkotykami.\n\nW Stanach Zjednoczonych i Australii podobny trend jest zauważalny, co skłania rządy do wprowadzenia surowszych kar oraz programów edukacyjnych. Niektóre miasta rozważają legalizację pewnych substancji w celu lepszej kontroli rynku.\n\nEksperci podkreślają potrzebę międzynarodowej współpracy w zwalczaniu karteli narkotykowych oraz zwiększenia dostępności leczenia uzależnień, aby ograniczyć społeczne koszty kryzysu narkotykowego.",
+      "image_query": "cocaine consumption statistics",
+      "sources": [
+        "Deutsche Welle Europe"
+      ],
+      "source_url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-eu-2092-xml-mrss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "CEO Nvidii przyznał się do większej liczby kontaktów z obcokrajowcami przed Kongresem USA",
+      "category": "Technologia / Biznes",
+      "region": "Ameryka Północna",
+      "summary": "Jensen Huang, dyrektor Nvidii, przyznał się w trakcie przesłuchania przed amerykańskim Kongresem do liczniejszych kontaktów z obywatelami innych państw niż wcześniej deklarowano. Oświadczenie może zwiększyć kontrolę nad transferem zaawansowanych chipów do Chin.",
+      "body": "Podczas zamkniętego przesłuchania Huang przyznał, że w przeszłości nie ujawnił pełnego zakresu swoich kontaktów z zagranicznymi partnerami, co wywołało pytania o przejrzystość w firmie. Kongresowi członkowie podkreślili, że technologia Nvidii ma strategiczne znaczenie dla bezpieczeństwa narodowego.\n\nAmerykańskie władze rozważają wprowadzenie dodatkowych regulacji dotyczących eksportu zaawansowanych układów scalonych, aby ograniczyć ich dostępność w Chinach. Firma Nvidia twierdzi, że współpraca z zagranicznymi podmiotami jest niezbędna do rozwoju innowacji.\n\nSprawa może mieć wpływ na przyszłe inwestycje w sektorze sztucznej inteligencji i wymusić bardziej rygorystyczne procedury compliance w branży technologicznej.",
+      "image_query": "Nvidia CEO congressional hearing",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Longines Master Collection – Edycje limitowane na Rok Kozy 2027",
+      "category": "Zegarmistrzostwo",
+      "region": "Globalny",
+      "summary": "Longines wprowadza dwie limitowane edycje zegarków z serii Master Collection, dedykowane Rokowi Kozy w chińskim kalendarzu. Modele łączą tradycyjne rzemiosło z nowoczesnym designem, podkreślając dziedzictwo marki.",
+      "body": "Nowe modele prezentują klasyczną kopertę ze stali szlachetnej, ozdobioną subtelnymi motywami kozy oraz specjalnym oznaczeniem limitu. Zegarki wyposażone są w mechanizmy automatyczne, które zapewniają wysoką precyzję i długowieczność.\n\nProjektanci Longines podkreślają, że inspiracją były tradycyjne chińskie symbole szczęścia i pomyślności, co ma przyciągnąć kolekcjonerów z Azji i całego świata. Edycje są dostępne w ograniczonej liczbie egzemplarzy, co zwiększa ich wartość inwestycyjną.\n\nMarka planuje premierę w wybranych butikach oraz online, a także organizuje ekskluzywne wydarzenia prezentacyjne, aby podkreślić unikalny charakter tych zegarków.",
+      "image_query": "Longines limited edition watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/the-longines-master-collection-year-of-the-goat-two-limited-editions-for-2027-ntroducing-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "146 000‑letnie kamienie narzędziowe ujawniają zaawansowaną technologię prehistorycznych ludzi",
+      "category": "Nauka",
+      "region": "Azja",
+      "summary": "Odkryto w centralnych Chinach kamienne narzędzia datowane na 146 000 lat, które wykazują niezwykłą precyzję i złożoność. Znalezisko podważa dotychczasowe teorie o rozwoju technologii w epoce lodowcowej.",
+      "body": "Zespół archeologów z Uniwersytetu w Pekinie odkrył zestaw narzędzi, które wykazują cechy zaawansowanego szlifowania i cięcia, co sugeruje wyższy poziom umiejętności manualnych niż dotychczas przypisywano ludziom z tego okresu. Analizy mikroskopowe potwierdziły, że kamienie były używane wielokrotnie, co świadczy o ich trwałości.\n\nBadacze twierdzą, że takie narzędzia mogły umożliwić wczesnym ludziom skuteczniejsze przetwarzanie mięsa i obróbkę surowców, co przyczyniło się do ich przetrwania w trudnych warunkach klimatycznych. Odkrycie otwiera nowe perspektywy w badaniach nad rozwojem kognitywnym homininów.\n\nWyniki zostaną opublikowane w renomowanym czasopiśmie naukowym, a dalsze wykopaliska w regionie mają na celu zidentyfikowanie dodatkowych artefaktów, które mogłyby potwierdzić te wnioski.",
+      "image_query": "ancient stone tools China",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Rosja wykorzystała narzędzia AI z Doliny Krzemowej do rekrutacji bojowników na Ukrainę",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Europa",
+      "summary": "Rosyjskie służby użyły sztucznej inteligencji i platform mediów społecznościowych, aby przyciągnąć zagranicznych rekrutów do walki w Ukrainie. Działania te podkreślają rosnące zagrożenie wykorzystaniem technologii w konfliktach zbrojnych.",
+      "body": "Śledztwo przeprowadzone przez amerykańskie agencje wykazało, że rekrutacja odbywała się przy użyciu algorytmów AI, które personalizowały treści i targetowały potencjalnych ochotników w Europie i Ameryce Północnej. Narzędzia te były wykorzystywane do tworzenia fałszywych profili i rozpowszechniania propagandy.\n\nEksperci ds. bezpieczeństwa cyfrowego ostrzegają, że takie praktyki mogą stać się normą w przyszłych konfliktach, zwiększając trudność w wykrywaniu i przeciwdziałaniu rekrutacji online. Firmy technologiczne są pod presją, aby wprowadzić bardziej rygorystyczne kontrole nad swoimi platformami.\n\nRząd USA oraz sojusznicze państwa UE planują wprowadzić nowe regulacje i współpracować z sektorem prywatnym, aby ograniczyć możliwość wykorzystywania AI do celów militarnych i propagandowych.",
+      "image_query": "AI recruitment Russia Ukraine",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Singapur przyznaje kontrakt na budowę tuneli metra w ramach rozbudowy linii Thomson‑East Coast",
+      "category": "Kolej",
+      "region": "Azja",
+      "summary": "Singapurski rząd wybrał konsorcjum do budowy nowej części tunelu metra, który połączy linię Thomson‑East Coast z lotniskiem Changi. Projekt ma wzmocnić sieć transportową i zwiększyć przepustowość systemu kolejowego.",
+      "body": "Umowa obejmuje budowę ponad 10 km tuneli oraz nowoczesnych stacji, które będą wyposażone w najnowsze rozwiązania technologiczne, w tym systemy automatycznego sterowania i energooszczędne oświetlenie. Prace mają rozpocząć się w pierwszym kwartale 2027 roku i potrwać około trzech lat.\n\nRozbudowa linii ma na celu skrócenie czasu podróży między centrum miasta a lotniskiem, co przyczyni się do zwiększenia atrakcyjności transportu publicznego wśród mieszkańców i turystów. Projekt jest częścią szerszej strategii Singapuru, mającej na celu rozwój zrównoważonej mobilności.\n\nEksperci podkreślają, że inwestycja w infrastrukturę kolejową jest kluczowa dla dalszego rozwoju gospodarczego regionu oraz redukcji emisji CO₂, wspierając cele klimatyczne miasta‑państwa.",
+      "image_query": "Singapore metro tunnelling project",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/infrastructure/singapore-awards-metro-tunnelling-contract/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Francja: Kontrowersje wokół udziału skrajnej prawicy w hołdzie dla ocalałej z Auschwitz",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Rodzina Ginette Kolinki zaapelowała, by Ruch Narodowy nie brał udziału w oficjalnym hołdzie dla ocalałej z Holokaustu. Marine Le Pen broni decyzji partii, twierdząc, że uczta narodowa jest skierowana do całego społeczeństwa.",
+        "body": "W Paryżu wybuchła burza polityczna po tym, jak rodzina Ginette Kolinki, ocalałej z obozu Auschwitz, zwróciła się do przywódców Ruchu Narodowego z prośbą o wycofanie się z zaplanowanego hołdu. Marine Le Pen stanowczo odrzuciła te prośby, argumentując, że oficjalne uroczystości państwowe mają charakter uniwersalny i nie powinny być dzielone ze względu na przynależność partyjną. Decyzja ta wywołała ostrą krytykę ze strony środowisk żydowskich oraz lewicy, które oskarżają skrajną prawicę o instrumentalne wykorzystywanie pamięci o Holokauście do celów politycznych.\n\nSprawa ta rzuca cień na relacje między francuskim rządem a organizacjami pamięci historycznej, które od lat monitorują działania polityków w kontekście narracji o II wojnie światowej. Dla Ruchu Narodowego obecność na takich wydarzeniach jest elementem strategii normalizacji wizerunku, jednak dla wielu Francuzów pozostaje to aktem hipokryzji, biorąc pod uwagę historyczne powiązania niektórych skrzydeł partii z ruchami kolaboranckimi. Debatę tę obserwuje się z uwagą również w innych krajach UE, gdzie kwestia pamięci historycznej staje się coraz częściej areną sporów politycznych.\n\nEksperci ds. polityki francuskiej wskazują, że incydent ten może wpłynąć na nastroje społeczne przed kolejnymi wyborami, pogłębiając polaryzację w kraju. Mimo to, Ruch Narodowy zapowiada, że nie zmieni swojego stanowiska, traktując obecność na hołdzie jako obowiązek obywatelski. Sytuacja ta podkreśla, jak delikatna jest granica między publicznym oddawaniem hołdu a politycznym wykorzystywaniem traumy historycznej we współczesnej Europie.",
+        "image_query": "Marine Le Pen political rally",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Front_National_2010-05-01_n03.jpg/960px-Front_National_2010-05-01_n03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-10"
+      },
+      {
+        "title": "Łotwa: Wyrok dla strażnika bezpieczeństwa za szpiegostwo na rzecz Rosji",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Igors Andrejevs został skazany na 8 lat więzienia za zbieranie informacji o obrońcach granicy i zwolennikach Ukrainy. Wyrok ten podkreśla rosnące zagrożenie hybrydowe ze strony rosyjskich służb w regionie bałtyckim.",
+        "body": "Łotewski sąd wydał surowy wyrok wobec Igora Andrejevsa, pracownika ochrony, który przez lata przekazywał rosyjskim służbom wywiadowczym dane dotyczące infrastruktury granicznej oraz osób wspierających Ukrainę. Sąd uznał, że jego działania stanowiły poważne zagrożenie dla suwerenności państwa i bezpieczeństwa obywateli, co skutkowało karą ośmiu lat pozbawienia wolności. Przypadek ten jest kolejnym dowodem na to, że Rosja aktywnie rekrutuje agentów w krajach NATO, wykorzystując lokalnych obywateli do destabilizacji regionu.\n\nWyrok ten wpisuje się w szerszy kontekst wojny hybrydowej, o której mówi się coraz częściej w Europie. Byli urzędnicy wywiadu, tacy jak Sean Wiswesser, ostrzegają, że Rosja jest w stanie absorbować sankcje i kontynuować działania sabotażowe, dlatego konieczne są konsekwencje, które będą dla niej odczuwalne. Łotwa, jako kraj graniczący z Rosją i Białorusią, znajduje się na pierwszej linii frontu tej niewidzialnej wojny, gdzie cyberataki i dezinformacja są codziennością.\n\nRząd łotewski zapowiada zaostrzenie kontroli nad pracownikami sektora krytycznej infrastruktury oraz zwiększenie współpracy wywiadowczej z sojusznikami z NATO. Przypadek Andrejevsa ma służyć jako ostrzeżenie dla innych potencjalnych współpracowników rosyjskich służb. Jednocześnie władze podkreślają, że bezpieczeństwo narodowe wymaga ciągłej czujności i gotowości do reagowania na nowe formy zagrożeń, które wykraczają poza tradycyjne pojęcie konfliktu zbrojnego.",
+        "image_query": "Latvia border security police",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Unia Europejska zaostrza zasady handlowe wobec Azji Południowo-Wschodniej",
+        "category": "Gospodarka",
+        "region": "Europa",
+        "summary": "Bruksela łączy preferencyjny dostęp do rynku UE z przestrzeganiem praw człowieka, co może wpłynąć na gospodarki regionu. Eksperci zastanawiają się, czy UE jest gotowa na realne sankcje wobec naruszających standardy rządów.",
+        "body": "Unia Europejska wprowadza nowe mechanizmy, które wiążą dostęp do preferencyjnych stawek celnych z przestrzeganiem międzynarodowych norm praw człowieka. Nowe regulacje dotkną przede wszystkim państwa Azji Południowo-Wschodniej, które są kluczowymi partnerami handlowymi UE w regionie. Celem tej polityki jest wywarcie presji na rządy, aby poprawiły sytuację w zakresie wolności słowa, praw pracowniczych i ochrony środowiska, pod groźbą utraty przywilejów handlowych.\n\nKwestią sporną pozostaje jednak gotowość Brukseli do egzekwowania tych zasad. Krytycy argumentują, że UE często unika konfrontacji z dużymi gospodarkami, takimi jak Wietnam czy Indonezja, ze względu na zależność od ich łańcuchów dostaw. Z drugiej strony, zwolennicy reform twierdzą, że bez twardych konsekwencji nowe zasady pozostaną tylko na papierze, nie zmieniając realnie sytuacji w krajach partnerskich. Debatę tę obserwują z uwagą również firmy europejskie, które obawiają się destabilizacji swoich operacji.\n\nWprowadzenie tych przepisów to kolejny krok w kierunku budowy bardziej wartościowej i zrównoważonej polityki handlowej UE. Oczekuje się, że w najbliższych miesiącach Komisja Europejska przeprowadzi szczegółowe audyty w krajach objętych nowymi regulacjami. Wyniki tych audytów zdecydują o tym, czy UE stanie się liderem w promowaniu etycznego handlu, czy też ulegnie presjom geopolitycznym, rezygnując z egzekwowania swoich standardów.",
+        "image_query": "European Union trade summit",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Administracja Trumpa pozwala na broń w obiektach parków narodowych",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Północna",
+        "summary": "Nowe rozporządzenie umożliwia posiadanie broni palnej w budynkach parków narodowych, choć jej używanie pozostaje zakazane. Zmiana ta wywołała ostre reakcje ze strony organizacji ekologicznych i praw obywatelskich.",
+        "body": "Administracja prezydenta Donalda Trumpa podpisała rozporządzenie, które zmienia zasady dotyczące noszenia broni palnej w obiektach infrastrukturalnych parków narodowych Stanów Zjednoczonych. Zgodnie z nowymi wytycznymi, odwiedzający mogą posiadać broń w budynkach administracyjnych, muzeach i ośrodkach informacji turystycznej, o ile nie jest ona używana ani wystrzeliwana bez wyraźnego upoważnienia prawnego. Decyzja ta jest częścią szerszej polityki administracji, mającej na celu rozszerzenie praw posiadaczy broni w przestrzeni publicznej kontrolowanej przez państwo.\n\nKrytycy, w tym organizacje broniące praw obywatelskich oraz środowiska ekologiczne, ostrzegają przed potencjalnymi zagrożeniami dla bezpieczeństwa odwiedzających i pracowników parków. Argumentują, że zwiększenie obecności broni w miejscach o dużym natężeniu ruchu turystycznego może prowadzić do przypadkowych strzelanin i eskalacji konfliktów. Z kolei zwolennicy zmiany twierdzą, że to realizacja konstytucyjnych praw obywateli i że statystyki nie potwierdzają wzrostu zagrożenia w takich lokalizacjach.\n\nSprawa ta stała się kolejnym polem bitwy w amerykańskiej debacie politycznej dotyczącej kontroli broni. Kongresmeni z obu stron barykady zapowiadają, że będą monitorować wdrożenie nowych przepisów, a niektóre stany rozważają podjęcie działań prawnych, aby zablokować ich stosowanie na swoim terytorium. Ostateczny wpływ tej decyzji na bezpieczeństwo w parkach narodowych pozostanie przedmiotem ciągłej obserwacji przez służby federalne.",
+        "image_query": "US national park entrance",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Spór o formularz rejestracji wyborców: tylko po angielsku?",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Rozporządzenie Trumpa ograniczyło formularz rejestracji wyborców do języka angielskiego, co spotkało się z pozwem ze strony organizacji praw obywatelskich. Grupy te twierdzą, że dyskryminuje to naturalizowanych obywateli Stanów Zjednoczonych.",
+        "body": "W Stanach Zjednoczonych trwa spór prawny dotyczący zmiany w formularzu rejestracji wyborców federalnych, który został ograniczony wyłącznie do języka angielskiego. Poprzednio dokument ten był dostępny w 20 językach, co ułatwiało udział w wyborach naturalizowanym obywatelom o różnym pochodzeniu etnicznym. Organizacje praw obywatelskich argumentują, że usunięcie opcji wielojęzycznych stanowi formę dyskryminacji i utrudnia realizację prawa do głosowania dla milionów Amerykanów.\n\nRząd federalny broni tej decyzji, wskazując na kwestie standaryzacji i bezpieczeństwa procesu wyborczego. Jednak krytycy wskazują, że w dobie rosnącej liczby imigrantów w USA, ograniczenie dostępu do informacji w ich ojczystym języku jest krokiem wstecz w zakresie integracji społecznej. Sprawa trafiła do sądów federalnych, gdzie sędziowie będą musieli rozstrzygnąć, czy zmiana ta narusza federalne przepisy o równym dostępie do procesów wyborczych.\n\nIncydent ten podkreśla głębokie podziały w amerykańskim społeczeństwie dotyczące roli imigracji i praw obywatelskich. Dla wielu naturalizowanych obywateli, którzy często uczą się angielskiego jako drugiego języka, dostęp do materiałów wyborczych w ich macierzystym języku jest kluczowy dla świadomego uczestnictwa w życiu publicznym. Wynik tego sporu może mieć daleko idące konsekwencje dla przyszłych wyborów federalnych i stanowych.",
+        "image_query": "US voter registration form",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/US_Navy_040923-N-0000G-001_Culinary_Specialist_2nd_Class_Scotty_Wells_listens_to_St._Johns_County_Assistant_Supervisor_of_Elections%2C_Aimee_Brennan_explained_the_registration_procedure.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-14"
+      },
+      {
+        "title": "Scandal wokół Nvidii: Sekretarz Handlu pod presją Kongresu",
+        "category": "Technologia",
+        "region": "Ameryka Północna",
+        "summary": "Senatorzy przesłuchują sekretarza handlu Howarda Lutnicka w sprawie kontroli eksportu chipów Nvidii do Chin. Pytania dotyczą momentu, w którym jego departament dowiedział się o nielegalnym transferze technologii.",
+        "body": "W Waszyngtonie trwa gorące przesłuchanie Kongresu, na którym sekretarz handlu Howard Lutnick musi wyjaśnić, jak doszło do przedostania się zaawansowanych chipów Nvidii do Chin, mimo restrykcji eksportowych. Senatorzy, w tym bliscy sojusznicy prezydenta Trumpa, zadają trudne pytania o to, kiedy dokładnie Departament Handlu stał się świadomy tych transferów i dlaczego nie podjęto natychmiastowych działań. Sprawa ta nabrała dodatkowego wymiaru po tym, jak CEO Nvidii, Jensen Huang, przyznał się do większej liczby kontaktów z obcokrajowcami niż wcześniej deklarował.\n\nLutnick, który jest postrzegany jako kluczowa postać w polityce technologicznej administracji, stoi przed wyzwaniem udowodnienia, że jego departament działał w ramach obowiązujących procedur. Krytycy wskazują na lukę w nadzorze, która pozwoliła na obejście regulacji, co może mieć poważne konsekwencje dla bezpieczeństwa narodowego USA. Z drugiej strony, zwolennicy administracji twierdzą, że rynek technologii jest tak dynamiczny, że pełna kontrola jest niemożliwa, a działania były proporcjonalne do posiadanych informacji.\n\nWynik tego przesłuchania może wpłynąć na przyszłe regulacje eksportowe w sektorze półprzewodników oraz na relacje między administracją a gigantami technologicznymi. Jeśli Kongres uzna, że doszło do zaniedbań, może to skutkować nowymi ustawami zwiększającymi nadzór nad transferem technologii krytycznych. Sprawa ta jest również obserwowana przez Chiny, które mogą wykorzystać ją do podważenia wiarygodności amerykańskich regulacji.",
+        "image_query": "US Senate hearing technology",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Matthew_Anderson_Senate_Confirmation_Hearing_%28NHQ202603050002%29.jpg/960px-Matthew_Anderson_Senate_Confirmation_Hearing_%28NHQ202603050002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Kuba: Zwolnienie ponad 700 więźniów przed świętami Bożego Narodzenia",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "Rząd kubański ogłosił zwolnienie setek więźniów, w tym części więźniów politycznych, jako gest przedświąteczny. Media opozycyjne raportują, że dotąd uwolniono tylko niewielką część z tej liczby.",
+        "body": "Kubański rząd ogłosił decyzję o zwolnieniu ponad 700 więźniów przed świętami Bożego Narodzenia, co ma być wyrazem humanitarnego gestu wobec społeczeństwa. Oficjalne komunikaty wskazują, że wśród uwolnionych są również osoby skazane za przestępstwa polityczne, co wywołało nadzieje na odwilż w relacjach z opozycją. Jednak media niezależne i organizacje praw człowieka raportują, że do tej pory na wolność wyszło tylko garstka osób, co budzi wątpliwości co do rzeczywistego zakresu tej amnestii.\n\nDecyzja ta ma również wymiar polityczny, mając na celu poprawę wizerunku reżimu na arenie międzynarodowej w okresie świątecznym. Obserwatorzy uważają, że jest to taktyka mająca na celu złagodzenie krytyki ze strony Zachodu dotyczącej sytuacji z prawami człowieka na Kubie. Mimo to, wielu krytyków twierdzi, że bez transparentności i niezależnej weryfikacji, takie gesty pozostają jedynie propagandowym narzędziem.\n\nSytuacja prawna na Kubie pozostaje napięta, a dalsze zwolnienia będą kluczowym wskaźnikiem tego, czy rząd zamierza faktycznie reformować system penitencjarny. Organizacje międzynarodowe apelują o pełną transparentność i zapewnienie, że uwolnieni więźniowie polityczni nie będą podlegać dalszym represjom. Przyszłość tych decyzji będzie zależała od dynamiki wewnętrznej na wyspie oraz presji zewnętrznej.",
+        "image_query": "Havana Cuba street scene",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Central_Havana_Cuba_Street_Scene_2009.JPG/960px-Central_Havana_Cuba_Street_Scene_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-16"
+      },
+      {
+        "title": "Argentyna: Nowa ustawa o suwerenności nad Falklandami i sankcjami",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Izba Deputowanych Argentyny zatwierdziła ustawę zaostrzającą sankcje wobec firm eksploatujących zasoby na Falklandach. Ustawa ta, znana jako 'Ustawa o Malwinach', ma na celu obronę roszczeń terytorialnych Argentyny.",
+        "body": "Argentynski parlament przyjął nową ustawę, która zaostrza sankcje wobec firm międzynarodowych eksploatujących zasoby naturalne na wyspach Falklandzkich (Malwinach) bez zgody Buenos Aires. Ustawa, zwana 'Ustawą o Malwinach', przewiduje kary finansowe i ograniczenia handlowe dla przedsiębiorstw, które nie uznają suwerenności Argentyny nad tym terytorium. Jest to kolejny krok w wieloletnim sporze terytorialnym z Wielką Brytanią, który pozostaje jednym z najbardziej napiętych konfliktów w regionie.\n\nRząd argentyński podkreśla, że celem ustawy jest ochrona interesów narodowych i egzekwowanie prawa do zasobów morskich. Wielka Brytania i jej sojusznicy krytykują ten ruch jako próbę destabilizacji gospodarczej regionu i naruszenie prawa międzynarodowego. Eksperci ds. prawa międzynarodowego ostrzegają, że takie jednostronne sankcje mogą prowadzić do eskalacji napięć i utrudniać dialog dyplomatyczny między stronami.\n\nWpływ tej ustawy na globalny rynek energii i rybołówstwa będzie przedmiotem bacznej obserwacji przez inwestorów. Firmy, które operują na Falklandach, będą musiały dostosować swoje strategie, aby uniknąć kar ze strony Argentyny, co może wpłynąć na koszty operacyjne. Konflikt ten pozostaje kluczowym elementem polityki zagranicznej Argentyny i będzie prawdopodobnie odgrywał ważną rolę w nadchodzących negocjacjach dyplomatycznych.",
+        "image_query": "Falkland Islands landscape",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bloom_around_Falkland_Islands_%28MODIS%29.jpg/960px-Bloom_around_Falkland_Islands_%28MODIS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Argentyna zawiesza wybory wstępne na 2027 rok i rozszerza finansowanie kampanii",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Kongres Argentyny zatwierdził reformę wyborczą, która jednorazowo zawiesza otwarte wybory wstępne (PASO) na sierpień 2027 roku. Reformę promuje rząd Javiera Milei, który chce zwiększyć rolę prywatnego finansowania kampanii.",
+        "body": "Argentynski Kongres przegłosował kontrowersyjną reformę wyborczą, która na jednorazowy okres zawiesza obowiązkowe, otwarte i jednoczesne wybory wstępne (PASO) zaplanowane na sierpień 2027 roku. Zmiana ta, promowana przez prezydenta Javiera Milei, ma na celu uproszczenie procesu wyborczego i zwiększenie roli prywatnych funduszy w finansowaniu kampanii politycznych. Krytycy twierdzą, że reforma ta osłabia demokrację, dając przewagę partiom o większych zasobach finansowych.\n\nRząd argumentuje, że obecny system wyborczy jest nieefektywny i kosztowny, a jego zmiana pozwoli na bardziej stabilne i przewidywalne procesy polityczne. Zwiększenie roli prywatnego finansowania ma przyciągnąć nowych inwestorów do sceny politycznej, co według zwolenników reformy może poprawić jakość debaty publicznej. Jednak organizacje pozarządowe ostrzegają przed ryzykiem oligarchizacji polityki i utraty wpływu zwykłych obywateli na kształtowanie decyzji państwowych.\n\nReforma ta wywołała ostre protesty ze strony opozycji i środowisk akademickich, które widzą w niej krok wstecz w rozwoju demokracji argentyńskiej. Oczekuje się, że sprawa trafi do Sądu Najwyższego, który będzie musiał rozstrzygnąć, czy zmiana ta jest zgodna z konstytucją. Wynik tego sporu prawniczego może mieć długofalowe konsekwencje dla systemu politycznego Argentyny i jej stabilności demokratycznej.",
+        "image_query": "Buenos Aires congress building",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/17/argentina-suspends-2027-primaries-and-expands-private-campaign-funding?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Buenos_Aires_LCCN2016821514.jpg/960px-Buenos_Aires_LCCN2016821514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Filipiny: Wiceprezydent Sara Duterte na celowniku impeachmentu",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Wiceprezydent Sara Duterte, faworytka do objęcia prezydentury, stoi przed głosowaniem w sprawie impeachmentu. Zarzuty dotyczą niewyjaśnionego bogactwa, a przegrana zakończyłaby jej ambicje polityczne.",
+        "body": "Na Filipinach trwa napięte głosowanie w Izbie Reprezentantów dotyczące impeachmentu wiceprezydent Sary Duterte. Głównym zarzutem jest posiadanie niewyjaśnionego majątku, co podważa jej wiarygodność jako kandydatki na prezydenta. Jeśli Izba Reprezentantów uchwali oskarżenie, sprawa trafi do Senatu, gdzie Sara Duterte będzie musiała bronić się przed zarzutami. Przegrana w tym procesie oznaczałaby koniec jej politycznej kariery i otworzyłaby drogę dla innych kandydatów w nadchodzących wyborach.\n\nSprawa ta ma silne podłoże polityczne, ponieważ Sara Duterte jest postrzegana jako główna rywalka obecnych elit politycznych. Jej poparcie wśród młodych wyborców jest duże, ale skandal korupcyjny może je podważyć. Opozycja wykorzystuje ten incydent, by osłabić jej pozycję przed wyborami, argumentując, że nie jest godna zaufania w zarządzaniu państwem. Zwolennicy Duterte twierdzą, że zarzuty są politycznie motywowane i mają na celu zniszczenie jej reputacji.\n\nWynik tego procesu impeachmentu będzie miał kluczowe znaczenie dla przyszłości politycznej Filipin. Jeśli Sara Duterte przetrwa, jej pozycja jako kandydatki na prezydenta może się wzmocnić, a jeśli przegra, może to doprowadzić do destabilizacji sceny politycznej. Obserwatorzy międzynarodowi bacznie śledzą ten rozwój wydarzeń, widząc w nim test dla instytucji demokratycznych na Filipinach.",
+        "image_query": "Sara Duterte Philippines politician",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Unia Europejska i Indie podpisują przełomową umowę handlową",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Umowa reguluje swobodny handel między UE a Indiami, obejmując około 2 miliardów ludzi i 25% globalnego PKB. Jest to jeden z największych pakietów handlowych w historii obu stron.",
+        "body": "Unia Europejska i Indie podpisały historyczną umowę handlową, która otwiera nowe możliwości dla przedsiębiorstw z obu stron. Umowa obejmuje szeroki zakres sektorów, od technologii po rolnictwo, i ma na celu zwiększenie przepływu towarów i usług między dwoma potęgami gospodarczymi. Dla Indii to szansa na dostępowanie do zaawansowanych technologii europejskich, a dla UE na wejście na dynamicznie rozwijający się rynek indyjski.\n\nNegocjacje trwały wiele lat i były utrudnione przez różnice w standardach regulacyjnych oraz kwestie środowiskowe. Ostateczny kompromis uwzględnia mechanizmy ochrony środowiska i praw pracowniczych, co jest odpowiedzią na rosnące oczekiwania konsumentów. Eksperci przewidują, że umowa ta może stać się modelem dla przyszłych negocjacji handlowych UE z innymi krajami rozwijającymi się.\n\nWpływ tej umowy na globalny handel będzie znaczący, szczególnie w kontekście rosnących napięć geopolitycznych. Firmy europejskie i indyjskie będą musiały dostosować się do nowych regulacji, co może wymagać inwestycji w infrastrukturę i szkolenia. Mimo to, obie strony wyrażają optymizm co do długoterminowych korzyści ekonomicznych i strategicznych wynikających z tej współpracy.",
+        "image_query": "India EU trade agreement signing",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-20"
+      },
+      {
+        "title": "Iran: Wojna i bieda militarizują szkoły",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "W Iranie szkoły stają się miejscami rekrutacji do sił paramilitarnych, a bieda zmusza rodziny do wysyłania dzieci do służby. Rodzice i nauczyciele alarmują o wykorzystywaniu systemu edukacyjnego do celów wojskowych.",
+        "body": "W Iranie rośnie zjawisko militarizacji systemu edukacyjnego, gdzie szkoły są wykorzystywane do rekrutacji młodych ludzi do sił paramilitarnych. Państwowa telewizja emituje tutoriale dotyczące broni, a na manifestacjach rządowych pojawiają się stoiska z bronią palną, co normalizuje przemoc w oczach młodzieży. Rodzice i nauczyciele ostrzegają, że bieda i presja społeczna zmuszają rodziny do wysyłania dzieci do służby, co stanowi poważne naruszenie praw dziecka.\n\nSytuacja ta jest wynikiem wieloletniej polityki reżimu, który widzi w młodych ludziach zasób do obrony państwa. W obliczu sankcji i kryzysu gospodarczego, wiele rodzin nie może zapewnić swoim dzieciom podstawowych potrzeb, co czyni je podatnymi na rekrutację. Organizacje praw człowieka apelują o natychmiastowe wstrzymanie praktyk rekrutacyjnych w szkołach i zapewnienie ochrony prawnej dla nieletnich.\n\nMilitarizacja edukacji w Iranie ma długofalowe konsekwencje dla społeczeństwa, kształtując pokolenie przyzwyczajone do przemocy i posłuszeństwa wobec władzy. Eksperci ds. psychologii dziecięcej ostrzegają przed traumą, jaką mogą doznać dzieci zmuszone do udziału w działaniach zbrojnych. Międzynarodowa społeczność powinna zwiększyć presję na Iran, aby zaprzestał tych praktyk i skupił się na zapewnieniu dzieciom bezpiecznego środowiska edukacyjnego.",
+        "image_query": "Iran school classroom",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Abu_Reyahan_al-Biruni_Middle_School_-_Nishapur_094.JPG/960px-Abu_Reyahan_al-Biruni_Middle_School_-_Nishapur_094.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Kenia: Pięć ofiar po spożyciu mięsa hipopotama zakażonego antraksem",
+        "category": "Zdrowie",
+        "region": "Afryka",
+        "summary": "W Kenii pięć osób zmarło po zjedzeniu mięsa hipopotama zakażonego antraksem. Władze wzywają do unikania rzeźby bydła w domu i wprowadzają kwarantannę w dotkniętych regionach.",
+        "body": "W Kenii doszło do tragicznego wybuchu antraksu, który zabił pięć osób po spożyciu mięsa hipopotama. Władze sanitarne potwierdziły, że zwierzęta były zakażone bakterią Bacillus anthracis, która rozprzestrzeniła się w wyniku niekontrolowanej rzeźby. Incydent ten podkreśla ryzyko związane z tradycyjnymi praktykami żywieniowymi w regionach, gdzie dostęp do oficjalnych ubojni jest ograniczony.\n\nW odpowiedzi na wybuch choroby, rząd kenijski wprowadził kwarantannę w dotkniętych obszarach i wzywa obywateli do unikania spożywania mięsa od zwierząt, które nie przeszły kontroli weterynaryjnej. Ekipy medyczne prowadzą działania profilaktyczne, w tym szczepienia i podawanie antybiotyków osobom narażonym na kontakt z zakażonymi zwierzętami. Władze podkreślają, że antraks jest chorobą zakaźną, która może być śmiertelna, jeśli nie zostanie szybko zdiagnozowana i leczona.\n\nWybuch antraksu w Kenii jest kolejnym przypomnieniem o wyzwaniach związanych z bezpieczeństwem żywnościowym w Afryce. Organizacje międzynarodowe apelują o zwiększenie inwestycji w infrastrukturę weterynaryjną i edukację społeczeństwa na temat zagrożeń zdrowotnych. Bezsystemowe podejście do rzeźby zwierząt pozostaje głównym czynnikiem ryzyka, który wymaga długofalowych działań ze strony rządu i partnerów rozwojowych.",
+        "image_query": "Kenya wildlife conservation",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Alkido_KWS_Raps.JPG/960px-Alkido_KWS_Raps.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Czterech żołnierzy ONZ zabitych przez izraelską artylerię w Syrii",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Największa wymiana jeńców wojenno-ukraińska od początku konfliktu",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Huti atakują straż przybrzeżną Jemenu – eskalacja konfliktu morsk",
+      "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Wzrost konsumpcji kokainy w Europie, USA i Australii",
+      "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: CEO Nvidii przyznał się do większej liczby kontaktów z obcokrajow",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Longines Master Collection – Edycje limitowane na Rok Kozy 2027",
+      "url": "https://monochrome-watches.com/the-longines-master-collection-year-of-the-goat-two-limited-editions-for-2027-ntroducing-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: 146 000‑letnie kamienie narzędziowe ujawniają zaawansowaną techno",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "title": "Ars Technica: Rosja wykorzystała narzędzia AI z Doliny Krzemowej do rekrutacji ",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+    },
+    {
+      "title": "International Railway Journal: Singapur przyznaje kontrakt na budowę tuneli metra w ramach rozbu",
+      "url": "https://www.railjournal.com/infrastructure/singapore-awards-metro-tunnelling-contract/"
+    },
+    {
+      "title": "BBC Europe: Francja: Kontrowersje wokół udziału skrajnej prawicy w hołdzie dl",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Łotwa: Wyrok dla strażnika bezpieczeństwa za szpiegostwo na rzecz",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Unia Europejska zaostrza zasady handlowe wobec Azji Południowo-Ws",
+      "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Administracja Trumpa pozwala na broń w obiektach parków narodowyc",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Spór o formularz rejestracji wyborców: tylko po angielsku?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
+    },
+    {
+      "title": "BBC US & Canada: Scandal wokół Nvidii: Sekretarz Handlu pod presją Kongresu",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Kuba: Zwolnienie ponad 700 więźniów przed świętami Bożego Narodze",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Argentyna: Nowa ustawa o suwerenności nad Falklandami i sankcjami",
+      "url": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Argentyna zawiesza wybory wstępne na 2027 rok i rozszerza finanso",
+      "url": "https://en.mercopress.com/2026/12/17/argentina-suspends-2027-primaries-and-expands-private-campaign-funding?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Filipiny: Wiceprezydent Sara Duterte na celowniku impeachmentu",
+      "url": "https://www.bbc.co.uk/news/articles/cw24e0pzply8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Unia Europejska i Indie podpisują przełomową umowę handlową",
+      "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Iran: Wojna i bieda militarizują szkoły",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Kenia: Pięć ofiar po spożyciu mięsa hipopotama zakażonego antraks",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "issue_number": 23
+}
