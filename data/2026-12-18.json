@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-18",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg przełomowych wydarzeń – od kryzysów klimatycznych po nowe regulacje technologiczne. Czytelnik znajdzie tu najważniejsze informacje z całego świata oraz pogłębione analizy wybranych tematów.",
+  "top5": [
+    {
+      "title": "AI odkrywa luki w kryptografii chroniącej internet",
+      "category": "Cybersecurity",
+      "region": "Global",
+      "summary": "Laboratoria sztucznej inteligencji ujawniły słabości w niektórych algorytmach szyfrujących, które chronią dane w sieci. Eksperci ostrzegają, że może to otworzyć drzwi do masowych ataków cyfrowych.",
+      "body": "Badacze z kilku wiodących laboratoriów AI przeprowadzili testy, które wykazały, że niektóre popularne protokoły szyfrowania są podatne na ataki wykorzystujące uczenie maszynowe.\n\nWyniki sugerują, że nawet dobrze zabezpieczone systemy mogą zostać złamane, jeśli atakujący zastosuje odpowiednio wytrenowane modele AI. To wywołuje debatę o potrzebie szybkiej modernizacji standardów kryptograficznych.\n\nOrganizacje rządowe i prywatne już planują inwestycje w post‑kwantową kryptografię, aby zabezpieczyć infrastrukturę przed potencjalnym zagrożeniem ze strony sztucznej inteligencji.",
+      "image_query": "AI cryptography breach",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Powodzie w Dar es Salaam pozostawiły setki bez dachu nad głową",
+      "category": "Environment",
+      "region": "Africa",
+      "summary": "Ulewne deszcze w Tanzanii zalały dzielnice Dar es Salaam, zabijając pięć osób i zmuszając setki do ewakuacji. Sytuacja utrudnia transport i dostęp do podstawowych usług w największym mieście kraju.",
+      "body": "W ciągu ostatnich 24 godzin intensywne opady spowodowały podtopienia w kilku dzielnicach, w tym w obszarach mieszkalnych i handlowych. Lokalne władze ogłosiły stan klęski żywiołowej i rozpoczęły akcję ratunkową.\n\nSetki rodzin zostały przeniesione do tymczasowych schronisk, a organizacje humanitarne apelują o pomoc medyczną i żywnościową. Eksperci ostrzegają, że zmiany klimatyczne mogą zwiększyć częstotliwość podobnych zdarzeń.\n\nRząd Tanzanii zapowiada inwestycje w infrastrukturę przeciwpowodziową oraz systemy wczesnego ostrzegania, aby ograniczyć skutki przyszłych burz.",
+      "image_query": "Dar es Salaam flood",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Attempts_to_minimize_flooding_by_introducing_new_plants_in_areas_close_to_a_basin_as_seen_in_Dar_es_salaam_Tanzania_IZZD8178.jpg/960px-Attempts_to_minimize_flooding_by_introducing_new_plants_in_areas_close_to_a_basin_as_seen_in_Dar_es_salaam_Tanzania_IZZD8178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "TikTok ukarany rekordową grzywną 1,9 mld euro za uzależniające funkcje",
+      "category": "Technology Regulation",
+      "region": "Europe",
+      "summary": "Unia Europejska nałożyła na TikTok rekordową karę za projektowanie funkcji uzależniających użytkowników, w tym nieskończonego przewijania i automatycznego odtwarzania. Platforma zapowiedziała odwołanie i planuje wprowadzić zmiany w aplikacji.",
+      "body": "Komisja Europejska uznała, że TikTok narusza przepisy o ochronie konsumentów, wprowadzając mechanizmy, które zwiększają czas spędzany w aplikacji. Decyzja została poparta raportami o negatywnym wpływie na zdrowie psychiczne młodzieży.\n\nTikTok twierdzi, że nie zgadza się z zarzutami i zamierza odwołać się od decyzji, jednocześnie podkreślając, że wprowadził już pewne zmiany, takie jak ograniczenie automatycznego odtwarzania.\n\nEksperci ds. cyfrowych praw konsumentów podkreślają, że kara może stać się precedensem dla innych platform, zmuszając je do przeprojektowania interfejsów pod kątem etyki i bezpieczeństwa użytkowników.",
+      "image_query": "TikTok EU fine",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Europejski Bank Centralny podniósł stopy procentowe po raz trzeci w 2026 roku",
+      "category": "Economy",
+      "region": "Europe",
+      "summary": "ECB ogłosił kolejną podwyżkę stóp procentowych, powołując się na rosnącą inflację energetyczną spowodowaną konfliktem w Iranie. Decyzja ma na celu zahamowanie wzrostu cen i stabilizację euro.",
+      "body": "Podwyżka stóp o 0,5 % podnosi benchmark ECB do najwyższego poziomu od 2022 roku. Bank podkreślił, że energia i surowce są pod presją po eskalacji konfliktu między Iranem a USA.\n\nAnalizy ekonomistów wskazują, że dalsze podwyżki mogą spowolnić wzrost gospodarczy, ale są niezbędne, aby utrzymać inflację w granicach celu 2 %. Rynki finansowe zareagowały spadkiem cen obligacji.\n\nECB zapowiedział, że będzie monitorować sytuację energetyczną i dostosowywać politykę monetarną w zależności od rozwoju konfliktu i danych inflacyjnych.",
+      "image_query": "ECB interest rate rise",
+      "sources": [
+        "Deutsche Welle Europe"
+      ],
+      "source_url": "https://www.dw.com/en/ecb-raises-interest-rates-again-mid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-xml-mrss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Sekretarz handlu USA broni sprzedaży chipów Nvidia do Chin przed senatem",
+      "category": "Trade",
+      "region": "North America",
+      "summary": "Howard Lutnick odrzucił zarzuty, że amerykańskie chipy Nvidia trafiają do Chin, określając pytania senatorów jako „fałszywe wiadomości”. Spotkanie było jednym z najgorętszych w trakcie przesłuchania komisji bankowej.",
+      "body": "Podczas intensywnego przesłuchania senatorzy krytykowali rzekome naruszenia kontroli eksportowych, podnosząc kwestię bezpieczeństwa narodowego. Lutnick argumentował, że wszystkie transakcje są zgodne z obowiązującymi przepisami.\n\nKrytycy wskazują, że technologia Nvidia jest kluczowa dla rozwoju sztucznej inteligencji i może zwiększyć zdolności militarną Chin. Amerykańska administracja podkreśla potrzebę równowagi między innowacją a bezpieczeństwem.\n\nW odpowiedzi na presję, Departament Handlu rozważa wprowadzenie dodatkowych środków kontrolnych, które mogłyby ograniczyć dostęp chińskich firm do najnowocześniejszych chipów.",
+      "image_query": "Nvidia chips China",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Innenleben_der_Nintendo_Switch_20230405_HOF09139_RAW-Export.png/960px-Innenleben_der_Nintendo_Switch_20230405_HOF09139_RAW-Export.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Favre Leuba 1737 Triple Calendar – klasyczna elegancja w nowoczesnym wydaniu",
+      "category": "Watchmaking",
+      "region": "Europe",
+      "summary": "Nowy model Triple Calendar marki Favre Leuba 1737 łączy tradycyjne mechanizmy z nowoczesnym designem, oferując trzy kalendarze w jednej kopercie. Zegarek jest dedykowany miłośnikom klasycznej horologii, którzy cenią precyzję i historię marki.",
+      "body": "Model wprowadza skomplikowany mechanizm trzech kalendarzy – daty, miesiąca i roku – w eleganckiej kopercie ze stali nierdzewnej. Projektanci podkreślili, że inspirowali się pierwotnym rokiem założenia firmy, 1737, co widać w detalach.\n\nZegarek dostępny jest w limitowanej serii 250 sztuk, co podnosi jego wartość kolekcjonerską. Wnętrze podglądu mechanizmu zachwyca precyzyjnym wykończeniem i ręcznym wykończeniem mostków.\n\nFavre Leuba zapowiada, że model będzie dostępny w wybranych butikach i online, a część przychodów zostanie przeznaczona na programy edukacyjne promujące rzemiosło zegarmistrzowskie.",
+      "image_query": "Favre Leuba Triple Calendar",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/favre-leuba-1737-triple-calendar-video-review-price/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Starożytne „penis worms” odsłaniają genetyczne sekrety początków życia",
+      "category": "Science",
+      "region": "Global",
+      "summary": "Naukowcy zbadali DNA rzadkich morskich robaków, które zachowały się od czasów kambru, aby lepiej zrozumieć wczesne etapy ewolucji zwierząt. Odkrycie podważa dotychczasowe teorie o rozwoju pierwszych organizmów wielokomórkowych.",
+      "body": "Zespół z Uniwersytetu w Cambridge przeanalizował genomy tzw. penis worms, które żyją w ekstremalnie głębokich, zimnych wodach. Ich DNA wykazuje unikalne cechy, które łączą cechy roślin i zwierząt.\n\nBadacze sugerują, że te organizmy mogły odgrywać kluczową rolę w przejściu od prostych form życia do bardziej złożonych organizmów. Analiza genów odpowiedzialnych za metabolizm i reprodukcję dostarcza nowych danych o wczesnych mechanizmach biologicznych.\n\nPublikacja wyników w prestiżowym czasopiśmie przyciągnęła uwagę zarówno biologów, jak i paleontologów, otwierając nowe drogi badań nad początkami życia na Ziemi.",
+      "image_query": "ancient marine worms DNA",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "OpenAI odkłada premierę inteligentnego głośnika, by przemyśleć zastosowania biznesowe",
+      "category": "Technology",
+      "region": "North America",
+      "summary": "OpenAI zdecydowało się opóźnić wprowadzenie nowego smart głośnika, aby lepiej ocenić potencjalne zastosowania w sektorze biznesowym. Firma podkreśla, że priorytetem jest bezpieczeństwo i prywatność użytkowników.",
+      "body": "Projekt inteligentnego głośnika miał pierwotnie trafić na rynek pod koniec 2026 roku, ale zespół badawczy zauważył potrzebę dalszych testów pod kątem ochrony danych i integracji z istniejącymi systemami korporacyjnymi.\n\nOpenAI zapowiedziało, że w najbliższych miesiącach skoncentruje się na współpracy z partnerami biznesowymi, aby opracować funkcje dostosowane do środowisk biurowych, takie jak zarządzanie spotkaniami i analiza danych.\n\nEksperci branżowi wskazują, że opóźnienie może dać konkurencji przewagę, ale jednocześnie podkreślają, że odpowiedzialne podejście do AI zwiększy zaufanie konsumentów i regulatorów.",
+      "image_query": "OpenAI smart speaker",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Symbolic_Immortality_%2843121225%29.jpg/960px-Symbolic_Immortality_%2843121225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "SBB zamawia 25 nowych EMU do obsługi linii Léman Express w Genewie",
+      "category": "Railway",
+      "region": "Europe",
+      "summary": "Szwajcarska kolej SBB zamówiła 25 nowoczesnych elektrycznych jednostek trakcyjnych, które wzmocnią usługi regionalne w rejonie Genewy. Pojazdy mają zwiększyć pojemność i częstotliwość kursowania na popularnej trasie Léman Express.",
+      "body": "Nowe EMU, produkowane przez Alstom, będą wyposażone w energooszczędne systemy napędowe oraz nowoczesne systemy informacji pasażerskiej. Ich wprowadzenie planowane jest na wiosnę 2028 roku.\n\nZamówienie ma na celu sprostanie rosnącemu zapotrzebowaniu na transport publiczny w regionie, zwłaszcza po zwiększeniu liczby mieszkańców i turystów korzystających z połączeń transgranicznych.\n\nSBB podkreśla, że nowe pociągi przyczynią się do redukcji emisji CO₂ oraz poprawią komfort podróżnych dzięki lepszemu wyposażeniu wnętrz i dostępności dla osób niepełnosprawnych.",
+      "image_query": "SBB EMU Geneva",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/fleet/sbb-orders-25-emus-for-geneva-services/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Sycylia walczy z emigracją młodych: 500 euro miesięcznie za pozostanie",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Władze Sycylii wprowadziły program wsparcia finansowego, oferujący 500 euro miesięcznie młodym mieszkańcom, aby zatrzymać odpływ ludności z jednego z najbiedniejszych regionów Włoch. Inicjatywa ma na celu wzmocnienie lokalnej gospodarki i demografii wyspy.",
+        "body": "Sycylia, historycznie borykająca się z wysokim bezrobociem i emigracją młodych ludzi do północy Włoch czy innych krajów UE, uruchamia nową strategię retencyjną. Program zakłada wypłatę comiesięcznego świadczenia dla osób, które zdecydują się pozostać na wyspie i podjąć tam zatrudnienie lub działalność gospodarczą. Eksperci oceniają, że to jeden z najambitniejszych projektów socjalno-gospodarczych w historii regionu, mający na celu odwrócenie negatywnych trendów demograficznych.\n\nKrytycy wskazują jednak, że same pieniądze nie rozwiążą strukturalnych problemów rynku pracy, takich jak brak dużych inwestycji przemysłowych czy słaba infrastruktura transportowa. Mimo to, lokalni przedsiębiorcy witają inicjatywę z nadzieją, licząc na wzrost konsumpcji wewnętrznej i stabilizację społeczną. Program ma być testowany przez najbliższe dwa lata, z możliwością rozszerzenia na inne regiony Południa Włoch w przypadku pozytywnych wyników.\n\nInicjatywa ta wpisuje się w szerszy europejski dyskurs o nierównościach regionalnych i konieczności wsparcia peryferii Unii Europejskiej. Sycylijski model może stać się precedensowym przykładem dla innych regionów, które zmagają się z podobnymi wyzwaniami, łącząc wsparcie socjalne z wymogami aktywności zawodowej.",
+        "image_query": "Sicily young people street",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Szwecja: Nauczycielka ukarana za zamknięcie ust dzieciom w przedszkolu",
+        "category": "Edukacja",
+        "region": "Europa",
+        "summary": "Szwedzki sąd nałożył karę finansową na nauczycielkę, która w przedszkolu zamykała dzieciom usta taśmą klejącą. Sprawa wywołała burzliwą debatę o standardach opieki i prawach dzieci w skandynawskim systemie edukacji.",
+        "body": "W Sztokholmie zapadł wyrok w sprawie nauczycielki przedszkolnej, która została uznana za winną stosowania niehumanitarnych metod dyscyplinarnych wobec podopiecznych. Kobieta przyznała się do przyklejania taśmy na ustach dzieci, aby uciszyć je podczas zajęć, a także do naklejania karteczek samoprzylepnych na ich czołach. Sąd uznał te działania za naruszenie praw dziecka i nałożył na sprawczynię grzywnę oraz zakaz wykonywania zawodu na określony czas.\n\nPrzypadek ten wstrząsnął szwedzkim środowiskiem pedagogicznym, które tradycyjnie postrzegane jest jako wzorcowe pod względem poszanowania praw najmłodszych. Organizacje pozarządowe działające na rzecz dzieci domagają się wzmocnienia kontroli nad placówkami oświatowymi i wprowadzenia surowszych kar za nadużycia. Przypadek ten podkreśla, że nawet w krajach o wysokim poziomie zaufania społecznego nie można ignorować sygnałów o nieprawidłowościach w opiece nad dziećmi.\n\nRząd szwedzki zapowiedział przegląd przepisów dotyczących odpowiedzialności karnej personelu oświatowego. Sprawa ta stała się pretekstem do szerszej dyskusji o presji na nauczycieli i potrzebie lepszego wsparcia psychologicznego w placówkach. Eksperci podkreślają, że kluczowe jest wczesne wykrywanie nieprawidłowości i zapewnienie bezpiecznego kanału zgłaszania incydentów przez rodziców i personel.",
+        "image_query": "Swedish preschool classroom",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Wielka Brytania: Plan likwidacji Izby Lordów i resetu polityki",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Brytyjski premier Andy Burnham zaprezentował 10-letni plan reform, w tym propozycję zastąpienia Izby Lordów wybranym ciałem. Zmiana miałaby zakończyć 700-letnią tradycję mianowania dożywotnich senatorów przez premierów.",
+        "body": "Premier Wielkiej Brytanii, Andy Burnham, ogłosił ambitny program reform konstytucyjnych, którego centralnym punktem jest likwidacja Izby Lordów. Zamiast obecnego gremium, składającego się z mianowanych dożywotnio parów i lordów duchownych, miałoby powstać ciało wybrane w powszechnych wyborach. Taka zmiana miałaby na celu zwiększenie legitymizacji demokracji i odcięcie elit politycznych od bezpośredniego wpływu na kształtowanie prawa bez mandatu społecznego.\n\nPlan ten spotkał się z mieszanymi reakcjami w parlamencie. Zwolennicy argumentują, że Izba Lordów stała się anachronizmem, który utrudnia sprawne rządzenie i faworyzuje interesy establishmentu. Przeciwnicy obawiają się, że zmiana struktury parlamentu może destabilizować system polityczny i wydłużyć proces legislacyjny. Reformatorzy podkreślają jednak, że w dobie kryzysu zaufania do instytucji, modernizacja jest koniecznością, a nie luksusem.\n\nWprowadzenie zmian wymagałoby skomplikowanego procesu legislacyjnego i prawdopodobnie referendum ogólnokrajowego. Brytyjska scena polityczna, zdominowana przez spory o tożsamość narodową i rolę w Europie, staje przed wyzwaniem przedefiniowania fundamentów swojego systemu rządów. Sukces tego projektu będzie testem dla zdolności brytyjskiego establishmentu do adaptacji się do współczesnych wyzwań demokratycznych.",
+        "image_query": "UK House of Lords chamber",
+        "sources": [
+          "France 24 Europe"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chamber_of_the_House_of_Lords_benches.jpg/960px-Chamber_of_the_House_of_Lords_benches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Kongres USA unieważnia weto prezydenta w sprawie aktów Epsteina",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Izba Reprezentantów i Senat USA przegłosowały unieważnienie weta prezydenta Trumpa dotyczącego ujawnienia aktów Jeffrey'a Epsteina. To rzadki przypadek, w którym Kongres pokonuje prezydenta, sygnalizując początek nowej, konfrontacyjnej fazy w relacjach między władzami.",
+        "body": "W Waszyngtonie doszło do historycznego starcia między prezydentem a Kongresem, gdy obie izby parlamentu przegłosowały unieważnienie weta nałożonego na ustawę o transparentności aktów dotyczących Jeffrey'a Epsteina. Prezydent Trump argumentował, że ujawnienie dokumentów naruszyłoby prywatność ofiar i narażało urzędników na ataki prawne, jednak parlamentarzyści uznali, że prawo obywateli do informacji jest nadrzędne. Głosowanie przebiegło z dużą przewagą, co świadczy o silnym poparciu dla tej inicjatywy w obu partiach.\n\nAnalitycy polityczni interpretują ten incydent jako zapowiedź trudniejszej współpracy między Białym Domem a Kongresem w nadchodzących miesiącach. Po okresie, w którym prezydent cieszył się szerokim poparciem w parlamencie, obecna konfrontacja sugeruje, że opozycja oraz część jego własnej partii są gotowe do stawiania czoła jego decyzjom. Sytuacja ta może wpłynąć na przyszłe negocjacje budżetowe i legislacyjne, zwiększając polaryzację w amerykańskim życiu publicznym.\n\nSprawa aktów Epsteina od lat budzi ogromne zainteresowanie opinii publicznej, a jej rozstrzygnięcie ma wymiar nie tylko prawny, ale i symboliczny. Ujawnienie dokumentów może rzucić nowe światło na powiązania elit politycznych i biznesowych z postaciami z marginesu społecznego. Dla prezydenta Trumpa, który wielokrotnie odnosił się do tej sprawy, porażka w Kongresie stanowi polityczny cios, który może osłabić jego pozycję przed kolejnymi wyborami.",
+        "image_query": "US Congress voting chamber",
+        "sources": [
+          "BBC US & Canada",
+          "NPR News"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Apple i Micron ogłaszają miliardowy kontrakt na produkcję pamięci w USA",
+        "category": "Technologia",
+        "region": "Ameryka Północna",
+        "summary": "Apple i Micron podpisały umowę wartą 8,5 miliarda dolarów na produkcję pamięci dla modemu Apple w amerykańskich fabrykach. Inwestycja ma rozpocząć się w 2028 roku i jest odpowiedzią na naciski na repatriację łańcuchów dostaw.",
+        "body": "W odpowiedzi na rosnące presje polityczne i ekonomiczne dotyczące bezpieczeństwa łańcuchów dostaw, Apple i Micron ogłosiły strategiczne partnerstwo warte 8,5 miliarda dolarów. Umowa zakłada budowę i uruchomienie produkcji pamięci RAM dedykowanej modemu Apple w zakładach na terenie Stanów Zjednoczonych. Produkcja ma ruszyć w 2028 roku, co oznacza, że gigant technologiczny będzie w stanie zaspokajać część swoich potrzeb w kraju, zamiast importować komponenty z Azji.\n\nInwestycja ta jest częścią szerszej strategii Apple mającej na celu dywersyfikację źródeł dostaw i zmniejszenie zależności od chińskich fabryk. Dla Microna, jedynego dużego producenta pamięci DRAM w USA, to szansa na umocnienie pozycji na rynku i zwiększenie skali produkcji. Eksperci uważają, że taki ruch może zainspirować inne firmy technologiczne do podobnych inwestycji, przyspieszając proces reindustrializacji sektora półprzewodników w Ameryce Północnej.\n\nKontrowersje towarzyszące tej decyzji dotyczą głównie kosztów i efektywności. Produkcja w USA jest znacznie droższa niż w Azji, co może przełożyć się na wyższe ceny urządzeń końcowych. Z drugiej strony, rząd federalny oferuje liczne subsydia i ulgi podatkowe, które mają zniwelować różnice kosztowe. Sukces tego projektu będzie kluczowy dla przyszłości amerykańskiej polityki przemysłowej w sektorze high-tech.",
+        "image_query": "Apple semiconductor factory",
+        "sources": [
+          "Ars Technica"
+        ],
+        "source_url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Metro w Waszyngtonie zagrożone cięciami usług i podwyżkami biletów",
+        "category": "Infrastruktura",
+        "region": "Ameryka Północna",
+        "summary": "System metra w Waszyngtonie stoi w obliczu poważnych cięć w rozkładzie jazdy i podwyżek cen biletów, jeśli nie zostanie zatwierdzony pakiet finansowania regionalnego. Brak środków zagraża stabilności transportu publicznego w stolicy USA.",
+        "body": "Operator metra w Waszyngtonie ostrzega, że bez dodatkowego finansowania z regionu stołecznego, system będzie zmuszony do drastycznych cięć w liczbie kursów i podniesienia cen biletów. Obecny budżet nie pokrywa rosnących kosztów utrzymania starych tuneli i taboru, co prowadzi do częstych awarii i opóźnień. Mieszkańcy stolicy, którzy codziennie korzystają z metra, obawiają się, że dalsze pogorszenie jakości usług może sparaliżować komunikację w aglomeracji.\n\nSpór dotyczy podziału kosztów między władze federalne a lokalne samorządy. Operator metra argumentuje, że system służy całemu regionowi, a nie tylko miastu Waszyngton, dlatego koszty powinny być dzielone proporcjonalnie do liczby pasażerów. Władze lokalne z kolei wskazują na ograniczone możliwości budżetowe i domagają się większego wsparcia z Waszyngtonu. Negocjacje są utrudnione przez polaryzację polityczną i brak konsensusu co do priorytetów wydatkowania publicznych środków.\n\nJeśli pakiet finansowy nie zostanie zatwierdzony w najbliższym kwartale, pasażerowie mogą spodziewać się skrócenia godzin pracy metra w weekendy i nocach, a także likwidacji niektórych tras. Eksperci transportowi ostrzegają, że może to doprowadzić do wzrostu ruchu samochodowego i zaostrzenia problemów z zanieczyszczeniem powietrza. Sytuacja ta jest symbolem szerszych problemów z finansowaniem infrastruktury publicznej w dużych amerykańskich miastach.",
+        "image_query": "Washington DC metro station",
+        "sources": [
+          "International Railway Journal"
+        ],
+        "source_url": "https://www.railjournal.com/regions/north-america/washington-dc-metro-faces-service-cuts/",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Peru: Lawiny błotne zabiły co najmniej 13 osób w Andach",
+        "category": "Katastrofy naturalne",
+        "region": "Ameryka Południowa",
+        "summary": "Nadmierny deszcz nasilony przez zjawisko El Niño spowodował lawiny błotne w peruwiańskich Andach, zabijając co najmniej 13 osób. Zniszczone zostały domy i infrastruktura w dotkniętych regionach.",
+        "body": "W górskich regionach Peru doszło do tragicznych skutków ekstremalnych opadów deszczu, które nasiliły się pod wpływem zjawiska El Niño. Lawiny błotne i skalne pochłonęły co najmniej 13 ofiar śmiertelnych, a setki osób zostały ewakuowane z zagrożonych obszarów. Woda i błoto zniszczyły domy, drogi i mosty, odcięte od świata społeczności górskie. Władze ogłosiły stan wyjątkowy w dotkniętych prowincjach i skierowały tam siły zbrojne do pomocy humanitarnej.\n\nEkspertów klimatycznych ostrzegają, że zmiana klimatu sprawia, że zjawiska takie jak El Niño stają się bardziej gwałtowne i nieprzewidywalne, co zwiększa ryzyko katastrof naturalnych w Andach. Peru, ze względu na swoją geograficzną pozycję i słabą infrastrukturę w regionach górskich, jest szczególnie podatne na tego typu zagrożenia. Rząd zapowiada inwestycje w systemy wczesnego ostrzegania i modernizację dróg, aby zmniejszyć skutki przyszłych klęsk.\n\nOfiary katastrofy i ich rodziny zmagają się teraz z problemem odbudowy i utraty środków do życia. Organizacje pozarządowe apelują o międzynarodową pomoc finansową, aby wesprzeć proces rekonstrukcji. Tragedia ta przypomina o konieczności adaptacji do zmian klimatycznych i wzmocnienia odporności infrastruktury w regionach narażonych na ekstremalne zjawiska pogodowe.",
+        "image_query": "Peru Andes mudslide",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Urugwaj popiera negocjacje handlowe Brazylii i Kanady poza Mercosur",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Rząd Urugwaju wyraził aprobatę dla negocjacji w sprawie umowy o wolnym handlu między Brazylią a Kanadą, prowadzonych poza strukturą Mercosur. Decyzja ta ma na celu zwiększenie elastyczności handlowej regionu.",
+        "body": "Urugwaj, tradycyjnie lojalny wobec bloku Mercosur, zaskoczył partnerów, wyrażając poparcie dla negocjacji handlowych między Brazylią a Kanadą prowadzonych poza ramami organizacji. Rząd w Montevideo argumentuje, że taka elastyczność pozwoli na szybsze zawarcie korzystnych umów i zwiększenie konkurencyjności eksportu regionalnego. Decyzja ta może otworzyć drogę do innych bilateralnych negocjacji, które dotychczas były blokowane przez wymóg jednolitego stanowiska bloku.\n\nKrytycy tej decyzji obawiają się, że osłabi ona spójność Mercosur i doprowadzi do fragmentacji polityki handlowej Ameryki Południowej. Brazylia, jako największa gospodarka bloku, zyskuje na tej sytuacji, zyskując większą swobodę w negocjacjach z partnerami z Północy. Urugwaj, z kolei, liczy na to, że bliska współpraca z Brazylią pozwoli mu utrzymać pozycję kluczowego partnera handlowego w regionie.\n\nNegocjacje brazylijsko-kanadyjskie skupiają się na dostępie do rynków rolnych i usługowych. Kanada jest zainteresowana importem brazylijskiej soi i kawy, a Brazylia liczy na zwiększenie eksportu do Kanady. Sukces tych rozmów może stać się modelem dla innych krajów Ameryki Południowej, które chcą nawiązać bliższe relacje handlowe z krajami rozwiniętymi, omijając biurokratyczne procedury Mercosur.",
+        "image_query": "Uruguay Brazil trade port",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Admiral_William_Brown_%281348238940%29.jpg/960px-Admiral_William_Brown_%281348238940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Argentyna odbiera pierwsze helikoptery Black Hawk od USA",
+        "category": "Obronność",
+        "region": "Ameryka Południowa",
+        "summary": "Argentyna otrzymała pierwsze dwa helikoptery UH-60L Black Hawk od Stanów Zjednoczonych, co ministerstwo obrony określiło jako historyczny skok technologiczny. Zakup ma wzmocnić zdolności logistyczne i ratunkowe sił zbrojnych.",
+        "body": "Argentyna oficjalnie przejęła pierwsze dwa helikoptery UH-60L Black Hawk, dostarczone przez Stany Zjednoczone w ramach umowy o współpracy wojskowej. Ministerstwo Obrony Argentyny podkreśliło, że to „historyczny skok naprzód” dla sił zbrojnych, które dotychczas opierały się na starszych modelach helikopterów. Maszyny te mają być wykorzystywane do misji transportowych, ewakuacji medycznej i wsparcia operacji w trudnym terenie andyjskim.\n\nZakup Black Hawków jest częścią szerszej modernizacji argentyńskich sił powietrznych i lądowych, która ma na celu zwiększenie interoperacyjności z sojusznikami z NATO i innymi partnerami. Helikoptery te są znane ze swojej niezawodności i zdolności do operowania w ekstremalnych warunkach, co jest kluczowe dla Argentyny ze względu na jej rozległy i zróżnicowany teren. Szkolenie argentyńskich pilotów i mechaników odbywa się w Stanach Zjednoczonych, co dodatkowo wzmacnia więzi wojskowe między oboma krajami.\n\nDecyzja o zakupie tych maszyn spotkała się z poparciem większości partii politycznych, które uznają ją za strategiczną inwestycję w bezpieczeństwo narodowe. Krytycy wskazują jednak na wysokie koszty utrzymania i konieczność budowy odpowiedniej infrastruktury serwisowej. Mimo to, rząd argumentuje, że korzyści operacyjne i dyplomatyczne przewyższają koszty, a Black Hawki staną się symbolem nowoczesnej argentyńskiej armii.",
+        "image_query": "Argentina Black Hawk helicopter",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/17/argentina-receives-first-us-black-hawk-helicopters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/1-228th_Aviation_Regiment_Commander_tours_Los_Condores_Air_Base_%288623134%29.jpg/960px-1-228th_Aviation_Regiment_Commander_tours_Los_Condores_Air_Base_%288623134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Filipiny: Sara Duterte odwołana z funkcji wiceprezydent i zakazana w polityce",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Sąd impeachmentowy na Filipinach skazał Sarę Duterte za nieuzasadnione bogactwo, odwołując ją z funkcji wiceprezydent i zakazując jej działalności politycznej. Wyrok ten stanowi precedens w filipińskiej historii politycznej.",
+        "body": "Na Filipinach zapadł historyczny wyrok, w którym sąd impeachmentowy uznał Sarę Duterte, córkę byłego prezydenta Rodrigo Duterte, za winną nieuzasadnionego bogactwa. W wyniku tego wyroku została ona odwołana z funkcji wiceprezydent i zakazano jej kandydowania na jakiekolwiek stanowisko publiczne przez określony czas. Wyrok ten jest pierwszym tak surowym karaniem członka rodziny politycznej, która przez lata dominowała w filipińskim życiu publicznym.\n\nSąd uznał, że majątek Sary Duterte znacząco przekracza jej legalne dochody, co stanowi naruszenie konstytucji i kodeksu etycznego. Proces impeachmentowy trwał wiele miesięcy i był transmitowany na żywo, przyciągając uwagę opinii publicznej. Wyrok ten może mieć daleko idące konsekwencje dla przyszłych wyborów, osłabiając pozycję klanu Duterte, który był jedną z najsilniejszych frakcji politycznych w kraju.\n\nOpozycja polityczna wita wyrok z zadowoleniem, widząc w nim sygnał, że instytucje państwowe zaczynają odzyskiwać niezależność. Zwolennicy Duterte oskarżają sąd o polityczne motywy i zapowiadają protesty. Wyrok ten może przyspieszyć konsolidację opozycji i zmienić układ sił przed kolejnymi wyborami prezydenckimi, które są kluczowe dla kierunku rozwoju Filipin.",
+        "image_query": "Philippines Sara Duterte court",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Indie: Bezpieczeństwo energetyczne pod presją konfliktu na Bliskim Wschodzie",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Konflikt na Bliskim Wschodzie zakłóca dostawy ropy i gazu, stawiając indyjskie bezpieczeństwo energetyczne przed poważnym testem. Indie muszą dywersyfikować źródła energii, aby zminimalizować ryzyko.",
+        "body": "Indie, będące jednym z największych importerów ropy naftowej i gazu na świecie, stają w obliczu poważnego kryzysu energetycznego spowodowanego konfliktem na Bliskim Wschodzie. Zakłócenia w dostawach z Zatoki Perskiej i regionu Morza Czerwonego prowadzą do wzrostu cen energii i niepewności na rynkach. Rząd indyjski intensyfikuje wysiłki na rzecz dywersyfikacji źródeł energii, szukając alternatywnych dostawców w Afryce i Ameryce Północnej.\n\nEksperci ostrzegają, że długotrwały konflikt może wpłynąć na wzrost gospodarczy Indii, zwiększając koszty produkcji i inflację. Rząd rozważa wprowadzenie subsydiów dla sektora energetycznego i przyspieszenie inwestycji w odnawialne źródła energii, takie jak energia słoneczna i wiatrowa. Indie mają ogromny potencjał w tym zakresie, ale infrastruktura sieciowa nie jest jeszcze w pełni gotowa do absorpcji dużych ilości energii odnawialnej.\n\nSytuacja ta wymusza na Indiach przemyślenie swojej polityki zagranicznej i energetycznej. Kraj musi znaleźć równowagę między zależnością od taniej ropy z Bliskiego Wschodu a koniecznością budowy odporności na przyszłe kryzysy. Inwestycje w infrastrukturę energetyczną i dywersyfikacja dostawców staną się kluczowymi priorytetami dla rządu w nadchodzących latach.",
+        "image_query": "India oil refinery energy",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-20"
+      },
+      {
+        "title": "Pakistan: Firmy wykorzystują brak praw pracowniczych dla zdalnych pracowników",
+        "category": "Praca",
+        "region": "Azja",
+        "summary": "Międzynarodowe firmy IT wykorzystują pracowników w Pakistanie, aby obniżyć koszty, korzystając z luk prawnych. Pracownicy zdalni mogą być zwalniani bez ostrzeżenia i bez możliwości odwołania.",
+        "body": "W Pakistanie rośnie zjawisko wykorzystywania pracowników zdalnych przez międzynarodowe firmy technologiczne, które szukają taniej siły roboczej. Pracownicy IT w Pakistanie często nie mają odpowiedniej ochrony prawnej, co pozwala firmom na zwalnianie ich bez ostrzeżenia i bez wypłaty odszkodowań. Sytuacja ta jest wynikiem luk w lokalnym prawie pracy, które nie nadąża za rozwojem gospodarki cyfrowej.\n\nOrganizacje pozarządowe apelują o reformę prawa pracy, aby objąć ochroną pracowników zdalnych i freelancerów. Wskazują, że brak regulacji prowadzi do wyzysku i pogarsza warunki życia młodych specjalistów, którzy często pracują w nieformalnych warunkach. Firmy argumentują, że elastyczność zatrudnienia jest kluczowa dla konkurencyjności, ale krytycy twierdzą, że jest to pretekst do unikania odpowiedzialności za pracowników.\n\nRząd pakistański stoi przed wyzwaniem regulacji tego sektora, aby przyciągnąć inwestycje, ale jednocześnie chronić prawa pracowników. Eksperci sugerują wprowadzenie jasnych wytycznych dotyczących umów o pracę zdalną i mechanizmów rozstrzygania sporów. Bez takich zmian, Pakistan może stać się „fabryką” taniej siły roboczej, co nie przyczyni się do zrównoważonego rozwoju gospodarczego.",
+        "image_query": "Pakistan remote worker IT",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Workers_Team_and_Guests_at_Ceremony_%287500514414%29.jpg/960px-Workers_Team_and_Guests_at_Ceremony_%287500514414%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Nigeria: Przetrwali ataki wspólnotowe, opowiadają o horrorze",
+        "category": "Społeczeństwo",
+        "region": "Afryka",
+        "summary": "Ofiary niedawnych ataków na wspólnoty w Nigerii opowiadają o traumie i strachu, które towarzyszą konfliktom o ziemię i prawa do wypasu. Sytuacja pogarsza się z powodu braku skutecznej interwencji państwa.",
+        "body": "W Nigerii, gdzie konflikty o ziemię i prawa do wypasu bydła od lat prowadzą do przemocy, ofiary niedawnych ataków dzielą się swoimi historiami. Mieszkańcy dotkniętych regionów opisują sceny chaosu, zniszczeń i śmierci, które zniszczyły ich społeczności. Brak skutecznej ochrony ze strony policji i armii pogłębia poczucie bezradności i nieufności wobec państwa.\n\nKonflikty te mają korzenie w historycznych podziałach etnicznych i zmianach klimatycznych, które wymuszają migracje pasterzy na nowe tereny. Wzrost napięć prowadzi do cyklu zemsty, w którym każda strona dąży do odwetu za wcześniejsze ataki. Organizacje humanitarne apelują o mediację i inwestycje w rozwój lokalny, aby złagodzić przyczyny konfliktu.\n\nRząd nigeryjski stoi przed wyzwaniem odbudowy zaufania i zapewnienia bezpieczeństwa w regionach dotkniętych przemocą. Eksperci sugerują, że kluczowe jest włączenie liderów lokalnych w procesy decyzyjne i inwestycje w edukację oraz infrastrukturę. Bez trwałych rozwiązań, konflikty te mogą eskalować, zagrażając stabilności całego kraju.",
+        "image_query": "Nigeria community conflict",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Dukawa_peolple_in_Tungan_Tankari_village_in_Kebbi_State_of_Nigeria.jpg/960px-Dukawa_peolple_in_Tungan_Tankari_village_in_Kebbi_State_of_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Etiopia: Uzbrojeni napastnicy porywają 22 kobiety dla okupu",
+        "category": "Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "W południowej Etiopii uzbrojeni napastnicy porwali 22 kobiety, żądając okupu za ich uwolnienie. Incydent ten podkreśla rosnące zagrożenie przestępczością zorganizowaną w regionie.",
+        "body": "W południowej Etiopii doszło do dramatycznego incydentu, w którym uzbrojeni napastnicy porwali 22 kobiety, żądając okupu za ich uwolnienie. Policja prowadzi operację poszukiwawczą, ale sytuacja jest skomplikowana przez trudny teren i brak wystarczających zasobów. Mieszkańcy regionu żyją w strachu, obawiając się kolejnych ataków.\n\nPorywanie dla okupu staje się coraz częstszym zjawiskiem w Etiopii, gdzie słaba obecność państwa w odległych regionach stwarza próżnię, którą wypełniają grupy przestępcze. Ekspertów bezpieczeństwa ostrzegają, że bez skutecznej interwencji państwa i wsparcia międzynarodowego, problem ten może się nasilić. Rząd etioński zapowiada zwiększenie wydatków na policję i armię, ale krytycy wskazują na brak transparentności w zarządzaniu tymi środkami.\n\nOfiary porywania i ich rodziny zmagają się z traumą i presją finansową związaną z żądaniami okupu. Organizacje pozarządowe apelują o pomoc psychologiczną i finansową dla poszkodowanych. Sytuacja ta jest symbolem szerszych problemów z bezpieczeństwem i rozwojem w Etiopii, gdzie konflikty wewnętrzne i bieda sprzyjają przestępczości zorganizowanej.",
+        "image_query": "Ethiopia security police",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/",
+        "image_url": "",
+        "id": "art-23"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "Al Jazeera: AI odkrywa luki w kryptografii chroniącej internet",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Powodzie w Dar es Salaam pozostawiły setki bez dachu nad głową",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: TikTok ukarany rekordową grzywną 1,9 mld euro za uzależniające fu",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Europejski Bank Centralny podniósł stopy procentowe po raz trzeci",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-mid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC World: Sekretarz handlu USA broni sprzedaży chipów Nvidia do Chin przed ",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Favre Leuba 1737 Triple Calendar – klasyczna elegancja w nowoczes",
+      "url": "https://monochrome-watches.com/favre-leuba-1737-triple-calendar-video-review-price/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Starożytne „penis worms” odsłaniają genetyczne sekrety początków ",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "title": "Ars Technica: OpenAI odkłada premierę inteligentnego głośnika, by przemyśleć za",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+    },
+    {
+      "title": "International Railway Journal: SBB zamawia 25 nowych EMU do obsługi linii Léman Express w Genewi",
+      "url": "https://www.railjournal.com/fleet/sbb-orders-25-emus-for-geneva-services/"
+    },
+    {
+      "title": "BBC Europe: Sycylia walczy z emigracją młodych: 500 euro miesięcznie za pozos",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Szwecja: Nauczycielka ukarana za zamknięcie ust dzieciom w przeds",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "France 24 Europe: Wielka Brytania: Plan likwidacji Izby Lordów i resetu polityki",
+      "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords"
+    },
+    {
+      "title": "BBC US & Canada: Kongres USA unieważnia weto prezydenta w sprawie aktów Epsteina",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ars Technica: Apple i Micron ogłaszają miliardowy kontrakt na produkcję pamięci",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    },
+    {
+      "title": "International Railway Journal: Metro w Waszyngtonie zagrożone cięciami usług i podwyżkami biletó",
+      "url": "https://www.railjournal.com/regions/north-america/washington-dc-metro-faces-service-cuts/"
+    },
+    {
+      "title": "BBC Latin America: Peru: Lawiny błotne zabiły co najmniej 13 osób w Andach",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Urugwaj popiera negocjacje handlowe Brazylii i Kanady poza Mercos",
+      "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Argentyna odbiera pierwsze helikoptery Black Hawk od USA",
+      "url": "https://en.mercopress.com/2026/12/17/argentina-receives-first-us-black-hawk-helicopters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Filipiny: Sara Duterte odwołana z funkcji wiceprezydent i zakazan",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Indie: Bezpieczeństwo energetyczne pod presją konfliktu na Bliski",
+      "url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Pakistan: Firmy wykorzystują brak praw pracowniczych dla zdalnych",
+      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Nigeria: Przetrwali ataki wspólnotowe, opowiadają o horrorze",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Etiopia: Uzbrojeni napastnicy porywają 22 kobiety dla okupu",
+      "url": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/"
+    }
+  ],
+  "issue_number": 24
+}
