@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-19",
+  "editorial_lead": "Świat stoi w obliczu eskalacji napięć geopolitycznych, od uderzeń w infrastrukturę krytyczną na Ukrainie po bezprecedensowe decyzje obronne Japonii. Jednocześnie nauka i technologia przyniosły przełomowe odkrycia, od najczystszej galaktyki po nowe metody recyklingu plastiku z dwutlenku węgla.",
+  "top5": [
+    {
+      "title": "Ukraina uderza w most do Krymu, Rosja potwierdza zawieszenie ruchu pociągów",
+      "category": "Konflikty zbrojne",
+      "region": "Europa Wschodnia",
+      "summary": "Rosyjskie ministerstwo transportu potwierdziło, że ukraiński atak na most do Krymu spowodował tymczasowe wstrzymanie ruchu kolejowego. Skala uszkodzeń infrastruktury krytycznej pozostaje na razie nieznana.",
+      "body": "Atak na most krymski stanowi kolejny istotny element wojny informacyjnej i militarnej, w której obie strony starają się podważyć morale przeciwnika. Zawieszenie ruchu pociągów, choć tymczasowe, sygnalizuje, że ukraińskie siły zbrojne posiadają zdolności do rażenia celów o strategicznym znaczeniu logistycznym.\n\nRosyjskie władze podkreślają, że zakres uszkodzeń jest oceniany, co sugeruje, że infrastruktura może być poważnie nadszarpnięta. Eksperci wojskowi wskazują, że takie uderzenia mają na celu nie tylko fizyczne zniszczenie, ale także demoralizację społeczeństwa rosyjskiego, które postrzega Krym jako nieodłączną część kraju.\n\nReakcja społeczności międzynarodowej na ten incydent będzie kluczowa dla dalszego przebiegu konfliktu. Państwa zachodnie obserwują, czy atak ten otworzy nowy rozdział w eskalacji działań zbrojnych, czy też pozostanie w ramach dotychczasowej doktryny asymetrycznej odpowiedzi na rosyjską agresję.",
+      "image_query": "Crimea bridge explosion",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Japonia zatwierdza znaczący wzrost wydatków obronnych w obliczu 'silnego poczucia kryzysu'",
+      "category": "Polityka zagraniczna",
+      "region": "Azja Pacyficzna",
+      "summary": "Japoński rząd zatwierdził plan znacznego zwiększenia budżetu obronnego, wskazując na Chiny jako największe wyzwanie strategiczne. Pekin ostro zareagował, oskarżając Tokio o zagrażanie pokojowi regionalnemu.",
+      "body": "Decyzja Japonii o zwiększeniu wydatków na obronność jest odpowiedzią na zmieniający się krajobraz bezpieczeństwa w Azji Pacyficznej. Oficjalne uzasadnienie planu, nazywające Chiny 'największym wyzwaniem strategicznym', wyznacza nową, twardszą linię w relacjach tokijsko-pekińskich.\n\nReakcja Chin, które oskarżyły Japonię o destabilizację regionu, wskazuje na ryzyko dalszej eskalacji napięć. Wzrost budżetu obronnego może obejmować nowoczesne systemy rakietowe, cyberbezpieczeństwo oraz zdolności do odstraszania, co fundamentalnie zmienia równowagę sił w regionie.\n\nDla sojuszników Japonii, w tym Stanów Zjednoczonych, ta decyzja jest sygnałem wzmocnienia paktu bezpieczeństwa. Jednocześnie rodzi pytania o koszty ekonomiczne i społeczne takiego przedsięwzięcia oraz o to, jak Japonia będzie balansować między rolą państwa demokratycznego a rosnącymi ambicjami militarnymi.",
+      "image_query": "Japan defense spending",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-2"
+    },
+    {
+      "title": "Chile: Długie wyroki dla strażaków i leśników za podpalenia, które zabiły 138 osób",
+      "category": "Kryminalistyka",
+      "region": "Ameryka Południowa",
+      "summary": "Sąd w Chile skazał siedmiu oskarżonych na kary od 20 do 38 lat więzienia za podpalenia, które w 2024 roku pochłonęły 138 ofiar. Wyrok jest odpowiedzią na jedną z najtragiczniejszych katastrof w historii kraju.",
+      "body": "Wyroki wydane w Chile stanowią symboliczne zamknięcie jednego z najciemniejszych rozdziałów w historii kraju. Skazanie strażaków i leśników na wieloletnie pozbawienie wolności podkreśla, że państwo traktuje celowe podpalenia jako przestępstwa o najwyższym stopniu zła.\n\nTragedia z 2024 roku, w której zginęło 138 osób, wstrząsnęła społeczeństwem i zmusiła władze do rewizji protokołów bezpieczeństwa oraz zarządzania kryzysowego. Wyrok ten może stać się precedensem w walce z przestępczością zorganizowaną, która często stoi za takimi aktami w celu zysku lub zemsty.\n\nRodziny ofiar wyraziły ulgę, ale jednocześnie zaapelowały o dalsze ściganie wszystkich osób odpowiedzialnych za te zbrodnie. Przypadek ten rzuca światło na systemowe problemy w Chile, takie jak susze, które ułatwiają rozprzestrzenianie się pożarów, oraz na konieczność lepszej koordynacji służb ratunkowych.",
+      "image_query": "Chile forest fire victims",
+      "sources": [
+        "BBC Latin America"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Luigi Mangione skazany na ponad 35 lat więzienia za zabójstwo CEO branży medycznej",
+      "category": "Prawo",
+      "region": "Ameryka Północna",
+      "summary": "Sąd w Nowym Jorku skazał Luigiego Mangione'a na karę pozbawienia wolności za zamordowanie Briana Thompsona. Przed ogłoszeniem wyroku rodzina ofiary złożyła wzruszające oświadczenia, a oskarżony wygłosił szczegółowe przeprosiny.",
+      "body": "Wyrok dla Luigiego Mangione'a kończy jeden z najbardziej medialnych procesów w Stanach Zjednoczonych, który podzielił opinię publiczną. Kara ponad 35 lat więzienia odzwierciedla powagę zarzutów, ale też złożoność motywacji oskarżonego, który przedstawiał się jako osoba działająca w imieniu systemu opieki zdrowotnej.\n\nWystąpienia rodziny Briana Thompsona, które były pełne emocji i bólu, kontrastowały z chłodną, szczegółową apologią Mangione'a. Ten kontrast podkreśla ludzki wymiar zbrodni i jej wpływ na najbliższych ofiary, którzy muszą teraz żyć z traumą utraty bliskiej osoby.\n\nPrzypadek ten wywołał szeroką debatę o nierównościach w amerykańskim systemie opieki zdrowotnej i o granicach dopuszczalnej radykalizacji. Dla wielu obserwatorów wyrok ten jest sygnałem, że wymiar sprawiedliwości potraktował tę sprawę jako zwykłe morderstwo, pomijając społeczne tło, które oskarżony próbował wykorzystać do zyskania sympatii.",
+      "image_query": "Luigi Mangione court",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Najmniejsza galaktyka chemicznie czysta odkryta przypadkowo przez astronomów",
+      "category": "Nauka",
+      "region": "Globalne",
+      "summary": "Astronomowie odkryli galaktykę składającą się niemal wyłącznie z wodoru i helu z Wielkiego Wybuchu. Odkrycie to może zmienić nasze rozumienie formowania się pierwszych gwiazd we Wszechświecie.",
+      "body": "Przypadkowe odkrycie galaktyki o niezwykle niskiej metaliczności jest jednym z najważniejszych wydarzeń astronomicznych ostatnich lat. Obecność niemal wyłącznie wodoru i helu sugeruje, że galaktyka ta pochodzi z bardzo wczesnych etapów historii Wszechświata.\n\nDane te stanowią klucz do zrozumienia, jak formowały się pierwsze gwiazdy i jak ewoluowała chemia kosmiczna. Badacze mogą teraz testować modele kosmologiczne, które do tej pory opierały się na teoretycznych założeniach dotyczących składu materii w młodym Wszechświecie.\n\nOdkrycie to podkreśla, jak wiele wciąż nie wiemy o strukturze Wszechświata i jak ważne są obserwacje o wysokiej rozdzielczości. Może ono również otworzyć nowe ścieżki badawcze, koncentrujące się na poszukiwaniu innych galaktyk o podobnych cechach, co pozwoli na rekonstrukcję historii kosmicznej z większą precyzją.",
+      "image_query": "pristine galaxy discovery",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Franck Muller Vanguard Revolution 3 Skeleton: Nowa era wieloosiowych tourbillonów",
+      "category": "Zegarmistrzostwo",
+      "region": "Globalne",
+      "summary": "Franck Muller przedstawia nową wersję swojego ikonicznego modelu Vanguard Revolution 3 w wersji Skeleton. Zegarek łączy historyczną innowację z nowoczesnym designem, oferując jeden z najbardziej ambitnych mechanizmów na rynku.",
+      "body": "Oryginalny model Revolution 3 był kamieniem milowym w historii zegarmistrzostwa, wprowadzając wieloosiowy tourbillon, który rewolucjonizował sposób prezentacji czasu. Nowa wersja Skeleton zachowuje tę dziedzictwo, ale przenosi je w bardziej współczesne, minimalistyczne otoczenie, co przyciąga uwagę kolekcjonerów szukających unikalności.\n\nTechniczne wyzwania związane z budową takiego mechanizmu są ogromne. Każdy element musi być precyzyjnie wyważony, aby zapewnić płynność ruchu i dokładność pomiaru czasu. Franck Muller udowodnił, że jest w stanie sprostać tym wyzwaniom, tworząc dzieło, które jest zarówno inżynieryjnym osiągnięciem, jak i sztuką.\n\nDla entuzjastów zegarków mechanicznych ten model to nie tylko narzędzie do mierzenia czasu, ale też manifestacja dążenia do perfekcji. Jego limitowana dostępność i wysoka cena czynią go obiektem pożądania, ale też symbolem najwyższych standardów w branży zegarmistrzowskiej.",
+      "image_query": "Franck Muller tourbillon",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/review_franc_muller_vanguard_revolution_3_skeleton_the_descendant_of_a_watch_that_once_was_revolutionary/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Pradawne 'robaki penisa' ujawniają genetyczne sekrety początku życia zwierzęcego",
+      "category": "Nauka",
+      "region": "Globalne",
+      "summary": "Badacze analizują dobrze zachowane genomy prastarych robaków morskich, które żyły 540 milionów lat temu. Odkrycia te kwestionują dotychczasowe poglądy na temat ewolucji zwierząt.",
+      "body": "Analiza genomów prastarych organizmów, znanych jako 'robaki penisa', dostarcza bezcennych danych na temat wczesnych etapów ewolucji życia na Ziemi. Ich DNA zachowało się w niespotykany sposób, co pozwala naukowcom na odczytanie informacji, które byłyby nieosiągalne w przypadku innych skamieniałości.\n\nOdkrycia te rzucają nowe światło na to, jak wyglądały pierwsze zwierzęta i jak rozwijały się ich systemy biologiczne. Wyzwania dla dotychczasowych teorii ewolucyjnych mogą prowadzić do rewizji podręczników biologii i lepszego zrozumienia genezy złożoności życia.\n\nPraca nad tymi genomami wymaga zaawansowanych technik sekwencjonowania i analizy bioinformatycznej. Wyniki badań mogą mieć daleko idące konsekwencje nie tylko dla biologii ewolucyjnej, ale też dla medycyny, pomagając zrozumieć podstawowe mechanizmy komórkowe, które są wspólne dla wszystkich zwierząt.",
+      "image_query": "ancient worm genome",
+      "sources": [
+        "ScienceDaily Top Science"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Chemiści zamieniają dwutlenek węgla z powietrza w recyklingowalny plastik",
+      "category": "Technologia",
+      "region": "Globalne",
+      "summary": "Nowa metoda chemiczna pozwala na przechwytywanie dwutlenku węgla z atmosfery i przekształcanie go w surowiec do produkcji plastiku. Proces ten jest kluczowy dla walki ze zmianami klimatycznymi i redukcji odpadów.",
+      "body": "Innowacja ta łączy dwie pilne potrzeby: redukcję emisji gazów cieplarnianych i rozwiązanie problemu zanieczyszczenia plastikiem. Przechwytywanie CO2 i jego mineralizacja w procesie produkcji tworzyw sztucznych tworzy zamknięty obieg materii, co jest zgodne z zasadami gospodarki obiegu zamkniętego.\n\nTechnologicznie proces ten jest złożony i wymaga precyzyjnego sterowania reakcjami chemicznymi. Kluczowe jest, aby powstały plastik był w pełni recyklingowalny, co oznacza, że nie traci on swoich właściwości podczas kolejnych cykli przetwarzania.\n\nWdrożenie tej technologii na skalę przemysłową może mieć ogromny wpływ na środowisko. Firmy chemiczne i producenci plastiku już teraz badają możliwości komercjalizacji tego procesu, co może zrewolucjonizować branżę i przyspieszyć przejście na gospodarkę niskoemisyjną.",
+      "image_query": "CO2 plastic recycling",
+      "sources": [
+        "Ars Technica"
+      ],
+      "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Australia ogłasza przetarg na odcinek kolei dużych prędkości Newcastle-Sydney",
+      "category": "Transport",
+      "region": "Australia i Oceania",
+      "summary": "Rząd australijski rozpoczął proces zapraszania do wyrażenia zainteresowania budową kolejnego kluczowego odcinka linii kolejowej dużych prędkości między Newcastle a Sydney. Projekt ma na celu modernizację transportu szynowego w regionie.",
+      "body": "Rozpoczęcie przetargu na odcinek Newcastle-Sydney to ważny krok w kierunku zrealizowania ambitnych planów transportowych Australii. Linia dużych prędkości ma skrócić czas podróży i odciążyć zatłoczone drogi, co przyniesie korzyści ekonomiczne i środowiskowe.\n\nProces ten wymaga od potencjalnych wykonawców nie tylko doświadczenia w budowie infrastruktury kolejowej, ale też zdolności do wdrażania najnowszych technologii. Bezpieczeństwo, efektywność energetyczna i minimalizacja wpływu na środowisko będą kluczowymi kryteriami oceny ofert.\n\nProjekt ten jest częścią szerszej strategii rozwoju transportu publicznego w Australii. Sukces w realizacji tego odcinka może otworzyć drogę do dalszych inwestycji w kolej dużych prędkości, co zmieni oblicze transportu w kraju i zwiększy jego atrakcyjność dla pasażerów.",
+      "image_query": "Australia high-speed rail",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Niemieckie landy wspierają komisję badającą możliwość zakazu AfD",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Dwunastu z szesnastu landów Niemiec poparło powołanie komisji, której zadaniem jest ocena, czy zakaz partii AfD jest zgodny z konstytucją. Inicjatywa ma na celu ograniczenie wpływu skrajnej prawicy w kraju.",
+        "body": "Landy niemieckie od dawna obserwują rosnącą popularność AfD i obawiają się jej wpływu na demokrację. Komisja ma przeanalizować prawne i społeczne konsekwencje ewentualnego zakazu, konsultując ekspertów konstytucyjnych oraz organizacje obywatelskie.\n\nRaport komisji zostanie przedstawiony Bundestagowi pod koniec 2027 roku, a jego wnioski mogą stać się podstawą legislacyjną. Wśród członków komisji znajdują się przedstawiciele partii centroprawicowych oraz prawicowych, co ma zapewnić szeroką perspektywę.\n\nReakcje społeczne są podzielone – niektórzy widzą w tym krok w stronę ochrony demokracji, inni obawiają się naruszenia wolności politycznej. Debata publiczna już teraz przybiera na sile, a media śledzą każdy ruch komisji.",
+        "image_query": "German parliament protest",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Co najmniej 15 migrantów zginęło przy rozbiciu łodzi przy włoskiej wyspie",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Tragedia na Morzu Śródziemnym pochłonęła co najmniej 15 osób, w tym kobiety i dzieci, gdy łódź uderzyła w skały przy wyspie Lampedusa. Ratownicy uratowali 32 osoby, a wiele osób nadal poszukuje.",
+        "body": "Wczesnym rankiem na wodach przy Lampedusie doszło do katastrofy, gdy przeludniona łódź migrantów rozbiła się o skaliste wybrzeże. Według włoskich służb, wśród ofiar znalazły się kobiety i dzieci, co podkreśla dramatyczny wymiar sytuacji.\n\nOperacje ratunkowe trwały kilka godzin, a dzięki współpracy włoskiej straży przybrzeżnej i organizacji humanitarnych udało się wyciągnąć 32 osoby z wody. Poszukiwacze nadal przeszukują okoliczne wody w poszukiwaniu zaginionych.\n\nIncydent ponownie zwraca uwagę na kryzys migracyjny w regionie, podkreślając potrzebę skuteczniejszych rozwiązań politycznych i humanitarnych, aby zapobiegać podobnym tragediom w przyszłości.",
+        "image_query": "Mediterranean migrant boat",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Europejski Bank Centralny podnosi stopy procentowe po trzecim razie w 2026 roku",
+        "category": "Gospodarka",
+        "region": "Europa",
+        "summary": "ECB podniosło stopy procentowe po raz trzeci w bieżącym roku, reagując na rosnącą inflację energetyczną wywołaną konfliktem Iranu. Decyzja ma na celu stabilizację cen w strefie euro.",
+        "body": "Decyzja Europejskiego Banku Centralnego została podjęta po intensywnych dyskusjach na temat wpływu konfliktu między Iranem a Stanami Zjednoczonymi na ceny energii. Podwyżka stóp ma złagodzić presję inflacyjną, która w ostatnich miesiącach przyspieszyła.\n\nBank podkreślił, że dalsze podwyżki mogą być konieczne, jeśli energia pozostanie niestabilna, a inflacja nie ustąpi do docelowego poziomu 2%. Rynki finansowe zareagowały umiarkowanie, a euro odnotowało niewielkie wzmocnienie.\n\nEksperci ostrzegają, że podwyżki stóp mogą wpłynąć na koszty kredytów dla przedsiębiorstw i konsumentów, ale jednocześnie podkreślają konieczność utrzymania stabilności cenowej w dłuższej perspektywie.",
+        "image_query": "ECB meeting",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Amerykański żołnierz skazany za oszustwo przy zakładzie na obalenie Maduro",
+        "category": "Prawo",
+        "region": "Ameryka Północna",
+        "summary": "Gannon Ken Van Dyke został uznany winnym oszustwa telefonicznego związanego z zakładem o 400 000 dolarów na obalenie prezydenta Wenezueli. Pozostałe zarzuty, w tym nielegalne wykorzystywanie poufnych informacji, zostały oddalone.",
+        "body": "Sąd wojskowy w USA rozpatrywał sprawę żołnierza, który wykorzystał dostęp do tajnych informacji, aby obstawiać zakłady na polityczne wydarzenia w Wenezueli. Van Dyke przyznał się do udziału w nielegalnym zakładzie o 400 000 dolarów.\n\nW trakcie procesu prokuratura przedstawiła dowody na to, że oszustwo było częścią szerszej sieci przestępczej, jednakże inne zarzuty, w tym nielegalne użycie poufnych danych, nie zostały udowodnione. Sąd skazał go na karę pozbawienia wolności oraz zwrot nielegalnie uzyskanych środków.\n\nSprawa podkreśla rosnące obawy dotyczące nadużyć wśród personelu wojskowego i wywołała dyskusję o potrzebie wzmocnienia kontroli nad dostępem do wrażliwych informacji w armii.",
+        "image_query": "US soldier courtroom",
+        "sources": [
+          "BBC World"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Kongres USA przyjmuje długo oczekiwany projekt ustawy rolnej",
+        "category": "Gospodarka",
+        "region": "Ameryka Północna",
+        "summary": "Nowa ustawa rolna została przyjęta, wprowadzając dwuroczne odroczenie cięć w programie SNAP oraz umożliwiając zakup ciepłych kurczaków za pomocą świadczeń żywnościowych. Ustawa ma na celu wsparcie rolników i konsumentów w trudnym okresie.",
+        "body": "Po długich negocjacjach w Kongresie, projekt ustawy rolnej został przyjęty z szerokim poparciem obu partii. Kluczowe elementy obejmują odroczenie planowanych cięć w programie SNAP o dwa lata oraz wprowadzenie nowej opcji zakupów ciepłych kurczaków przy użyciu punktów żywnościowych.\n\nUstawa ma również wprowadzić dodatkowe środki wsparcia dla małych gospodarstw rolnych, które borykają się z rosnącymi kosztami produkcji i zmiennością rynku. Rolnicy i organizacje konsumenckie wyraziły zadowolenie z przyjęcia legislacji, podkreślając jej znaczenie dla stabilności sektora rolnego.\n\nKrytycy zwracają uwagę na potencjalny wpływ na budżet federalny oraz na konieczność dalszych reform w systemie pomocy żywnościowej, ale ogólna reakcja społeczna jest pozytywna, zwłaszcza w kontekście rosnących cen żywności.",
+        "image_query": "US Congress farm bill",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Kongres USA głosuje za legalizacją paliwa E15 przez cały rok",
+        "category": "Energetyka",
+        "region": "Ameryka Północna",
+        "summary": "Ustawa w ramach projektu farmowego zezwala na całoroczne stosowanie paliwa E15, co może nieco obniżyć ceny benzyny i wspierać sektor rolniczy. Decyzja spotkała się z mieszanymi reakcjami przemysłu i ekologów.",
+        "body": "W trakcie sesji Kongresu, ustawodawcy przyjęli propozycję umożliwiającą legalne używanie paliwa E15 (15% etanol) przez cały rok, co ma potencjalnie obniżyć koszty paliwa dla konsumentów i zwiększyć popyt na produkty rolnicze. Zmiana ma również na celu zmniejszenie emisji dwutlenku węgla.\n\nPrzemysł motoryzacyjny wyraził obawy dotyczące kompatybilności starszych pojazdów z wyższą zawartością etanolu, podczas gdy producenci rolniczy podkreślają korzyści ekonomiczne dla rolników uprawiających kukurydzę. Ekologowie natomiast wskazują na potrzebę dalszych działań w kierunku odnawialnych źródeł energii.\n\nWdrożenie E15 ma rozpocząć się od początku 2027 roku, a agencje regulacyjne będą monitorować wpływ na jakość paliwa oraz emisje, aby ewentualnie wprowadzić korekty w przyszłości.",
+        "image_query": "E15 gasoline pump",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flex_Fuel_and_Unleaded_88_gas_pump.jpg/960px-Flex_Fuel_and_Unleaded_88_gas_pump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Co najmniej 21 ofiar w wyniku osuwiska w peruwiańskich Andach",
+        "category": "Katastrofy",
+        "region": "Ameryka Południowa",
+        "summary": "Silne opady powiązane z zjawiskiem El Niño spowodowały lawinę błotną, która pogrzebała domy w trójkondygnacyjnym potoku błota i skał. Ratownicy kontynuują poszukiwania zaginionych.",
+        "body": "W regionie Andów peruwiańskich intensywne opady deszczu, nasilenie przez zjawisko El Niño, doprowadziły do gwałtownego osuwiska błotnego, które zniszczyło kilka wiosek. Co najmniej 21 osób zginęło, a wiele rodzin straciło domy.\n\nSłużby ratunkowe, wspierane przez wojsko i organizacje humanitarne, prowadzą akcje poszukiwawcze, używając psów tropiących i dronów. Warunki terenowe utrudniają dostęp, co wydłuża czas potrzebny na odnalezienie ofiar.\n\nRząd peruwiański zapowiedział pomoc finansową dla poszkodowanych oraz przyspieszenie programów infrastrukturalnych, aby zmniejszyć ryzyko podobnych katastrof w przyszłości. Eksperci podkreślają potrzebę lepszych systemów wczesnego ostrzegania.",
+        "image_query": "Peru mudslide",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Kuba przedświątecznie uwalnia ponad 700 więźniów",
+        "category": "Społeczeństwo",
+        "region": "Ameryka Południowa",
+        "summary": "W ramach przygotowań do świąt Bożego Narodzenia kubański rząd zwolnił ponad siedemset osób, w tym kilku więźniów politycznych. Decyzja spotkała się z mieszanymi reakcjami międzynarodowymi.",
+        "body": "Rząd Kuby ogłosił, że w okresie przedświątecznym zostanie zwolnionych ponad 700 osób przebywających w zakładach karnych, w tym niektórzy więźniowie polityczni. Decyzja ma na celu złagodzenie napięć społecznych i pokazanie humanitarnego podejścia.\n\nOrganizacje praw człowieka podkreśliły, że choć zwolnienia są pozytywnym krokiem, nie rozwiązują fundamentalnych problemów związanych z brakiem wolności słowa i represjami politycznymi w kraju. Niektórzy obserwatorzy sugerują, że ruch ten ma charakter symboliczny, mający poprawić wizerunek Kuby na arenie międzynarodowej.\n\nMimo kontrowersji, wielu rodzinom więźniów przysługują się emocje radości i nadziei na ponowne połączenie z bliskimi w czasie świąt, co przynosi chwilowy oddech w trudnym życiu codziennym.",
+        "image_query": "Cuba prisoners release",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Cuban_Prisoners_Release_Project_Joseph_Dolan_Interview_July_8%2C_1964_-_DPLA_-_003fc78fb73fdcb220c942dafba48906_%28page_10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-17"
+      },
+      {
+        "title": "USA odnawia linię wymiany walutowej z Argentyną na 20 miliardów dolarów",
+        "category": "Finanse",
+        "region": "Ameryka Południowa",
+        "summary": "Administracja Trumpa potwierdziła odnowienie 20‑miliardowej linii wymiany walutowej z Argentyną, obowiązującej do października 2027 roku. Umowa ma wspierać stabilność finansową Argentyny w trudnym okresie.",
+        "body": "Nowa linia wymiany walutowej, o wartości 20 miliardów dolarów, została przedłużona na kolejne dwa lata, zapewniając Argentynie dostęp do płynności w obliczu rosnących wyzwań gospodarczych. Umowa, zawarta w ramach administracji Donalda Trumpa, ma na celu stabilizację kursu peso i wsparcie rezerw walutowych.\n\nEksperci finansowi podkreślają, że linia swapowa jest kluczowym narzędziem w utrzymaniu zaufania inwestorów i może pomóc w obniżeniu kosztów obsługi zadłużenia Argentyny. Jednocześnie zwracają uwagę na konieczność dalszych reform strukturalnych, aby kraj mógł wyjść z kryzysu.\n\nReakcje międzynarodowe są mieszane – niektórzy widzą w tym gest wsparcia dla stabilności regionu, inni obawiają się, że zależność od amerykańskich środków może ograniczać suwerenność Argentyny w polityce monetarnej.",
+        "image_query": "US Argentina swap line",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Listy Hongkońskiego aktywisty Joshua Wonga jako świadectwo oporu",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Joshua Wong, aresztowany działacz demokratyczny, kontynuuje walkę poprzez listy do przyjaciół, które stały się symbolem nieustannego oporu w Hongkongu. Jego słowa podkreślają potrzebę pamięci i solidarności.",
+        "body": "W ostatnich miesiącach Joshua Wong, po kolejnych aresztowaniach, zaczął pisać listy do bliskich, które publikowane są w mediach międzynarodowych. Listy te opisują codzienne wyzwania życia pod represyjnym reżimem i zachęcają do niepoddawania się.\n\nAktywista podkreśla, że pamięć o walce o wolność jest kluczowa dla przyszłych pokoleń Hongkongu. Jego słowa stały się inspiracją dla młodzieży, organizując wirtualne spotkania i kampanie informacyjne.\n\nMiędzynarodowe organizacje praw człowieka przywołują listy Wonga jako dowód na ciągłe naruszanie praw obywatelskich w Hongkongu, wzywając do zwiększenia presji dyplomatycznej na Pekin w celu uwolnienia więźniów politycznych.",
+        "image_query": "Joshua Wong letters",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Trump określa tajwańskie chipy jako 'wyprodukowane w Chinach'",
+        "category": "Technologia",
+        "region": "Azja",
+        "summary": "Były prezydent USA Donald Trump w zaskakującym oświadczeniu nazwał chipy produkowane na Tajwanie 'wyprodukowanymi w Chinach', co wywołało kontrowersje w branży półprzewodników. Deklaracja może wpłynąć na napięcia handlowe między USA a Chinami.",
+        "body": "Podczas konferencji prasowej Donald Trump stwierdził, że chipy pochodzące z Tajwanu są w rzeczywistości „wyprodukowane w Chinach”, co spotkało się z krytyką ze strony ekspertów i firm technologicznych. Oświadczenie to podkreśla rosnące napięcia w globalnym łańcuchu dostaw półprzewodników.\n\nReakcje ze strony Tajwanu były natychmiastowe – rząd podkreślił suwerenność swojej branży i zapowiedział dalsze działania w obronie własnych interesów. Chińskie władze nie skomentowały bezpośrednio wypowiedzi Trumpa, ale obserwuje się zwiększoną aktywność dyplomatyczną.\n\nAnalizy rynkowe wskazują, że takie wypowiedzi mogą wpłynąć na ceny chipów i decyzje inwestycyjne firm technologicznych, które mogą szukać alternatywnych źródeł produkcji, aby uniknąć ryzyka politycznego.",
+        "image_query": "Taiwan chips controversy",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-20"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Ukraina uderza w most do Krymu, Rosja potwierdza zawieszenie ruch",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Japonia zatwierdza znaczący wzrost wydatków obronnych w obliczu '",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Chile: Długie wyroki dla strażaków i leśników za podpalenia, któr",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Luigi Mangione skazany na ponad 35 lat więzienia za zabójstwo CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "ScienceDaily Top Science: Najmniejsza galaktyka chemicznie czysta odkryta przypadkowo przez",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "title": "Monochrome Watches: Franck Muller Vanguard Revolution 3 Skeleton: Nowa era wieloosiow",
+      "url": "https://monochrome-watches.com/review_franc_muller_vanguard_revolution_3_skeleton_the_descendant_of_a_watch_that_once_was_revolutionary/"
+    },
+    {
+      "title": "ScienceDaily Top Science: Pradawne 'robaki penisa' ujawniają genetyczne sekrety początku ży",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm"
+    },
+    {
+      "title": "Ars Technica: Chemiści zamieniają dwutlenek węgla z powietrza w recyklingowalny",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+    },
+    {
+      "title": "International Railway Journal: Australia ogłasza przetarg na odcinek kolei dużych prędkości Newc",
+      "url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/"
+    },
+    {
+      "title": "BBC Europe: Niemieckie landy wspierają komisję badającą możliwość zakazu AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Co najmniej 15 migrantów zginęło przy rozbiciu łodzi przy włoskie",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Europejski Bank Centralny podnosi stopy procentowe po trzecim raz",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC World: Amerykański żołnierz skazany za oszustwo przy zakładzie na obalen",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Kongres USA przyjmuje długo oczekiwany projekt ustawy rolnej",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+    },
+    {
+      "title": "NPR News: Kongres USA głosuje za legalizacją paliwa E15 przez cały rok",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+    },
+    {
+      "title": "BBC Latin America: Co najmniej 21 ofiar w wyniku osuwiska w peruwiańskich Andach",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Kuba przedświątecznie uwalnia ponad 700 więźniów",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: USA odnawia linię wymiany walutowej z Argentyną na 20 miliardów d",
+      "url": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Listy Hongkońskiego aktywisty Joshua Wonga jako świadectwo oporu",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Trump określa tajwańskie chipy jako 'wyprodukowane w Chinach'",
+      "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-asia-5133-xml-mrss"
+    }
+  ],
+  "issue_number": 25
+}
