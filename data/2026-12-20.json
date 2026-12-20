@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-20",
+  "editorial_lead": "Dzisiejszy dzień przyniósł falę napięć – od gwałtownych protestów w Izraelu po cybernetyczne ataki na australijskie służby. Jednocześnie nauka i infrastruktura dały powody do optymizmu, gdy astronomowie odkryli najczystszą galaktykę, a Australia ogłosiła przetarg na nowy odcinek szybkiej kolei.",
+  "top5": [
+    {
+      "title": "Protesty w Izraelu przerodziły się w przemoc, setki rannych",
+      "category": "Protesty",
+      "region": "Bliski Wschód",
+      "summary": "Setki demonstrantów w Tel Avivie starły się przeciwko różnym decyzjom rządu, co doprowadziło do starcia z policją. W wyniku zamieszek kilkadziesiąt osób odniosło obrażenia, w tym rany krytyczne.",
+      "body": "Wczesnym rankiem w Tel Avivie tysiące ludzi wyszli na ulice po apelu byłego premiera Benjamina Netanjahu, domagając się zmiany polityki rządu. Policja, uzbrojona w pałki i gaz, podjęła interwencję, co szybko przerodziło się w starcia z łzami i odraźli. Wielu uczestników zostało przewiezionych do szpitali, a władzę poddano krytyce międzynarodowej.",
+      "image_query": "Israel protest crowd",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Eksplozja w fabryce w Serbii – 16 ofiar, śledztwo międzynarodowe",
+      "category": "Katastrofa",
+      "region": "Europa",
+      "summary": "W serbskiej fabryce doszło do potężnej eksplozji, w wyniku której zginęło 16 osób. Władzę nie wykluczają żadnych przyczyn, a USA podejrzewają rosyjskich szpiegów.",
+      "body": "Wczoraj po godzinie 14:00 w prowincji żółtawym obszarze Serbii doszło do wybuchu w zakładzie chemicznym, co spowodowało masowe zniszczenia i liczne ofiary. Lokalne władzą natychmiast powołano komisję dochodzeniową, a również poprosiły o pomoc agencje międzynarodowe. Ameryka i Unia Europejska zaoferowały wsparcie techniczne, podkreślając konieczność transparentnego śledztwa.",
+      "image_query": "Serbia factory explosion",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-2"
+    },
+    {
+      "title": "Australijski departament spraw wewnętrznych atakowany cybernetycznie",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Australia i Oceania",
+      "summary": "Kilka australijskich agencji rządowych padło ofiarą serii cyberataków, zakłócając usługi online. Ataki są postrzegane jako najnowszy element rosnącego zagrożenia w regionie.",
+      "body": "W ostatnich tygodniach Departament Spraw Wewnętrznych Australii zgłosił, że jego systemy informatyczne zostały naruszone, co wpłynęło na dostępność niektórych usług publicznych. Eksperci ds. cyberbezpieczeństwa wskazują na zaawansowane techniki phishingu i malware, prawdopodobnie pochodzące od grup sponsorowanych przez obce państwa. Rząd zapowiada wzmocnienie obrony cyfrowej i współpracę z międzynarodowymi partnerami w celu przeciwdziałania przyszłym atakom.",
+      "image_query": "Australia cyber attack",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/23_of_%27The_Gold_Fields_of_Western_Australia._With_..._geological_map%2C_etc%27_%2811229005373%29.jpg/960px-23_of_%27The_Gold_Fields_of_Western_Australia._With_..._geological_map%2C_etc%27_%2811229005373%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "USA przeprowadziły nalot na podejrzany statek narkotykowy na Karaibach, cztery ofiary",
+      "category": "Operacje militarne",
+      "region": "Karaiby",
+      "summary": "Ameryka Stanów opublikowała materiał wideo z nalotu na łód w rejonie Karaibów, w którym zginęły cztery osoby. Statek podejrzewano o transport narkotyków do regionu.",
+      "body": "W ramach operacji antynarkotykowej Siły Zbrojne USA przeprowadziły precyzyjny nalot na jednostkę pływającą w pobliżu wysp karaibskich, twierdząc, że była ona zaangałamowana w przemyt narkotyków. Po ataku na pokładzie statku doszło do wybuchu, w wyniku którego cztery osoby straciły życie, a pozostali zostali zatrzymani. Ameryka zapowiada dalsze działania w regionie, podkreślając, że walka z przemytem jest priorytetem.",
+      "image_query": "US naval strike Caribbean",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Rumunia oskarża Rosję o atak na trzy statki towarowe w wodach NATO",
+      "category": "Bezpieczeństwo morskie",
+      "region": "Europa",
+      "summary": "Rumunia zarzuca Rosji przeprowadzenie ataku na trzy statki towarowe w międzygranicznych wodach NATO. Incydent podnosi napięcia w regionie i wywołuje obawy o bezpieczeństwo morska.",
+      "body": "W piątek rzymski minister obrony Rumunii poinformował, że trzy statki towarowe pod flagą krajów sojuszniczych zostały zaatakowane przez nieidentyfikowane jednostki, co przypisuje Rosji. Atak miał miejsce w pobliżu wybrzeża Morza Czarnego, w strefie objętej ochroną NATO, co wywołało natychmiastową reakcję sojuszu. Rządy zachodnie wezwały do wyjaśnienia incydentu i podkreśliły potrzebę wzmocnienia patroli morskich w regionie.",
+      "image_query": "Romania Russia ships",
+      "sources": [
+        "BBC Europe"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Regulatory watches – historia, design i najważniejsze modele",
+      "category": "Zegarmistrzostwo",
+      "region": "Globalny",
+      "summary": "Artykuł przybliża genezę zegarków regulatorowych, ich znaczenie w historii pomiaru czasu oraz najciekawsze przykłady współczesne. Czytelnik dowiaduje się, dlaczego te modele są cenione przez kolekcjonerów.",
+      "body": "Regulatory pojawiły się na początku XVIII wieku jako specjalistyczne zegary umożliwiające precyzyjne ustawianie czasu na podstawie najdokładniejszych zegarów master. Ich charakterystyczna tarcza z oddzielnym wskazówkiem godzinowym i minutowym pozwalała zegarmistrzom na szybkie korekty bez zakłócenia pracy całego mechanizmu. Dziś regulatorowe modele, takie jak te prezentowane przez Franck Muller czy Patek Philippe, łączą tradycyjną rzemieślność z nowoczesnym designem, co czyni je pożądanymi pozycjami w kolekcjach.",
+      "image_query": "regulator watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/abcs-of-time-regulator-watches-history-origins-best-models/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Astronomowie odkryli najczystszą galaktykę chemicznie – wgląd w początek Wszechświata",
+      "category": "Astronomia",
+      "region": "Globalny",
+      "summary": "Naukowcy natrafili na galaktykę praktycznie pozbawioną pierwiastków ciężych, zawierającą jedynie wodór i hel. Odkrycie otwiera nowe perspektywy w badaniach nad wczesnym formowaniem gwiazd.",
+      "body": "Zespół międzynarodowych astronomów, analizując dane z najnowocześniejszego teleskopu kosmicznego, natrafił na galaktykę o niskiej metaliczności, co wskazuje na jej powstawanie krótko po Wielkim Wybuchu. Taka czystość chemiczna jest rzadko obserwowana, gdyż większość galaktyk zawierała już wyraźne żędne elementy, powstałe w pierwszych generacjach gwiazd. Badacze twierdzą, że dalsze obserwacje mogą pomóc odtworzyć procesy formowania pierwszych gwiazd i zrozumieć wczesną ewolucję Wszechświata.",
+      "image_query": "pristine galaxy",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Australijski departament spraw wewnętrznych ponownie atakowany cybernetycznie",
+      "category": "Cyberbezpieczeństwo",
+      "region": "Australia i Oceania",
+      "summary": "Kolejna seria cyberataków skierowana przeciwko australijskim agencjom rządowym zakłóciła niektóre usługi online, podnosząc alarm o rosnącym zagrożeniu. Eksperci podkreślają potrzebę wzmocnienia obrony cyfrowej.",
+      "body": "W ostatnich tygodniach Departament Spraw Wewnętrznych Australii zgłosił, że jego systemy informatyczne zostały ponownie naruszone, co wpłynęło na dostępność niektórych usług publicznych. Analiza incydentu wykazała, że atakujący wykorzystali zaawansowane techniki phishingowe oraz złe oprogramowanie, prawdopodobnie wspierane przez zagraniczne podmioty. Rząd zapowiada wzmocnienie infrastruktury cyberbezpieczeństwa oraz środków wymiany informacji z partnerami międzynarodowymi.",
+      "image_query": "cyber attack server",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cyber_Deterrence%3B_Team_Buckley%E2%80%99s_Warrior_Airmen_%282002065194%29.jpg/960px-Cyber_Deterrence%3B_Team_Buckley%E2%80%99s_Warrior_Airmen_%282002065194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-8"
+    },
+    {
+      "title": "Australia ogłasza przetarg na nowy odcinek szybkiej kolei między Newcastle a Sydney",
+      "category": "Kolej",
+      "region": "Australia i Oceania",
+      "summary": "Rząd Australii wystartował z zaproszeniem do składania ofert na budowę nowego odcinka szybkiej kolei łączącej Newcastle z Sydney. Projekt ma przyspieszyć podróże i zmniejszyć emisję CO2 w regionie.",
+      "body": "Międzyrządowy komitet ds. transportu ogłosił, że przetarg na odcinek szybkiej kolei o długości ponad 150 km jest otwarty dla międzynarodowych konsorcjów. Inwestycja, szacowana na ponad 10 mld dolarów, zakłada zastosowanie nowoczesnych pociągów o prędkości do 350 km/h, co skróci czas przejazdu do nieżej niż 45 minut. Eksperci podkreślają, że projekt przyczyni się do rozwoju gospodarczego regionu i wzmocni połączenia między kluczowymi ośrodkami miejskimi.",
+      "image_query": "high speed rail Australia",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Niemcy: 16 landów popiera komisję ds. zakazu partii AfD",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Dwanaścia z szesnastu landów niemieckich oparło się inicjatywie powołania komisji konstytucyjnej. Celem jest ocena, czy zakaz działalności skrajnie prawicowej partii AfD jest możliwy do zrealizia w obecnym porządku prawnym.",
+        "body": "Decyzja o powołaniu specjalnego gremium do spraw konstytucyjnych zapadła na forum ministerialnym, co sygnalizuje eskalację sporu wokół statusu prawnego jednej z najszybciej rosnących partii w Niemczech. Eksperci prawa konstytucyjnego wskazują, że barierą może być zasada proporcjonalności oraz ochrona pluralizmu politycznego, co czyni ewentualny zakaz niezwykle trudnym do obrony przed Trybunałem Konstytucyjnym.\n\nKontrowersyjna partia od lat budzi silne emocje w niemieckiej debacie publicznej, a ostatnie sondaże wskazują na wzrost poparcia w kilku kluczowych landach. Rząd federalny stoi przed dylematem: jak reagować na radykalizację dyskursu bez naruszenia podstawowych praw obywatelsko-politycznych. Powołana komisja ma przeanalyzować precedensy historyczne, w tym zakazy partii z okresu Republiki Weimarskiej i NRD.\n\nOpozycja oraz organizacja pozarządowe ostrzegają, że takie działania mogą zostać uznane za próbę eliminacji politycznej alternatywy, co podważyłoby fundamenty demokracji liberalnej. Jednocześnie środowiska prawicowe twierdzą, że to jedyna droga do ochrony ładu demokratycznego przed radykalizacją. Ostateczna decyzja zapadnie po zakończeniu prac komisji, co może potrwać wiele miesięcy.",
+        "image_query": "German politics debate",
+        "sources": [
+          "BBCEurope"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=USS&at_campagn=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Węgry: ujawniony system inwigilacji państwowe za czasów Orbána",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Odklasyfikowany raport wywiadu narodowe ujawnia nielegalną inwigilację opozycji i Petera Magyara. Były premier Viktor Orbán miał stworzycie rolegową sieć nadzuru państowgo.",
+        "body": "Dokumenty wywiadu wewnętrznego Węgier, opublikowone po deklasyfikacji, rzucają nowe światło na praktyki służb specjalnych za rządów Viktora Orbána. Raport wskuje, że inwigilacja objwała nie tylko politycznych oponentów, ale i osoby publiczne, które później objły stanowko premiera, co budzi pytania o motywację i legalność działań.\n\nEksperci ds. bezpieczeństwa wskazują, że takie praktyki mogą naruszać standardy demokratyczne oraz prawa do prywatności. Węgierskie służby twierdzą, że działania były uzasadnione zagrożeniami dla bezpieczeństwa narodowe, jednak opozycja i organizacja praw człowieka kwestionują tę wersję. Sprawa może mieć konsekwencje prawne dla urzędników odpowiedzialnych za nadzory.\n\nKwestia ta wpisuje się w szerszy kontekst europejskiej debawy o standardach demokratycznych i niezależności służb specjalnych. Obserwatorzy międzynarodowi zwracają uwagę na konieczność transparentności i podległości kontroli parlamentarnej w działaniach wywiadowczych. Węgry muszą teraz wyjaśnić swoje stanowko w oblicze międzynarodowych pytań.",
+        "image_query": "Hungary surveillance report",
+        "sources": [
+          "DeutscheWelleEurope"
+        ],
+        "source_url": "https://www.dw.com/en/viktor-orban-weaved-a-repressiv-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rSS-en-EU-2092-XML-MRRS",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Kijów: kultura i muzyka Techno jako forma oporności w czasie wojny",
+        "category": "Kultura",
+        "region": "Europa",
+        "summary": "W Charkowie, zaledwie 30 km od frontu, kolektyw 'Some People' prowadzi centrum nowej kultury w dawnej fabryce radzieckiej. W Kijowie i Charkowie parkiet taneczny staje się miejscem oporności, a muzyka Techno schronieniem dla cywili i żołnierzy.",
+        "body": "W oblicze ciągłych alarmów powietrznych, przerw w dostawie prądu i godzin wyjątkowych, ukraińscy artyści i muzycy tworzą przestrzenie, w których kultura staje się aktem oporności. Kolektyw 'Some People' w Charkowie przekształcił opuszczoną fabrycę radziecką w centrum nowej kultury, oferując mieszkańcom dostęp do sztuki i muzyki mimo wojny.\n\nScena Techno w Kijowie i Charkowie przyciąga zarówno cywili, jak i żołnierzy, którzy szukają ucieczki od codziennego strachu. Dla wielu uczestników, taniec i muzyka stają się sposobem na utrzymanie normalności i łączności społecznej w ekstremalnych warunkach. Organizatorzy podkreślają, że kultura nie może zostać zniszczona przez wojnę.\n\nZjawanie to wpisuje się w szerszy trend europejski, w którym kultura staje się narzędziem budowania tożsamości i oporności. Ukraińscy artyści inspirują podobne inicjatywy w innych krajach dotkniętych konfliktem, pokazując, że sztka ma zdolność do przezwyciążania strachu i budowania wspólnoty.",
+        "image_query": "Ukrainian culture war",
+        "sources": [
+          "France24Europe",
+          "DeutscheWelleEurope"
+        ],
+        "source_url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Dresden_Palace_of_Culture_-_Gemeinsam_f%C3%BCr_den_Frieden_-_Together_for_Peace_-_Signs_of_Solidarity_and_Friendship_from_Dresden_Palace_of_Culture_%28Russo-Ukrainian_war%29_-_Image_impression_of_a_Street_Photographer.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "USA: plan sprzedaży broni za 6 mld dolarów dla Izraela wywołuje oburzenie",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Departament Stanu USA ogłosił plan sprzedaży broni za 7,8 mld dolarów dla czterech sojuszników. Wiodąca Demokratka wyraziła oburzenie tą decyzją, wskazując na ryzyko eskalacji konfliktu.",
+        "body": "Decyzja o sprzedaży broni za miliady dolarów budzi silne emocje w amerykańskim Kongresie, szczególnie wśród Demokratów, którzy obawiają się eskalacji konfliktu na Bliskim Wschodzie. Departament Stanu argumentuje, że wsparcie sojuszników jest kluczowe dla bezpieczeństwa regionalnego, jednak krytycy wskazują na ryzyko wciągnięcia USA w dalszą eskalację.\n\nKwestia ta dotyczy nie tylko relacji dwustronnych, ale i szerszej strategii amerykańskiej w regionie. Demokratyczni kongresmeni wskazują, że sprzedaż broni może zostać wykorzystana do dalszych działań ofensywnych, co podważyłoby dyplomatyczne wysiłki na rzecz deeskalacji. Republikanie bronią decyzji jako konieczności strategicznej.\n\nSpółka ta wpisuje się w szerszą debatę o amerykańskim zaangażowaniu wojskowym i budżetowym. Ostateczna decyzja o zatwierdzeniu sprzedaży będzie zależała od Kongresu, który musi zważyć interesy bezpieczeństwa narodowe z ryzykami regionalnymi. Sprawa może mieć wpływ na przyszłą polityką zbrojeniową USA.",
+        "image_query": "US arms sale Israel",
+        "sources": [
+          "BBCEurope"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=USS&at_campagn=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_new_and_exact_map_of_Sweden_and_Norway_-_corrected_from_the_best_observations_communicated_to_ye_Royal_Society_at_London_%26_%28IA_dr_a-new-and-exact-map-of-sweden-and-norway-corrected-from-the-best-observat-13539019%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-13"
+      },
+      {
+        "title": "USA: żołnierz skazany za oszustwo w zakładach bukmachersych dotyczących akcji na Maduro",
+        "category": "Prawo",
+        "region": "Ameryka Północna",
+        "summary": "Gannon Van Dyke stanął przed sądem federalnym z zarzutem oszustwa telekomunkacyjne. Wykorzystał informacje niejawne do zysku na platformie rynku przewidywań, grozi mu do 20 lat więzienia.",
+        "body": "Przypadek Gannona Van Dyke rzuca światło na nowe wyzwania prawne związane z wykorzystywaniu informacji niejawnych w celach finansowych. Żołnierze i urzędnicy federalni są zobowiązani do ochrony informacji niejawnych, a ich wykorzystanie do zysku finansowe stanowi poważne naruszenie prawa federalnego.\n\nSędziowie federalni muszą teraz ocenić, czy wykorzystanie informacji niejawnych do zysku na platformie rynku przewidywań stanowi oszustwo telekomunkacyjne. Przypadek ten budzi pytania o granice między legalnym handlem a nielegalnym wykorzystywaniu informacji niejawnych. Wyrok może mieć precedensowe znaczenie dla przyszłych spraw.\n\nKwestia ta wpisuje się w szerszą debatę o ochronie informacji niejawnych i odpowiedzialności urzędników federalnych. Przypadek Van Dyke może stać się precedensem w sprawach dotyczących wykorzystywania informacji niejawnych w celach finansowych. Sędziowie muszą teraz zdefiniować granice odpowiedzialności karnej w tym kontekscie.",
+        "image_query": "US soldier fraud case",
+        "sources": [
+          "NPRNews"
+        ],
+        "source_url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-madouro-raid-Bets-Polymarket",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/James_George_Chase%2C_munitions_worker%2C_arrested_for_obtaining_money_by_false_pretences_%2822270108744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "id": "art-14"
+      },
+      {
+        "title": "USA: burze zagrażają podróżom śródnarodowym, DOT apeluje o cierpliwość",
+        "category": "Infrastruktura",
+        "region": "Ameryka Północna",
+        "summary": "Śnieg, wiatr i gwałtowne burze mogą zakłócić ruch lotniczy i drogowy dla milionów osób w centralnych i wschodnich stanach USA. Departament Transportu apeluje o cierpliwość i planowanie z wyprzedzeniem.",
+        "body": "Sezon śnieżny w centralnych i wschodnich stanach USA co roku przynosi poważne zakłócenia w transporcie. W tym roku prognozy wskazują na szczególnie intensywny epizod, który może dotknąć miliony podróżnych. Departament Transportu apeluje o cierpliwość i planowanie z wyprzedzeniem, aby zminimalizować wpływ na codzienne życie.\n\nPrzewoźnicy lotniczy i drogowi przygotowują się na możliwe opóźnienia i odwołania. Pasażerowie są proszeni o śledzenie komunikatów i planowanie podróży z rezerwą. Zakłócenia mogą mieć wpływ na łańcuchy dostaw i gospodarkę regionalną, co zwiększa presję na służby odpowiedzialne za transport.\n\nKwestia ta wpisuje się w szerszy kontekst przygotowania infrastruktury transportowe na ekstremalne warunki pogodowe. Służby federalne i stanowe muszą koordynować działania, aby zminimalizować wpływ na podróżnych i gospodarkę. Przypadek ten pokazuje, jak ważne jest planowanie i komunikacja w sytuacjach kryzysowych.",
+        "image_query": "US winter storm travel",
+        "sources": [
+          "NPRNews"
+        ],
+        "source_url": "https://www.npr.org/2026/12/19/nx-S1-6086304/storms-holiday-travel-forecast",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Chile: kruszowiec miedziowy wstrzymuje działalność po wycieku",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Chilejski organ środowiskowy nakazał kruszowiecowi miedziowemu na wschód od stolicy wstrzymanie działalności na 10 dni. Decyzja zapadła po wycieku substancji chemicznych, który zagraża środowisku.",
+        "body": "Wyciek substancji chemicznych z kruszowieca miedziowego wywołał obawy o bezpieczeństwo środowiskowe i zdrowie mieszkańców. Chilejski organ środowiskowy zdecydował się na wstrzymanie działalności na 10 dni, aby przeprowadzić inspekcję i ocenić skalę wycieku. Decyzja ta budzi obawy wśród pracowników i społeczności regionalnej.\n\nKruszowiec miedziowy jest kluczowym pracodawcą w regionie, a wstrzymanie działalności może mieć wpływ na gospodarkę regionalną. Spółka musi teraz współpracować z organami regulującymi, aby wykazać zgodność z wymogami środowiskowymi. Sprawa może mieć wpływ na przyszłą regulację sektora wydobywczego w Chile.\n\nKwestia ta wpisuje się w szerszą debatę o zrównoważonym rozwoju sektora wydobywczego w Ameryce Południowe. Chile musi teraz zbalansować interesy gospodarcze z ochroną środowiska, co może stać się precedensem dla innych krajów regionu. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "Chile copper mine spill",
+        "sources": [
+          "BBCLatinAmerica"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=USS&at_campagn=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Peru: co najmniej 21 zabitych w wyniku osuwania ziemi w Andach",
+        "category": "Katastrofy",
+        "region": "Ameryka Południowa",
+        "summary": "Nadmiarowy deszcz, nasilony przez El Niño, spowodował osunięcie ziemi, które zakopało domy w trzech piętrach mułów i skał. Tragedia dotknła społeczności górskie w Peru.",
+        "body": "Osunięcie ziemi w peruwiańskich Andach jest wynikiem skrajnych opadów deszczu, nasilonych przez zjawanie El Niño. Trzy piętro mułów i skał zakopało domy, zabijaj co najmniej 21 osób. Tragedia dotknła społeczności górskie, które są szczególnie narażone na ryzyko geologiczne.\n\nWładze peruwiańskie muszą teraz koordynować działania ratunkowe i odbudowę. Organizacja międzynarodowe i regionalne oferują wsparcie, ale skala zniszczenia wymaga długofalowych działań. Sprawa budzi pytania o przygotowanie infrastruktury na ryzyka klimatyczne.\n\nKatastrofa ta wpisuje się w szerszy kontekst zmian klimatycznych i ich wpływie na Ameryce Południowe. El Niño nasila ryzyko osunięć ziemi i powódzi, co wymaga lepszej przygotowania i planowania. Peru musi teraz wzmocnić systemy wczesnego ostrzegania i infrastrukturę w regionach górskich.",
+        "image_query": "Peru Andes mudslide",
+        "sources": [
+          "BBCLatinAmerica"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=USS&at_campagn=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Urugwaj: Ancap walczy z czasem o eksplorację węglowodorów na 2027 rok",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Państwowa spółka naftowa Ancap planuje złożyć apel w środę 23 grudnia przeciwko zabezpieczeniu, które wstrzymało eksplorację węglowodorów w urugwajskich wodach. Spółka ściga się z początkiem przerw sądowych 25 grudnia.",
+        "body": "Decyzja o wstrzymaniu eksploracji węglowodorów w urugwajskich wodach budzi obawy o przyszłość sektora energetycznego w Urugwaju. Państwowa spółka naftowa Ancap musi teraz działać szybko, aby złożyć apel przed przerwą sądową. Sprawa może mieć wpływ na przyszłą strategią energetyczną kraju.\n\nEksploracja węglowodorów jest kluczowa dla dywersyfikacji źróel energii w Urugwaju. Wstrzymanie działalności może opóźnić plany na 2027 rok, co budzi obawy o przyszłość sektora. Spółka musi teraz współpracować z organami regulującymi, aby przywrócić działalność.\n\nKwestia ta wpisuje się w szerszą debatę o bezpieczeństwie energetycznym w Ameryce Południowe. Urugwaj musi teraz zbalansować interesy środowiskowe z gospodarczymi, co może stać się precedensem dla innych krajów regionu. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "Uruguayan oil exploration",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/19/ancap-races-again-clock-to-save-uruguays-2027-hydrocarbon-exploration?utm_source=feed&utM_medium=rss&utM_content=main&utM_campagn=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Korea Płdniowa: śmierć studenta po zaskakujących wynikach egzaminu rzuca światło na rolę egzaminów",
+        "category": "Socjologia",
+        "region": "Azja",
+        "summary": "Śmierć Lee Jin-woo, trenera do egzaminów, rzuca światło na ogromną rolę, jaką egzaminy odgrywają w kształtowaniu przyszłości młodych Koreańczykach. Zaskakujące wyniki wywołały podejrzewanie oszustwa z użyciem AI.",
+        "body": "Śmierć Lee Jin-woo, trenera do egzaminów, wywołała dysusję o presji egzaminów w koreańskim społecznym. Zaskakujące wyniki egzaminu wywołały podejrzewanie oszustwa z użyciem sztucznej Inteligencji, co rzuca nowe światło na wyzwania edukacyjne. Sprawa budzi pytania o granice między presją a wsparciem.\n\nKoreański system edukacyjny jest znany z ekstremalnej presji egzaminów, które decydują o przyszłości młodych ludzi. Sprawa Lee Jin-woo rzuca światło na ryzyka związane z wykorzystywaniu AI w edukacji i presją na wyniki. Społeczenstwo koreańskie musi teraz zdefiniować granice między wsparciem a presją.\n\nKwestia ta wpisuje się w szerszą debatę o roli sztucznej Inteligencji w edukacji w Azji. Korea Płdniowa stoi przed wyzwania zbalansowania presji egzaminów z etycznym wykorzystywaniu nowych technologii. Sprawa może mieć wpływ na przyszłą polityką edukacyjne w regionie.",
+        "image_query": "Korean exam pressure",
+        "sources": [
+          "BBCEurope"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=USS&at_campagn=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NCOs_Demonstrate_Readiness_in_Sgt_Audie_Murphy_Club_Selection_Board-_Day_1_%289667949%29.jpg/960px-NCOs_Demonstrate_Readiness_in_Sgt_Audie_Murphy_Club_Selection_Board-_Day_1_%289667949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Chiny: premiera filmu 'Dune' odwołana w obawach przed kontrowersją wokół stroju",
+        "category": "Kultura",
+        "region": "Azja",
+        "summary": "Chyńska premiera nowego filmu 'Dune' została odwołana, według konta Weibo filmu. Decyzja zapadła w obawach przed niezadowoleniem w Pekinie ze stroju opartego na szatach noszonych przez Dalaj Lamę.",
+        "body": "Odwołanie chińskiej premiery filmu 'Dune' budzi pytania o granice między kulturą a polityką w Chinach. Kontrowersja wokół stroju opartego na szatach Dalaj Lamy rzuca światło na wrażliwość polityczną w chińskim społecznym. Decyzja o odwołaniu premiery może mieć wpływ na przyszłą dystrybucję filmów w Chinach.\n\nChiny są szczególnie wrażliwe na kwestie związane z Tybetem i Dalaj Lamą, co buduje dodatkowe napięcie wokół treści kulturowych. Odwołanie premiery może być próbą uniknięcia politycznej kontrowersji, ale budzi pytania o granice między kulturą a polityką. Sprawa może mieć wpływ na przyszłą dystrybucję filmów w Chinach.\n\nKwestia ta wpisuje się w szerszą debatę o relacji między kulturą a polityką w Chinach. Chiny muszą teraz zbalansować swobodę kulturowej z wrażliwością polityczną, co może stać się precedensem dla innych krajów azjatyckich. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "China Dune premiere",
+        "sources": [
+          "DeutscheWelleEurope"
+        ],
+        "source_url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-RSS-en-Asia-5133-XML-MRRS",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dune_2_premiere_hosted_by_SFW.jpg/960px-Dune_2_premiere_hosted_by_SFW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Bangladesz: 6 zabitych w starciach z zwolennikami obalonego premier Hasiny",
+        "category": "Polityka",
+        "region": "Azja",
+        "summary": "Starcia między służbami bezpieczeństwa a zwolennikami obalonego premier Sheik Hasiny zabiły 6 osób i raniły ponad 50. Protestujący blokowali autostrady, domagaj się powrotu z wygnania w Indiach.",
+        "body": "Starci w Bangladeszu między służbami bezpieczeństwa a zwolennikami obalonego premier Sheik Hasiny budzą obawy o eskalację napięć politycznych. Sześć zabitych i ponad 50 rannych wskazuje na skalę konfliktu. Protestujący blokowali autostrady, domagaj się powrotu Hasiny z wygnania w Indiach.\n\nSytuacja w Bangladeszu jest szczególnie napięta po obaleniu rządu Hasiny, co buduje podziały polityczne. Starci mogą mieć wpływ na stabilność polityczną kraju i relacji z sąsiadami. Służby bezpieczeństwa muszą teraz zbalansować ochronę porządku z ochroną praw obywatelsko.\n\nKwestia ta wpisuje się w szerszą debatę o stabilności politycznej w Azji Południowe. Bangladesz musi teraz zbalansować interesy bezpieczeństwa z prawami obywatelsko, co może stać się precedensem dla innych krajów regionu. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "Bangladesh political clashes",
+        "sources": [
+          "DeutscheWelleEurope"
+        ],
+        "source_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-Pm-Hasina/a-80266899?maca=en-RSS-en-Asia-5133-XML-MRRS",
+        "image_url": "",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Kenia: ciężar finansowy pacjentów z rakiem – 'Czuję się jak żebrak'",
+        "category": "Zdrowie",
+        "region": "Afryka",
+        "summary": "Umowa o dostarczanie tańszych leki pomoże niektórym pacjentom, ale eksperci mówią, że to nie idzie daleko. Pacjenci z rakiem w Kenii zmagają się z ogromnym ciężarem finansowym leczenia.",
+        "body": "Pacjenci z rakiem w Kenii zmagają się z ogromnym ciężarem finansowym leczenia, który często przekracza ich możliwości. Umowa o dostarczanie tańszych leki jest kroku we właściwym kierunku, ale eksperci wskazują, że to nie jest dość. Pacjenci muszą teraz szukać dodatkowych źróel finansowania leczenia.\n\nSystem opieki zdrowotnej w Kenii musi teraz zbalansować dostępność z przystępną ceną. Pacjenci z rakiem często zmagają się z brakiem ubezpieczenia i niskimi dochodami, co czyni leczenie nieosiagalnym. Organizacja pozarządowe i międzynarodowe oferują wsparcie, ale skala problemu wymaga długofalowych działań.\n\nKwestia ta wpisuje się w szerszą debatę o dostępności opieki zdrowotnej w Afice. Kenia musi teraz zbalansować interesy pacjenta z możliwościami systemu, co może stać się precedensem dla innych krajów regionu. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "Kenya cancer patients",
+        "sources": [
+          "BBCEurope"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=USS&at_campagn=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "Kongo: MFW odblokowuje 755 mln dolarów w oblicze wybuchu Eboli",
+        "category": "Zdrowie",
+        "region": "Afryka",
+        "summary": "MFW odblokowuje 755 mln dolarów dla Konga w oblicze wybuchu Eboli. Fundacja wzywa rząd kongijski do kontroli wydatów publicznych i zwiększenia dochodów krajowych w oblicze rosnącej presji na finasy publiczne.",
+        "body": "Odblokowanie 755 mln dolarów przez MFW jest odpowiedzią na kryzys zdrowotny związany z wybuchem Eboli w Kongu. Fundacja wzywa rząd kongijski do kontroli wydatów publicznych i zwiększenia dochodów krajowych, co jest kluczowe w oblicze rosnącej presji na finasy publiczne. Decyzja ta buduje obawy o przyszłą stabilność finansową kraju.\n\nKryzys zdrowotny związany z Ebola buduje presję na finasy publiczne w Kongu. Rząd musi teraz zbalansować wydatki na zdrowie z innymi potrzebami, co wymaga transparentności i efektywnego zarządzania. MFW monitoruje sytuację, aby zapewnić odpowiedzialne wykorzystanie środków.\n\nKwestia ta wpisuje się w szerszą debatę o zarządzaniu kryzysami zdrowotnymi w Afice. Kongo musi teraz zbalansować potrzeby zdrowotne z możliwościami finansowymi, co może stać się precedensem dla innych krajów regionu. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "DR Congo Ebola IMF",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
+        "image_url": "",
+        "id": "art-23"
+      },
+      {
+        "title": "Narody Zjednoczone: Guterres wzywa do dalszych reform w oblicze końca kadencji",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Sekretarz Generalny ONZ Guterres wzywa do dalszych reform, w oblicze końca swojej kadencji. Przyznaje, że przeobrazenie przyniosło duże zmiany dla personelu ONZ, ale mówi, że organizacja musi kontynuować dostosowywanie się, aby pozostać istotną.",
+        "body": "W oblicze końca kadencji, Sekretarz Generalny ONZ Guterres wzywa do dalszych reform, które są kluczowe dla utrzymania istotności organizacji. Przeobrazenie przyniosło duże zmiany dla personelu ONZ, ale organizacja musi kontynuować dostosowywanie się do zmieniających się wyzów. Decyzja ta buduje obawy o przyszłą rolę ONZ.\n\nReformy ONZ są kluczowe dla utrzymania skuteczności w oblicze zmieniających się wyzów globalnych. Guterres wskazuje na konieczność dalszego dostosowywania się, co wymaga wsparu Rady Powierniczej i państw członkowskie. Organizacja musi teraz zdefiniować swoją przyszłą rolę w zmieniającym się świecie.\n\nKwestia ta wpisuje się w szerszą debatę o roli ONZ w zmieniającym się świecie. Guterres musi teraz zbalansować dziedzictwo z przyszłymi wyzowami, co może stać się precedensem dla przyszłych sekretarzy generalnych. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "UN reforms Guterres",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/19/guterres-urges-Continued-UN-reforms-as-his-Tenure-Nears-Its-End/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Australia: setki osób pływają w hołdzie dla ofy ataku rekina",
+        "category": "Socjologia",
+        "region": "Australia i Oceania",
+        "summary": "Wspólnota na południowym wybrzeżu NSW 'łączy się' po śmierci Philipa Davisa, który został zaatakowany i zabity przez reika białego w Narooma. Setki osób pływają w hołdzie dla ofy.",
+        "body": "Śmierć Philipa Davisa w wyniku ataku rekina białego w Narooma wywołała silne emocje we wspolnocie na południowym wybrzeżu NSW. Setki osób pływają w hołdzie dla ofy, co staje się aktem solidarnoci i pamięci. Wspólnota 'łączy się', aby wspierać rodziny i ofę.\n\nAtak rekina buduje obawy o bezpieczeństwo na wybrzeżu, ale wspólnota reaguje aktem solidarnoci. Pływanie w hołdzie staje się sposobem na wyrażenia żalu i wsparu dla rodzin. Organizacja pozarządowe i wspólnotowe oferują wsparcie, ale skala tragedii wymaga długofalowych działań.\n\nKwestia ta wpisuje się w szerszą debatę o bezpieczeństwie na wybrzeżu w Australii. Wspólnota musi teraz zbalansować pamięć z bezpieczeństwem, co może stać się precedensem dla innych regionów. Sprawa wymaga transparentności i współpracy ze wszystkimi stronami.",
+        "image_query": "Australia shark attack memorial",
+        "sources": [
+          "ABCNewsAustralia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+        "image_url": "",
+        "id": "art-25"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Protesty w Izraelu przerodziły się w przemoc, setki rannych",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Eksplozja w fabryce w Serbii – 16 ofiar, śledztwo międzynarodowe",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Australijski departament spraw wewnętrznych atakowany cybernetycz",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: USA przeprowadziły nalot na podejrzany statek narkotykowy na Kara",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    },
+    {
+      "title": "BBC Europe: Rumunia oskarża Rosję o atak na trzy statki towarowe w wodach NAT",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Regulatory watches – historia, design i najważniejsze modele",
+      "url": "https://monochrome-watches.com/abcs-of-time-regulator-watches-history-origins-best-models/"
+    },
+    {
+      "title": "ScienceDaily: Astronomowie odkryli najczystszą galaktykę chemicznie – wgląd w p",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "title": "International Railway Journal: Australia ogłasza przetarg na nowy odcinek szybkiej kolei między ",
+      "url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/"
+    },
+    {
+      "title": "BBCEurope: Niemcy: 16 landów popiera komisję ds. zakazu partii AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "DeutscheWelleEurope: Węgry: ujawniony system inwigilacji państwowe za czasów Orbána",
+      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressiv-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rSS-en-EU-2092-XML-MRRS"
+    },
+    {
+      "title": "France24Europe: Kijów: kultura i muzyka Techno jako forma oporności w czasie wojn",
+      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine"
+    },
+    {
+      "title": "BBCEurope: USA: plan sprzedaży broni za 6 mld dolarów dla Izraela wywołuje o",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "NPRNews: USA: żołnierz skazany za oszustwo w zakładach bukmachersych dotyc",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-madouro-raid-Bets-Polymarket"
+    },
+    {
+      "title": "NPRNews: USA: burze zagrażają podróżom śródnarodowym, DOT apeluje o cierpl",
+      "url": "https://www.npr.org/2026/12/19/nx-S1-6086304/storms-holiday-travel-forecast"
+    },
+    {
+      "title": "BBCLatinAmerica: Chile: kruszowiec miedziowy wstrzymuje działalność po wycieku",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "BBCLatinAmerica: Peru: co najmniej 21 zabitych w wyniku osuwania ziemi w Andach",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "MercoPress: Urugwaj: Ancap walczy z czasem o eksplorację węglowodorów na 2027",
+      "url": "https://en.mercopress.com/2026/12/19/ancap-races-again-clock-to-save-uruguays-2027-hydrocarbon-exploration?utm_source=feed&utM_medium=rss&utM_content=main&utM_campagn=rss"
+    },
+    {
+      "title": "BBCEurope: Korea Płdniowa: śmierć studenta po zaskakujących wynikach egzamin",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "DeutscheWelleEurope: Chiny: premiera filmu 'Dune' odwołana w obawach przed kontrowersj",
+      "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-RSS-en-Asia-5133-XML-MRRS"
+    },
+    {
+      "title": "DeutscheWelleEurope: Bangladesz: 6 zabitych w starciach z zwolennikami obalonego premi",
+      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-Pm-Hasina/a-80266899?maca=en-RSS-en-Asia-5133-XML-MRRS"
+    },
+    {
+      "title": "BBCEurope: Kenia: ciężar finansowy pacjentów z rakiem – 'Czuję się jak żebra",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=USS&at_campagn=rss"
+    },
+    {
+      "title": "Africanews: Kongo: MFW odblokowuje 755 mln dolarów w oblicze wybuchu Eboli",
+      "url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/"
+    },
+    {
+      "title": "Africanews: Narody Zjednoczone: Guterres wzywa do dalszych reform w oblicze k",
+      "url": "http://www.africanews.com/2026/12/19/guterres-urges-Continued-UN-reforms-as-his-Tenure-Nears-Its-End/"
+    },
+    {
+      "title": "ABCNewsAustralia: Australia: setki osób pływają w hołdzie dla ofy ataku rekina",
+      "url": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286"
+    }
+  ],
+  "issue_number": 26
+}
