@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-21",
+  "editorial_lead": "Dzisiejszy dzień przyniósł dramatyczne incydenty od ataków na infrastrukturę krymską po poważne powodzie w Ameryce Południowej, a jednocześnie ukazały się ważne decyzje wymiaru sprawiedliwości w USA. Świat obserwuje rosnące napięcia i reakcje społeczne, które kształtują globalny krajobraz polityczny i humanitarny.",
+  "top5": [
+    {
+      "title": "Uderzenia na Krymskim Moście przerywają ruch kolejowy",
+      "category": "Bezpieczeństwo",
+      "region": "Ukraina",
+      "summary": "Ukraina informuje o kolejnych atakach na most Krymski, które doprowadziły do wstrzymania ruchu kolejowego. Służby inspekcyjne sprawdzają uszkodzenia konstrukcji.",
+      "body": "Uderzenia, które miały miejsce w nocy, spowodowały poważne uszkodzenia linii kolejowej łączącej Rosję z okupowaną Krymem. Władze ukraińskie podkreślają, że ataki mają na celu osłabienie rosyjskiej logistyki wojskowej.\\n\\nInspektorzy przeprowadzają szczegółowe kontrole, aby ocenić stopień zniszczeń i możliwość szybkiego przywrócenia ruchu.\\n\\nEksperci ostrzegają, że dalsze ataki mogą doprowadzić do długotrwałego odcięcia strategicznego szlaku transportowego, co wpłynie na zaopatrzenie i mobilność sił w regionie.",
+      "image_query": "Crimean Bridge damage",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Masowy protest zwolenników Hezbollahu w Bejrucie",
+      "category": "Społeczeństwo",
+      "region": "Liban",
+      "summary": "Tysiące zwolenników Hezbollahu zgromadziło się w centrum Bejrutu, wyrażając sprzeciw wobec rządu. Demonstracja jest najintensywniejsza od dwóch dekad. ",
+      "body": "Uczestnicy marszu nosili flagi i transparenty, domagając się większych uprawnień dla organizacji. Protesty nasiliły się po serii starć między Hezbollahem a siłami państwowymi.\\n\\nRząd libański ostrzega przed dalszymi eskalacjami i zapowiada zwiększenie obecności policji.\\n\\nMiędzynarodowi obserwatorzy podkreślają, że sytuacja w Bejrucie może mieć wpływ na stabilność całego regionu Bliskiego Wschodu.",
+      "image_query": "Hezbollah protest Beirut",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Hassan_Nasrallah%27s_speech_in_Beirut%2C_November_2023_%2805%29.jpg/960px-Hassan_Nasrallah%27s_speech_in_Beirut%2C_November_2023_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Wzrost liczby ofiar w powodzi w Ekwadorze",
+      "category": "Katastrofy naturalne",
+      "region": "Ekwador",
+      "summary": "W wyniku intensywnych opadów związanych z El Niño, w Ekwadorze zginęło co najmniej 19 osób. Setki domów zostały pogrzebane pod błotem i gruzem. ",
+      "body": "Silne deszcze spowodowały gwałtowne wypełnienie rzek, które przelały się na zaludnione obszary. Służby ratunkowe prowadzą akcje poszukiwawcze, a wiele rodzin pozostaje bez dachu nad głową.\\n\\nRząd ogłosił stan wyjątkowy i przyznał pomoc humanitarną, jednocześnie apelując o międzynarodowe wsparcie.\\n\\nEksperci klimatyczni ostrzegają, że zjawisko El Niño może nasilać się w kolejnych latach, zwiększając ryzyko podobnych katastrof.",
+      "image_query": "Ecuador flood El Nino",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Babahoyo_en_el_Fen%C3%B3meno_del_Ni%C3%B1o.jpg/960px-Babahoyo_en_el_Fen%C3%B3meno_del_Ni%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-3"
+    },
+    {
+      "title": "Sędzia uwolnił niesłusznie skazanego na 16 lat więzienia",
+      "category": "Sprawiedliwość",
+      "region": "USA",
+      "summary": "Sędzia w stanie Tennessee odwrócił wyrok skazujący Andrew Hayes’a po 16 latach, uznając go za niewinnego. Emocjonalna mowa sędziego podkreśliła wagę naprawy wymiaru sprawiedliwości. ",
+      "body": "Po długotrwałej walce prawnej, sąd przyznał, że dowody nie potwierdzają winy oskarżonego. Decyzja została przyjęta z ulgą przez rodzinę i organizacje broniące praw człowieka.\\n\\nSędzia podkreślił, że system wymaga większej przejrzystości i lepszych mechanizmów odwoławczych.\\n\\nSprawa wywołała debatę na temat reformy sądownictwa w Stanach Zjednoczonych i roli publicznego nadzoru nad procesami karnymi.",
+      "image_query": "courtroom justice USA",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Izrael podejrzewany o zamach na irańskich naukowców",
+      "category": "Bezpieczeństwo międzynarodowe",
+      "region": "Iran",
+      "summary": "Iran prowadzi śledztwo w sprawie zamachu na dwóch naukowców w pobliżu Teheranu, podejrzewając Izrael. Władze określają incydent jako celowe i precyzyjne działanie. ",
+      "body": "Ofiary, wybitni eksperci w dziedzinie biotechnologii, zginęły w wyniku wybuchu, który według świadków wyglądał na atak z użyciem broni precyzyjnej. Iran wzywa społeczność międzynarodową do potępienia agresji.\\n\\nIzrael nie potwierdził ani nie zaprzeczył swojemu udziałowi, co podsyca napięcia w regionie.\\n\\nEksperci ds. bezpieczeństwa ostrzegają, że takie działania mogą prowadzić do dalszej eskalacji konfliktów w Bliskim Wschodzie.",
+      "image_query": "Iran scientist assassination",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Eqtedar_40_defence_exhibition_%28072%29.jpg/960px-Eqtedar_40_defence_exhibition_%28072%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Przewodnik po najciekawszych zegarkach polowych – kolorowe przygody",
+      "category": "Zegarmistrzostwo",
+      "region": "Globalny",
+      "summary": "Monochrome Watches prezentuje najciekawsze modele zegarków polowych, które łączą prostotę z wytrzymałością. Wśród nich znajdziemy propozycje od Hamilton, Tudor i Timex, idealne na wyprawy. ",
+      "body": "Zegarki polowe od lat cieszą się uznaniem dzięki czytelnym tarczom i solidnym kopertom, które wytrzymują trudne warunki. Najnowsze modele wprowadzają nowoczesne materiały, takie jak tytan i ceramika, podnosząc komfort noszenia.\\n\\nKolorowe wersje, dostępne w odcieniach zieleni, pomarańczy i granatu, przyciągają uwagę miłośników designu, jednocześnie zachowując klasyczną funkcjonalność.\\n\\nAutorzy przewodnika podkreślają, że wybór odpowiedniego zegarka zależy od indywidualnych potrzeb – od codziennego noszenia po ekstremalne wyprawy górskie.",
+      "image_query": "field watch collection",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/buying-guide-field-watches-hamilton-tudor-earthen-and-co-cimier-timex-price-specs-review/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Naukowcy odkryli najczystszy chemicznie galaktykę w historii",
+      "category": "Nauka",
+      "region": "Globalny",
+      "summary": "Astronomowie natknęli się na galaktykę praktycznie pozbawioną metali, składającą się prawie wyłącznie z wodoru i helu. Odkrycie otwiera nowe perspektywy w badaniu wczesnego Wszechświata. ",
+      "body": "Obserwacje przeprowadzone przy użyciu teleskopu kosmicznego ujawniły galaktykę o niezwykle niskim zasobach cięższych pierwiastków, co sugeruje, że powstała niedługo po Wielkim Wybuchu. Naukowcy planują dalsze badania, aby zrozumieć procesy formowania pierwszych gwiazd.\\n\\nAnaliza spektralna potwierdziła, że galaktyka nie przeszła jeszcze znaczących procesów gwiazdotwórczych, które zwykle wzbogacają środowisko w metale.\\n\\nTo przełomowe odkrycie może pomóc w udoskonaleniu modeli kosmologicznych i lepszym zrozumieniu ewolucji materii we wczesnym Wszechświecie.",
+      "image_query": "pristine galaxy space",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Amerykanie coraz bardziej obawiają się sztucznej inteligencji – sondaż",
+      "category": "Technologia",
+      "region": "USA",
+      "summary": "Nowy sondaż przeprowadzony przez Washington Post i Ipsos pokazuje, że 70% Amerykanów uważa AI za potencjalne zagrożenie apokaliptyczne. Popularny aktor Timothée Chalamet apeluje o wprowadzenie ograniczeń. ",
+      "body": "Badanie, opublikowane przez NPR, wskazuje rosnącą nieufność społeczną wobec rozwoju sztucznej inteligencji, zwłaszcza w kontekście autonomicznych systemów i deepfake'ów. Respondenci podkreślają potrzebę regulacji i transparentności algorytmów.\\n\\nTimothée Chalamet, występując w programie Saturday Night Live, wezwał do wprowadzenia „strażników” AI, aby zapobiec niekontrolowanemu rozprzestrzenianiu się technologii.\\n\\nEksperci z branży technologicznej argumentują, że odpowiedzialne innowacje mogą zminimalizować ryzyko, jednocześnie przynosząc korzyści w medycynie i edukacji.",
+      "image_query": "AI risk poll",
+      "sources": [
+        "NPR News"
+      ],
+      "source_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Australia otwiera przetarg na nowy odcinek szybkiej kolei Newcastle‑Sydney",
+      "category": "Transport",
+      "region": "Australia",
+      "summary": "Rząd australijski zaprosił do składania ofert na budowę kolejnego odcinka szybkiej kolei łączącej Newcastle z Sydney. Projekt ma przyspieszyć podróże między dwoma największymi miastami kraju. ",
+      "body": "Tender obejmuje projektowanie, budowę i utrzymanie linii o prędkości do 350 km/h, co ma skrócić czas przejazdu do niecałych 30 minut. Wstępne szacunki kosztów sięgają kilku miliardów dolarów, a inwestycja ma przyczynić się do redukcji emisji CO₂.\\n\\nWładze podkreślają, że projekt wpisuje się w szerszą strategię rozwoju infrastruktury transportowej, mającą na celu odciążenie dróg i zwiększenie konkurencyjności regionu.\\n\\nZainteresowanie międzynarodowymi konsorcjami jest wysokie, co świadczy o rosnącym znaczeniu Australii na mapie globalnych projektów kolejowych.",
+      "image_query": "high speed rail Australia",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Rumunia oskarża Rosję o atak na statki towarowe w wodach NATO",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Rumunia oficjalnie oskarżyła Rosję o przeprowadzenie ataku na trzy statki towarowe w swoich wodach terytorialnych. Incydent wywołał obawy w całej Europie dotyczące eskalacji działań rosyjskich wobec państw wspierających Ukrainę.",
+        "body": "Rumunia, jako członek Sojuszu Północnoatlantyckiego, zgłosiła poważny incydent morski, w którym rosyjskie siły zbrojne miały zaatakować trzy statki towarowe w strefie ekonomicznej kraju. Władze Bukaresztu podkreślają, że jest to bezprecedensowe naruszenie suwerenności terytorialnej i prawa międzynarodowego, które wymaga natychmiastowej odpowiedzi ze strony sojuszników.\n\nRosja nie potwierdziła oficjalnie odpowiedzialności za atak, sugerując, że mogło dojść do incydentu lub błędu nawigacyjnego, jednak analiza danych telemetrii statków wskazuje na celowe użycie broni. Eksperci ds. bezpieczeństwa morskiego ostrzegają, że takie działania mogą prowadzić do niekontrolowanej eskalacji konfliktu na Morzu Czarnym, zagrażając bezpieczeństwu handlu międzynarodowego.\n\nSytuacja ta zmusza NATO do przyspieszenia rozmów na temat wzmocnienia obecności militarnej w regionie Morza Czarnego. Sojusznicy Rumunii, w tym Stany Zjednoczone i Wielka Brytania, zapowiedzieli konsultacje w ramach artykułu 4 Traktatu Północnoatlantyckiego, aby ustalić wspólną strategię obronną wobec rosyjskiej agresji.",
+        "image_query": "Romanian navy ships",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Niemieckie landy popierają komisję ds. zakazu partii AfD",
+        "category": "Polityka",
+        "region": "Europa",
+        "summary": "Dwanaście z szesnastu niemieckich landów poparło utworzenie komisji parlamentarnej mającej ocenić możliwość zakazu skrajnie prawicowej partii Alternatywa dla Niemiec (AfD). Decyzja ta otwiera drogę do historycznego procesu konstytucyjnego w Niemczech.",
+        "body": "W Niemczech toczy się intensywna debata nad przyszłością skrajnie prawicowej partii AfD, po tym jak większość landów poparła inicjatywę utworzenia specjalnej komisji. Celem komisji będzie zbadanie, czy działalność partii narusza zasadę demokratycznego porządku konstytucyjnego, co mogłoby skutkować jej zakazem przez Federalny Trybunał Konstytucyjny.\n\nPoparcie dwunastu landów, w tym kluczowych dla sceny politycznej, takich jak Bawaria czy Nadrenia Północna-Westfalia, daje rządowi federalnemu silny mandat do działania. Krytycy AfD twierdzą, że partia systematycznie podważa fundamenty demokracji, podczas gdy jej zwolennicy oskarżają władze o nadużywanie prawa i ograniczanie wolności słowa.\n\nProces zakazu partii w Niemczech jest procedurą skomplikowaną i długotrwałą, wymagającą jednogłośnej decyzji Bundestagu oraz poparcia Senatu. Analitycy polityczni uważają, że nawet jeśli komisja zakończy się negatywną rekomendacją, sam fakt jej powołania wpłynie na konsolidację elektoratu AfD oraz na ogólnokrajową dyskusję o granicach tolerancji politycznej w Europie.",
+        "image_query": "German parliament building",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/British_Columbia_Parliament_Building_in_Victoria%2C_British_Columbia%2C_Canada_07.jpg/960px-British_Columbia_Parliament_Building_in_Victoria%2C_British_Columbia%2C_Canada_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-11"
+      },
+      {
+        "title": "Austriacka organizacja wspiera najbiedniejsze dzieci w Rumunii",
+        "category": "Społeczeństwo",
+        "region": "Europa",
+        "summary": "Austriacka organizacja charytatywna rozpoczęła program wsparcia dla ponad miliona dzieci w Rumunii, które mimo reform systemu opieki wciąż borykają się z ubóstwem. Inicjatywa koncentruje się na dostępie do edukacji i poprawie warunków życia w regionach wiejskich.",
+        "body": "Mimo że Rumunia zakończyła kontrowersyjny system instytucjonalnej opieki nad dziećmi, problem ubóstwa i niedostatecznego dostępu do edukacji pozostaje jednym z największych wyzwań społecznych w kraju. Austriacka organizacja pomocowa we współpracy z lokalnymi partnerami uruchomiła program, który ma dotrzeć do najbardziej marginalizowanych grup dzieci w odległych wioskach.\n\nProgram obejmuje nie tylko pomoc materialną, ale także wsparcie psychologiczne i edukacyjne, mające na celu przełamanie cyklu ubóstwa. Wolontariusze i pracownicy socjalni prowadzą warsztaty dla rodziców, ucząc ich, jak zapewnić dzieciom stabilne środowisko rozwoju, co jest kluczowe dla ich przyszłych szans na rynku pracy.\n\nEkspert ds. polityki społecznej podkreślają, że takie transgraniczne inicjatywy są niezbędne, aby uzupełnić wysiłki państwa rumuńskiego, które wciąż boryka się z ograniczonym budżetem na ochronę zdrowia i edukację. Sukces projektu może stać się modelem dla innych krajów Europy Środkowo-Wschodniej, gdzie podobne problemy demograficzne i społeczne są powszechne.",
+        "image_query": "Romanian children education",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Aid_to_Basic_Education%2C_the_amount_of_bilateral_and_multilateral_aid_contributed_or_received_by_Japan.png/960px-Aid_to_Basic_Education%2C_the_amount_of_bilateral_and_multilateral_aid_contributed_or_received_by_Japan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "Burza śnieżna komplikuje świąteczne podróże w USA",
+        "category": "Infrastruktura",
+        "region": "Ameryka Północna",
+        "summary": "Potężna burza śnieżna, która nawiedziła wschodnie wybrzeże Stanów Zjednoczonych, spowodowała chaos w transporcie i opóźnienia w podróżach świątecznych. Urzędy meteorologiczne ostrzegają przed dalszymi opadami i oblodzeniem dróg.",
+        "body": "System burzowy, który przesunął się nad wschodnie stany USA, przyniósł rekordowe opady śniegu, paraliżując ruch drogowy i lotniczy w kluczowych węzłach transportowych. Tysiące lotów zostało odwołanych, a miliony pasażerów utknęły w portach lotniczych, co wywołało falę frustracji wśród podróżnych planujących wizyty świąteczne.\n\nWładze lokalne uruchomiły plany awaryjne, mobilizując sprzęt do odśnieżania i ostrzegając mieszkańców przed wychodzeniem z domów w godzinach szczytu. Służby ratunkowe raportują wzrost liczby wypadków drogowych spowodowanych przez oblodzenie i niską widoczność, co podkreśla potrzebę ostrożności w nadchodzących dniach.\n\nEksperci ds. logistyki przewidują, że skutki burzy będą odczuwalne jeszcze przez kilka dni, wpływając na łańcuchy dostaw i ceny produktów spożywczych. Jest to kolejna przestroga dla amerykańskiej infrastruktury, która musi radzić sobie z coraz częstszymi i bardziej intensywnymi zjawiskami pogodowymi związanymi ze zmianami klimatycznymi.",
+        "image_query": "snowstorm highway USA",
+        "sources": [
+          "BBC US & Canada"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Senat USA kończy prace nad reformą sportu uniwersyteckiego",
+        "category": "Polityka",
+        "region": "Ameryka Północna",
+        "summary": "Senat Stanów Zjednoczonych zakończył obrady 119. Kongresu, uchwalając kompleksową reformę sportu na uczelniach wyższych. Jednocześnie nie udało się przegłosować corocznego budżetu obronnego, co budzi niepokój w Pentagonie.",
+        "body": "W ostatnich godzinach pracy 119. Kongresu Senat zatwierdził ustawę modernizującą zasady finansowania i organizacji sportu uniwersyteckiego w USA. Reforma ma na celu zwiększenie przejrzystości finansowej oraz poprawę warunków bytowych studentów- sportowców, reagując na rosnące skargi dotyczące wyzysku w college sports.\n\nBrak przegłosowania budżetu obronnego na kolejny rok fiskalny stanowi jednak poważny problem dla administracji federalnej. Brak środków może wpłynąć na utrzymanie gotowości bojowej armii oraz modernizację sprzętu, co budzi obawy wśród dowódców wojskowych i analityków bezpieczeństwa narodowego.\n\nPolitycy z obu partii winią się nawzajem za impas, wskazując na spory dotyczące priorytetów wydatkowych. Sytuacja ta może wymusić na prezydencie podpisanie tymczasowej ustawy budżetowej, co jest standardową, ale nieefektywną procedurą w amerykańskim systemie legislacyjnym.",
+        "image_query": "US Senate chamber",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Amerykanie coraz bardziej obawiają się sztucznej inteligencji",
+        "category": "Technologia",
+        "region": "Ameryka Północna",
+        "summary": "Nowy sondaż Washington Post i Ipsos wykazał, że 70% Amerykanów uważa, że sztuczna inteligencja może prowadzić do katastrofalnych wydarzeń. Obawy te wzmagają dyskusję o potrzebie regulacji prawnych i etycznych w branży technologicznej.",
+        "body": "Sondaż przeprowadzony na zlecenie Washington Post i Ipsos ujawnia głębokie nieufność Amerykanów wobec szybkiego rozwoju sztucznej inteligencji. Aż 70% respondentów wyraziło przekonanie, że AI może stać się źródłem zagrożenia dla bezpieczeństwa globalnego, co jest znaczącym wzrostem w porównaniu z poprzednimi latami.\n\nTe obawy są wzmacniane przez publiczne wypowiedzi celebrytów i liderów opinii, którzy apelują o wprowadzenie surowych ograniczeń w rozwoju algorytmów. Wpływ na opinię publiczną mają również incydenty związane z dezinformacją generowaną przez AI, które podważają zaufanie do mediów i instytucji demokratycznych.\n\nBranża technologiczna stoi przed dylematem: jak innowować, nie narażając społeczeństwa na ryzyko? Eksperci ds. etyki AI postulują utworzenie niezależnego organu regulacyjnego, który nadzorowałby rozwój najpotężniejszych modeli językowych, aby zapobiec ich niekontrolowanemu użyciu.",
+        "image_query": "AI robot technology",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Kopalnia miedzi w Chile zawieszona po wycieku",
+        "category": "Gospodarka",
+        "region": "Ameryka Południowa",
+        "summary": "Chilejski nadzór środowiskowy nakazał zawieszenie działalności kopalni miedzi Anglo American na 10 dni po wykryciu wycieku substancji chemicznych. Incydent podważa wizerunek Chile jako lidera zielonej transformacji w sektorze wydobywczym.",
+        "body": "Kopalnia miedzi należącą do koncernu Anglo American, zlokalizowana na wschód od Santiago, została zmuszona do wstrzymania prac po tym, jak inspektorzy wykryli wyciek toksycznych substancji do lokalnego systemu wodnego. Decyzja o 10-dniowym zawieszeniu działalności ma na celu przeprowadzenie gruntownej kontroli bezpieczeństwa i oceny skutków ekologicznych.\n\nChile, będące największym producentem miedzi na świecie, stoi pod presją zarówno inwestorów, jak i organizacji ekologicznych, aby zapewnić zrównoważony rozwój sektora wydobywczego. Incydent ten przypomina o ryzyku związanym ze starzeniem się infrastruktury w kopalniach, które często działają od dziesięcioleci.\n\nMieszkańcy okolicznych wsi wyrazili oburzenie, obawiając się o jakość wody pitnej i zdrowie swoich rodzin. Rząd Chile zapowiedział zwiększenie częstotliwości kontroli środowiskowych we wszystkich dużych kopalniach, aby zapobiec podobnym sytuacjom w przyszłości.",
+        "image_query": "Chile copper mine",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Spór o statek na Falklandach hamuje szczyt energetyczny Chile i Argentyny",
+        "category": "Dyplomacja",
+        "region": "Ameryka Południowa",
+        "summary": "Kontrowersje wokół rejsu chilijskiego statku towarowego do Wysp Falklandskich doprowadziły do odwołania zaplanowanego szczytu energetycznego między Chile a Argentyną. Spór ten pogłębia napięcia dyplomatyczne w regionie.",
+        "body": "Plany integracji energetycznej między Chile a Argentyną zostały przerwane na skutek sporu o przepustowość i jurysdykcję w rejonie Wysp Falklandskich. Chilijski statek Danstar, który planował rejs z Punta Arenas, stał się przedmiotem sporu, ponieważ jego trasa wywołała protesty ze strony Argentyny i Wielkiej Brytanii.\n\nOdwołanie szczytu, który miał omawiać wspólne projekty w zakresie odnawialnych źródeł energii i handlu gazem, jest odbierane jako cios dla współpracy regionalnej. Obie strony winią się nawzajem za eskalację konfliktu, co utrudnia prowadzenie konstruktywnego dialogu.\n\nAnalitycy geopolityczni ostrzegają, że takie incydenty mogą osłabić pozycję obu krajów w negocjacjach z innymi partnerami handlowymi w Ameryce Łacińskiej. Przywrócenie dialogu będzie wymagało mediacji ze strony organizacji regionalnych, takich jak Mercosur.",
+        "image_query": "Falklands cargo ship",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/8505953_Falkland_1986.jpg/960px-8505953_Falkland_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-17"
+      },
+      {
+        "title": "Prezydent Argentyny Milei wygłosi orędzie do narodu",
+        "category": "Polityka",
+        "region": "Ameryka Południowa",
+        "summary": "Javier Milei zapowiedział, że 22 grudnia wygłosi coroczne orędzie do narodu, w którym może ogłosić kluczowe reformy gospodarcze. Oczekuje się, że prezydent przedstawi plany dalszej liberalizacji rynku i cięć wydatków publicznych.",
+        "body": "Prezydent Argentyny Javier Milei przygotował się do wygłoszenia tradycyjnego orędzia świątecznego, które w tym roku ma charakter wyjątkowy ze względu na zapowiedziane ogłoszenia. Źródła z Casa Rosada sugerują, że Milei może przedstawić szczegółowy plan reform strukturalnych, mający na celu stabilizację peso i przyciągnięcie inwestycji zagranicznych.\n\nPolityka gospodarcza Milei, oparta na radykalnych cięciach wydatków i deregulacji, spotyka się z mieszanymi reakcjami społecznymi. Z jednej strony, wskaźniki inflacji zaczynają spadać, z drugiej, rośnie niezadowolenie ze względu na wzrost ubóstwa i bezrobocia w niektórych sektorach.\n\nOrędzie to będzie kluczowym momentem dla oceny pierwszego roku rządów Milei. Inwestorzy i analitycy rynkowi uważnie śledzą jego wypowiedzi, szukając sygnałów o kierunku polityki fiskalnej w nadchodzącym roku, co ma bezpośredni wpływ na rynki finansowe w całej Ameryce Łacińskiej.",
+        "image_query": "Javier Milei speech",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/21/milei-to-make-year-end-national-address-possible-announcement-expected?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Śmierć koreańskiego studenta rzuca światło na presję egzaminacyjną",
+        "category": "Społeczeństwo",
+        "region": "Azja",
+        "summary": "Śmierć Lee Jin-woo, studenta podejrzanego o oszustwo z użyciem AI podczas egzaminów, wywołała w Korei Południowej debatę o ekstremalnej presji, jaką wywierają egzaminy na młodych ludzi. Jego przypadek stał się symbolem kryzysu edukacyjnego w kraju.",
+        "body": "Zgon Lee Jin-woo, który stał się celem medialnej nagonki po tym, jak jego doskonałe wyniki egzaminacyjne wzbudziły podejrzenia o korzystanie z sztucznej inteligencji, wstrząsnął koreańskim społeczeństwem. Mimo braku dowodów na oszustwo, presja publiczna i cyberprzemoc przyczyniły się do jego tragicznej śmierci, co zmusiło władze do przewartościowania podejścia do edukacji.\n\nKorea Południowa jest znana z jednego z najbardziej rygorystycznych systemów edukacyjnych na świecie, gdzie wyniki egzaminów decydują o przyszłości zawodowej i społecznej. Przypadek Lee Jin-woo ujawnia ciemną stronę tego systemu, w którym młodzi ludzie są gotowi poświęcić zdrowie psychiczne, a nawet życie, aby sprostać oczekiwaniom.\n\nOrganizacje pozarządowe i nauczyciele apelują o reformę systemu oceny, kładąc większy nacisk na kreatywność i kompetencje miękkie, a nie wyłącznie na wyniki testów. Rząd zapowiedział utworzenie komisji ds. zdrowia psychicznego studentów, aby zapobiec podobnym tragediom w przyszłości.",
+        "image_query": "Korean student exam",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-19"
+      },
+      {
+        "title": "Wykorzystywanie praw pracowniczych zdalnych pracowników w Pakistanie",
+        "category": "Gospodarka",
+        "region": "Azja",
+        "summary": "Międzynarodowe firmy IT wykorzystują brak ochrony prawnej zdalnych pracowników w Pakistanie, aby obniżać koszty pracy. Pracownicy ci często mogą być zwalniani bez ostrzeżenia i bez możliwości dochodzenia roszczeń.",
+        "body": "Pakistan staje się coraz popularniejszym miejscem dla firm technologicznych szukających taniej siły roboczej, ale ten trend idzie w parze z naruszeniami praw pracowniczych. Zdalni pracownicy, często zatrudniani na kontraktach krótkoterminowych, nie mają dostępu do standardowych ubezpieczeń społecznych ani ochrony przed bezpodstawnym zwolnieniem.\n\nBrak jasnych regulacji prawnych dotyczących pracy zdalnej w Pakistanie tworzy próżnię, którą wykorzystują pracodawcy. Pracownicy ci są narażeni na niepewność finansową i stres, co wpływa na ich produktywność i zdrowie psychiczne. Organizacje pracownicze walczą o uchwalenie ustawy chroniącej prawa zdalnych pracowników.\n\nEksperci ds. prawa pracy ostrzegają, że taka praktyka może zaszkodzić wizerunkowi Pakistanu jako wiarygodnego partnera biznesowego. Firmy, które chcą utrzymać lojalność talentów, muszą zacząć traktować swoich zdalnych pracowników z większym szacunkiem i transparentnością.",
+        "image_query": "Pakistan remote worker",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Workers_Team_and_Guests_at_Ceremony_%287500514414%29.jpg/960px-Workers_Team_and_Guests_at_Ceremony_%287500514414%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-20"
+      },
+      {
+        "title": "Wypadek w kopalni węgla w Indiach: armia dołącza do akcji ratunkowej",
+        "category": "Bezpieczeństwo",
+        "region": "Azja",
+        "summary": "Po eksplozji w kopalni węgla Chinakuri w stanie Bengal Zachodni, indyjska armia dołączyła do akcji ratunkowej. Szanse na odnalezienie żywych górników są minimalne, co podkreśla problem bezpieczeństwa w sektorze wydobywczym.",
+        "body": "Katastrofa w kopalni węgla Chinakuri, spowodowana potężną eksplozją, pochłonęła już wiele ofiar, a setki górników pozostaje uwięzionych pod ziemią. Indyjska armia, wyposażona w specjalistyczny sprzęt do tunelowania, dołączyła do cywilnych służb ratunkowych, aby zwiększyć szanse na odnalezienie poszkodowanych.\n\nWypadek ten rzuca światło na chroniczne problemy z bezpieczeństwem w indyjskich kopalniach, gdzie często pomija się standardy bezpieczeństwa w celu zwiększenia wydajności. Rząd stanowy zapowiedział śledztwo, aby ustalić przyczyny eksplozji i pociągnąć do odpowiedzialności osoby odpowiedzialne za zaniedbania.\n\nRodziny ofiar domagają się odszkodowań i reformy prawa pracy w sektorze wydobywczym. Organizacje pozarządowe apelują o zwiększenie nadzoru nad kopalniami i inwestycje w nowoczesną technologię, która może wykrywać zagrożenia w czasie rzeczywistym.",
+        "image_query": "India coal mine rescue",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Syn prezydenta Gwinei Równikowej zwolniony po zwrocie środków",
+        "category": "Polityka",
+        "region": "Afryka",
+        "summary": "Syn prezydenta Gwinei Równikowej został zwolniony z więzienia po zwrocie środków uzyskanych z nielegalnej sprzedaży samolotu linii narodowych. Sprawa ta rzuca światło na problemy z korupcją w rodzinie prezydenckiej.",
+        "body": "W Gwinei Równikowej, kraju znany z autorytarnego reżimu, doszło do nietypowego zdarzenia, gdy syn prezydenta Teodoro Obianga Nguema Mbasogo został zwolniony z aresztu. Zwolnienie nastąpiło po tym, jak zapłacono grzywnę za nielegalną sprzedaż samolotu należącego do narodowych linii lotniczych.\n\nTa sprawa jest częścią szerszego wzorca korupcji w rodzinie prezydenckiej, gdzie członkowie rodziny Mbasogo wielokrotnie stawali przed sądem za przestępstwa finansowe. Krytycy twierdzą, że system prawny w kraju jest poddany wpływom politycznym, co pozwala na łagodne traktowanie elit.\n\nOrganizacje praw człowieka apelują o niezależność sądownictwa i transparentność w zarządzaniu majątkiem państwowym. Bez takich reform, Gwinea Równikowa pozostanie w czołówce krajów o najwyższym poziomie korupcji w Afryce.",
+        "image_query": "Equatorial Guinea president",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-22"
+      },
+      {
+        "title": "Boom na trekking w Kenii zwiększa ryzyko wypadków",
+        "category": "Turystyka",
+        "region": "Afryka",
+        "summary": "Rosnąca popularność trekkingu wśród Kenijczyków prowadzi do wzrostu liczby wypadków i śmierci w górach. Brak odpowiednich zabezpieczeń i edukacji turystycznej staje się poważnym problemem dla służb ratunkowych.",
+        "body": "Kenia, znana z swoich majestatycznych gór, takich jak Mount Kenya, doświadcza boomu na aktywny wypoczynek. Coraz więcej Kenijczyków decyduje się na trekking, ale brak doświadczenia i odpowiedniego sprzętu prowadzi do tragicznych wypadków. Służby ratunkowe raportują wzrost liczby interwencji w trudnym terenie.\n\nOrganizacje turystyczne i rządowe zaczynają reagować na ten problem, wprowadzając programy edukacyjne dla początkujących trekkerów. Wymagają oni rejestracji w parkach narodowych i posiadania odpowiedniego ubezpieczenia, co ma zwiększyć bezpieczeństwo turystów.\n\nEksperci ds. turystyki podkreślają, że rozwój tego sektora musi iść w parze z ochroną środowiska i bezpieczeństwem ludzi. Bez odpowiednich inwestycji w infrastrukturę i szkolenia, popularność trekkingu może prowadzić do dalszych tragedii i degradacji ekosystemów górskich.",
+        "image_query": "Kenya mountain hiking",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mount_Kenya_guides.jpg/960px-Mount_Kenya_guides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-23"
+      },
+      {
+        "title": "Burundi świętuje dziedzictwo kulturowe na festiwalu bębnów",
+        "category": "Kultura",
+        "region": "Afryka",
+        "summary": "Burundi po raz dziesiąty zorganizowało festiwal tradycyjnego tańca bębnów, celebrując swoje dziedzictwo kulturowe. Wydarzenie przyciągnęło tysiące widzów i artystów, promując jedność narodową.",
+        "body": "Festiwal bębnów w Burundi jest jednym z najważniejszych wydarzeń kulturalnych w regionie Wielkich Jezior Afrykańskich. Tego roku, dziesiąta edycja festiwalu zgromadziła artystów z całego kraju, którzy zaprezentowali tradycyjne tańce i rytuały związane z użyciem sakralnych bębnów.\n\nWydarzenie to ma nie tylko wartość rozrywkową, ale również polityczną, ponieważ służy jako platforma do promowania pokoju i jedności w kraju, który w przeszłości doświadczył konfliktów etnicznych. Bębny są symbolem historii i tożsamości Burundi, a ich dźwięk łączy pokolenia.\n\nTurystyka kulturalna staje się coraz ważniejszym źródłem dochodu dla Burundi, a festiwal przyciąga coraz więcej zagranicznych odwiedzających. Rząd inwestuje w promocję tego dziedzictwa, widząc w nim klucz do odbudowy wizerunku kraju na arenie międzynarodowej.",
+        "image_query": "Burundi drumming festival",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Liberalny minister broni odwołania traktatu w Wiktorii",
+        "category": "Polityka",
+        "region": "Australia i Oceania",
+        "summary": "W nowym parlamencie Wiktorii minister liberalny bronił decyzji o odwołaniu traktatu z rdzennymi Australijczykami, podczas gdy tysiące osób protestowały przed budynkiem. Spór ten podsyca napięcia polityczne przed świętami.",
+        "body": "Pierwsze posiedzenie nowego parlamentu Wiktorii zostało zdominowane przez spór o traktat z ludami Aborygeńskimi. Minister liberalny argumentował, że obecny traktat jest nieskuteczny i wymaga rewizji, co wywołało gwałtowne protesty ze strony organizacji rdzennych.\n\nProtestujący, którzy zgromadzili się przed parlamentem, oskarżyli rząd o łamanie obietnic wyborczych i ignorowanie praw rdzennych Australijczyków. Spór ten ma głębokie implikacje społeczne i prawne, dotykając kwestii sprawiedliwości historycznej i równości.\n\nAnalitycy polityczni uważają, że ten konflikt może wpłynąć na wyniki nadchodzących wyborów w Wiktorii. Rząd musi znaleźć sposób na pojednanie z rdzennymi społecznościami, aby uniknąć dalszej polaryzacji społeczeństwa.",
+        "image_query": "Victoria parliament protest",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "Brak funduszy dla ochotniczych straży pożarnych w Australii Zachodniej",
+        "category": "Infrastruktura",
+        "region": "Australia i Oceania",
+        "summary": "Ochotnicze straże pożarne w regionach wiejskich Australii Zachodniej borykają się z brakiem funduszy i starzejącym się sprzętem. Program dotacyjny, który miał pomóc, jest krytykowany za nieskuteczność.",
+        "body": "W Australii Zachodniej, gdzie pożary lasów są częstym zagrożeniem, ochotnicze straże pożarne odgrywają kluczową rolę w ochronie społeczności. Jednak wiele z nich działa na granicy możliwości, korzystając z przestarzałego i niezawodnego sprzętu, który nazywają 'lemons'.\n\nProgram dotacyjny, który miał modernizować ich wyposażenie, jest krytykowany za biurokrację i niskie kwoty wsparcia. Strażacy apelują o zwiększenie budżetu i uproszczenie procedur wnioskowania o środki, aby móc skutecznie reagować na zagrożenia.\n\nRząd stanowy zapowiedział przegląd programu, ale strażacy obawiają się, że zmiany będą zbyt późne. Bez odpowiednich inwestycji, ryzyko dla życia i mienia w regionach wiejskich będzie rosło, szczególnie w sezonie letnim.",
+        "image_query": "Australian fire brigade truck",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-21/outback-brigade-funding-shortfall/107521868",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Act-fire-truck-01-hazmat.jpg/960px-Act-fire-truck-01-hazmat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Uderzenia na Krymskim Moście przerywają ruch kolejowy",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC World: Masowy protest zwolenników Hezbollahu w Bejrucie",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Wzrost liczby ofiar w powodzi w Ekwadorze",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Sędzia uwolnił niesłusznie skazanego na 16 lat więzienia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Izrael podejrzewany o zamach na irańskich naukowców",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss"
+    },
+    {
+      "title": "Monochrome Watches: Przewodnik po najciekawszych zegarkach polowych – kolorowe przygo",
+      "url": "https://monochrome-watches.com/buying-guide-field-watches-hamilton-tudor-earthen-and-co-cimier-timex-price-specs-review/"
+    },
+    {
+      "title": "ScienceDaily: Naukowcy odkryli najczystszy chemicznie galaktykę w historii",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+    },
+    {
+      "title": "NPR News: Amerykanie coraz bardziej obawiają się sztucznej inteligencji – s",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+    },
+    {
+      "title": "International Railway Journal: Australia otwiera przetarg na nowy odcinek szybkiej kolei Newcast",
+      "url": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/"
+    },
+    {
+      "title": "BBC Europe: Rumunia oskarża Rosję o atak na statki towarowe w wodach NATO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Europe: Niemieckie landy popierają komisję ds. zakazu partii AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Austriacka organizacja wspiera najbiedniejsze dzieci w Rumunii",
+      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "BBC US & Canada: Burza śnieżna komplikuje świąteczne podróże w USA",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "NPR News: Senat USA kończy prace nad reformą sportu uniwersyteckiego",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+    },
+    {
+      "title": "BBC Latin America: Kopalnia miedzi w Chile zawieszona po wycieku",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Spór o statek na Falklandach hamuje szczyt energetyczny Chile i A",
+      "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Prezydent Argentyny Milei wygłosi orędzie do narodu",
+      "url": "https://en.mercopress.com/2026/12/21/milei-to-make-year-end-national-address-possible-announcement-expected?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Śmierć koreańskiego studenta rzuca światło na presję egzaminacyjn",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Wykorzystywanie praw pracowniczych zdalnych pracowników w Pakista",
+      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Wypadek w kopalni węgla w Indiach: armia dołącza do akcji ratunko",
+      "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Syn prezydenta Gwinei Równikowej zwolniony po zwrocie środków",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Boom na trekking w Kenii zwiększa ryzyko wypadków",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Burundi świętuje dziedzictwo kulturowe na festiwalu bębnów",
+      "url": "http://www.africanews.com/2026/12/20/burundi-celebrates-cultural-heritage-at-traditional-drumming-festival/"
+    },
+    {
+      "title": "ABC News Australia: Liberalny minister broni odwołania traktatu w Wiktorii",
+      "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656"
+    },
+    {
+      "title": "ABC News Australia: Brak funduszy dla ochotniczych straży pożarnych w Australii Zacho",
+      "url": "https://www.abc.net.au/news/2026-12-21/outback-brigade-funding-shortfall/107521868"
+    }
+  ],
+  "issue_number": 27
+}
