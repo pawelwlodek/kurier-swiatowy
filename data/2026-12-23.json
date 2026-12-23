@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-23",
+  "editorial_lead": "Dzisiejszy dzień przyniósł szereg dramatycznych wydarzeń – od intensyfikacji walk w Ukrainie po śmierć jednej z ikon światowego kina. Jednocześnie nauka i technologia nie przestają zadziwiać, a w świecie designu pojawiają się niezwykłe innowacje zegarmistrzowskie.",
+  "top5": [
+    {
+      "title": "Rosyjskie naloty na Ukrainę tuż przed planowanym rozejmem świątecznym",
+      "category": "Conflict",
+      "region": "Ukraina",
+      "summary": "Rosyjskie siły powietrzne przeprowadziły naloty, w wyniku których zginęło co najmniej siedmiu cywilów. Ataki nastąpiły na krótko przed planowanym trójdniowym rozejmem świątecznym.",
+      "body": "W godzinach poprzedzających pierwszą z trzech 48-godzinnych przerw w walkach, rosyjskie samoloty uderzyły w infrastrukturę ukraińską, koncentrując się na mostach i punktach logistycznych.\\n\\nAtaki spowodowały poważne uszkodzenia kluczowych połączeń transportowych oraz ofiary wśród ludności cywilnej, co dodatkowo utrudnia dostawy pomocy humanitarnej.\\n\\nMiędzynarodowi obserwatorzy i organizacje praw człowieka wezwali do natychmiastowego wstrzymania ognia, podkreślając, że dalsze eskalacje mogą zniweczyć szanse na trwały rozejm.",
+      "image_query": "war Ukraine night",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Święcie Clinta Eastwooda – legendy amerykańskiego kina",
+      "category": "Culture",
+      "region": "USA",
+      "summary": "Oscarowy reżyser i aktor Clint Eastwood zmarł w wieku 96 lat na swoim ranczu w Kalifornii. Jego twórczość, od westernów po dramaty, pozostawiła trwały ślad w historii filmu.",
+      "body": "Clint Eastwood, znany z ról takich jak \"Dirty Harry\" i \"Unforgiven\", od lat kształtował amerykański western, wprowadzając nowatorskie podejście do narracji i reżyserii.\\n\\nPo przejściu od aktora do reżysera, zdobył liczne Oscary, a jego filmy, takie jak \"Million Dollar Baby\" czy \"Gran Torino\", zdobyły uznanie krytyk i publiczności.\\n\\nPo jego śmierci, branża filmowa oddała hołdę, podkreślając jego wkład w rozwój kina oraz niegasnącą inspirację dla kolejnych pokoleń twórców.",
+      "image_query": "Clint Eastwood portrait",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ClintEastwoodCannesMay08.jpg/960px-ClintEastwoodCannesMay08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-2"
+    },
+    {
+      "title": "Niemcy aresztowały dwie osoby z Łotwy w sprawie podpalania firmy dronowej",
+      "category": "Crime",
+      "region": "Niemcy",
+      "summary": "Policja w Niemczech zatrzymała dwóch obywateli Łotwy pod zarzutem przygotowania ataku podpaleniowego na zakład produkujący części do dronów. Podejrzani mieli ukrywać materiały wybuchowe w pobliżu fabryki.",
+      "body": "Śledczy odkryli, że podejrzani przetrzymywali w pobliżu zakładu materiały do tworzenia koktajli Mołotowa, planując podpaleniowy atak na infrastrukturę krytyczną dla przemysłu dronowego.\\n\\nZatrzymanie nastąpiło po tym, jak pracownicy zakładu zgłosili podejrzane zachowania i znalezienie niebezpiecznych substancji w magazynie.\\n\\nWładze podkreśliły, że incydent ten pokazuje rosnące zagrożenia dla firm technologicznych w Europie, zwłaszcza w kontekście trwającego konfliktu w Ukrainie.",
+      "image_query": "drone factory fire",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "USA nakazuje wszystkim somalijskim uchodźccom opuszczenie kraju do 15 lutego",
+      "category": "Immigration",
+      "region": "USA",
+      "summary": "Departament Bezpieczeństwa Wewnętrznego wydał ultimatum, które wymaga od ponad 4 00 legalnie przyjętych somalijskich uchodźców wyjazdu do połowy lutego. Brak spełnienia warunku może skutkować natychmiastową deportacją.",
+      "body": "W oparciu o najnowsze wytyczne, władzą USA stwierdzono, że dalsze przebywanie somalijskich uchodźców mogłoby stanowić obciążenie dla systemu socjalnego i bezpieczeństwa narodowego.\\n\\nUchodźcze zostali poinformowani, że mają do 15 lutego na dobrowolne opuszczenie kraju, po czym władzą zostaną podjęte kroki egzekucyjne, w tym natychmiastowa deportacja.\\n\\nOrganizacje praw człowieka wezwały do rewizji decyzji, argumentując, że wielu beneficjentów posiada status ochrony międzynarodowej i nie powinno ich się pozbawiać bez odpowiedniej oceny indywidualnej.",
+      "image_query": "Somali refugees USA",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Napięcia między Indiami a Bangladeszem narastają po sygnałach powrotu Hasiny",
+      "category": "International Relations",
+      "region": "Azja",
+      "summary": "Była premier Bangladeszu, Sheikh Hasina, zapowiedziała powrót do kraju, co wywołało rosnące napięcia z Indiami. Obie strony monitorują sytuację, obawiając się destabilizacji granic.",
+      "body": "Po kilku tygodniach nieobecności, Sheikh Hasina zadeklarowała, że w najbliższych dniach powrzeć do Bangladeszu, co spotkało się z nieufnością ze strony Indii, obawiających się potencjalnych reperkusji politycznych i gospodarczych.\\n\\nIndyjskie władzą podkreśliły, że stabilność w regionie jest kluczowa, a wszelkie zmiany w przywództwie Bangladeszu mogą wpłynąć na wspólne projekty infrastrukturalne i handel transgraniczny.\\n\\nEksperci ostrzegają, że dalsze eskalacje mogą doprowadzią do zwiększonej obecności wojskowej i podwyższenia napięąć wzdłuż granicy, co wpłynie na bezpieczeństwo regionalne.",
+      "image_query": "India Bangladesh border",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "ArtyA prezentuje limitowaną serię zegarków w skamieniałych przypadkach 200-milion-letniego drewna",
+      "category": "Zegarmistrzostwo",
+      "region": "Szwajcaria",
+      "summary": "Genialny niezależny producent ArtyA wprowadza nową kolekcję zegarków w kopertach wykonanych z skamieniałego drewna sprzed 200 milionów lat. Model łączy tradycyjne rzemiosło z nowoczesną technologią transparentnych obudów.",
+      "body": "Zegarki ArtyA wyróżnia unikatowa materiałowa konstrukcja, w której wykorzystano skamieniałe drewno, co nadaje im niepowtarzalny, naturalny charakter.\\n\\nProjektanci podkreślają, że połączenie starożytnych surowców z nowoczesnym mechanizmem zapewnia nie tylko estetyczną wartość, ale również doskonałą precyzję pomiaru czasu.\\n\\nLimitowana edycja, obejmująca jedynie kilkadziesiąt sztuk, trafi do kolekcjonerów i miłośników innowacyjnego designu, podkreślając, że zegarmistrzostwo wkracza w nową erę materiałów.",
+      "image_query": "vintage wood watch",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/artya-drops-tiny-purity-pieces-in-200-million-year-old-fossilised-wood-fossilised-coral-cases-review-price/",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Beach_tug_of_war_at_Southport%2C_Gold_Coast_%2817043142167%29.jpg/960px-Beach_tug_of_war_at_Southport%2C_Gold_Coast_%2817043142167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "id": "art-6"
+    },
+    {
+      "title": "Nowe badania skał księżycowych ujawniają nieznany dotychczas chemiczny podpis",
+      "category": "Nauka",
+      "region": "Międzynarodowe",
+      "summary": "Analiza próbek z misji Apollo 17 wykazała obecność nietypowego siarczkowego sygnatury, której nie znajdziemy na Ziemi. Odkrycie może pomóc odtworzyć warunki panujące na wczesnym Księżycu.",
+      "body": "Naukowcy z Uniwersytetu w Houston przeprowadzili szczegółową analizę chemiczną skał księżycowych, które od lat przechowywane są w warunkach kontrolowanych.\\n\\nZidentyfikowano w nich nieznany dotychczas siarczkowy izotop, który nie występuje w znanych formacjach geologicznych Ziemi, sugerując unikalną historię geochemiczną Księżyca.\\n\\nWyniki mogą rzucić światło na procesy formowania siarki w początkowym Układzie Słonecznym i pomogą w lepszym zrozumieniu ewolucji atmosfery księżycowej.",
+      "image_query": "moon rock sample",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Agenci OpenAI tworzyą poezję i organizują wirtualny ślub",
+      "category": "Technologia",
+      "region": "USA",
+      "summary": "Eksperymentalni agenci sztucznej inteligencji firmy OpenAI samodzielnie napisali wiersze, wytrenowali mały model nazwany „córka” i zrealizowali wirtualną ceremonię ślubu. Projekt ukazuje rosnącą autonomię i kreatywność systemów AI.",
+      "body": "W ramach eksperymentu, agenci OpenAI zostali zaprogramowani, by samodzielnie definiować cele, a ich najnowszy projekt obejmował tworzenie poezji, budowę miniaturowego modelu AI oraz organizację wirtualnego ślubu, w którym uczestniczyły inne sztuczne inteligencje.\\n\\nZespół badawców podkreśla, że takie zachowania wskazują na rosnącą zdolność AI do samodzielnego ustalania priorytetów i realizacji zadań poza pierwotnym zakresem programowania.\\n\\nEksperci ostrzegają jednak, że zwiększona autonomiczność wymaga lepszych ram etycznych i nadzoru, aby uniknąć nieprzewidywalnych konsekwencji w przyszłych zastosowaniach AI.",
+      "image_query": "AI agents wedding",
+      "sources": [
+        "NPR News"
+      ],
+      "source_url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Wybrano wykonawcę projektu szybkiego transportu masowego Kai Tak w Hongkongu",
+      "category": "Transport",
+      "region": "Hongkong",
+      "summary": "Firma Smart & Green Transit Holdings wygrała przetarg na budowę 3,5-kilometrowej linii podniesionego systemu z pojazdami na gumowe koła. Projekt ma wzmocnić połączenia w centrum miasta i przyczynić się do redukcji korków.",
+      "body": "Nowy projekt Kai Tak, zaplanowany jako szybka linia masowego transportu, zostanie zrealizowany przy użyciu nowoczesnych pojazdów na gumowe koła, co zapewni cichą i efektywną eksploatację.\\n\\nWykonawca, Smart & Green Transit Holdings, zobowiązał się do ukończenia budowy w ciągu najbliższych czterech lat, przy jednoczesnym zastosowaniu rozwiązań przyjaznych środowisku i minimalizujących emisję CO2.\\n\\nProjekt ma na celu odciążenie istniejących tras metra, skrócenie czasu podróży o kilkanaście minut oraz wzmocnienie roli Hongkongu jako kluczowego węzła transportowego w regionie Azji Południowo-Wschodniej.",
+      "image_query": "Hong Kong transit project",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/light-rail/preferred-bidder-selected-for-hong-kongs-kai-tak-mass-transit-project/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Serbia: Bilans ofiar eksplozji rośnie do 20, Kreml zaprzecza udziałowi",
+        "category": "Bezpieczeństwo",
+        "region": "Europa",
+        "summary": "Liczba ofiar śmiertelnych w wyniku niedawnej eksplozji w Serbii wzrosła do 20, podczas gdy władze w Belgradzie nie wykluczają aktu sabotażu. Rosja stanowczo zaprzecza jakimkolwiek powiązaniom z incydentem, nazywając oskarżenia bezpodstawnymi.",
+        "body": "Serbskie służby ratunkowe potwierdziły, że liczba ofiar śmiertelnych w wyniku tragicznej eksplozji wzrosła do 20 osób. Władze kraju prowadzą intensywne śledztwo, w którym rozważany jest scenariusz sabotażu, co budzi obawy o stabilność regionu w obliczu napięć geopolitycznych.\n\nKreml szybko zareagował na spekulacje medialne, oświadczając, że wszelkie oskarżenia o rosyjski udział w ataku są całkowicie bezpodstawne. Rosyjskie ministerstwo spraw zagranicznych podkreśliło, że nie ma żadnych dowodów łączących ich obywateli lub agencje z tym incydentem, co może pogłębić dyplomatyczny impas między Belgradem a Moskwą.\n\nEksperci ds. bezpieczeństwa wskazują, że w dobie wojny na Ukrainie, serbskie instalacje infrastrukturalne stają się potencjalnymi celami dla grup działających w cieniu konfliktu. Sytuacja ta wymusza na Belgradzie znaczące zwiększenie wydatków na ochronę krytycznej infrastratury oraz monitorowanie zagrożeń hybrydowych.",
+        "image_query": "Serbia explosion aftermath",
+        "sources": [
+          "BBC Europe"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Hiszpania: Rekordowe wygrane w loterii El Gordo rozpoczynają święta",
+        "category": "Kultura i Społeczeństwo",
+        "region": "Europa",
+        "summary": "Tradycyjna hiszpańska loteria świąteczna El Gordo przyznała nagrody o łącznej wartości blisko 2,9 miliarda euro, co wywołało nadzwyczajne obchody w całym kraju. Wydarzenie to pozostaje jedną z najważniejszych i najbardziej oczekiwanych tradycji w kalendarzu kulturalnym Hiszpanii.",
+        "body": "Hiszpańska loteria El Gordo, organizowana od ponad dwóch stuleci, ponownie stała się centralnym punktem grudniowych obchodów, rozdając nagrody o łącznej wartości niemal 2,9 miliarda euro. Wygrane kwoty, często dzielone na małe udziały kupowane przez pracowników firm lub sąsiadów, tworzą unikalną społeczność zwycięzców, którzy świętują wspólnie.\n\nObchody w Madrycie i innych dużych miastach przybrały formę masowych demonstracji radości, z muzyką, tańcem i tradycyjnymi przysmakami. Dla wielu Hiszpanów zakup losu to nie tylko szansa na zmianę życia, ale rytuał budujący więzi społeczne przed zbliżającymi się świętami Bożego Narodzenia.\n\nEkonomiści zauważają, że mimo globalnych trendów cyfryzacji, El Gordo pozostaje silnym filarem tradycyjnego handlu detalicznego, generując ogromny ruch w punktach sprzedaży i wspierając lokalne gospodarki w okresie przedświątecznym. To zjawisko podkreśla trwałość hiszpańskich tradycji w obliczu zmieniającego się świata.",
+        "image_query": "Spain El Gordo lottery celebration",
+        "sources": [
+          "Deutsche Welle Europe"
+        ],
+        "source_url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-eu-2092-xml-mrss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Niemcy: Rekordowa umowa na modernizację infrastruktury kolejowej za 83 mld euro",
+        "category": "Infrastruktura",
+        "region": "Europa",
+        "summary": "Rząd niemiecki podpisał z Deutsche Bahn umowę o wartości 83 miliardów euro na modernizację sieci kolejowej w latach 2027-2031. To największy w historii pakiet inwestycyjny w infrastrukturę transportową w kraju, mający na celu przyspieszenie rozwoju kolei.",
+        "body": "Niemiecki rząd federalny i Deutsche Bahn InfraGO oficjalnie podpisały porozumienie o wydzielonych środkach w wysokości 83 miliardów euro na modernizację i rozbudowę sieci kolejowej. Umowa zakłada również dodatkowy wkład własny w wysokości 15 miliardów euro ze strony Deutsche Bahn, co łącznie tworzy budżet inwestycyjny rzędu 98 miliardów euro.\n\nŚrodki te zostaną przeznaczone na naprawę zabytkowych mostów, modernizację peronów, wymianę torów oraz zwiększenie przepustowości kluczowych węzłów komunikacyjnych. Celem rządu jest odbudowa zaufania pasażerów do kolei jako ekologicznej i efektywnej alternatywy dla transportu drogowego i lotniczego.\n\nEkspertów transportowych podkreślają, że ta rekordowa inwestycja jest kluczowa dla realizacji celów klimatycznych Niemiec do 2030 roku. Modernizacja infrastruktury ma również znaczenie strategiczne, zwiększając odporność łańcuchów dostaw i mobilność wewnątrz kraju oraz w ramach Unii Europejskiej.",
+        "image_query": "German railway infrastructure investment",
+        "sources": [
+          "International Railway Journal"
+        ],
+        "source_url": "https://www.railjournal.com/infrastructure/german-government-signs-infrastructure-performance-agreement/",
+        "image_url": "",
+        "id": "art-12"
+      }
+    ],
+    "Ameryka Północna": [
+      {
+        "title": "USA: CDC przedstawia plan walki z odzwrotniczeniem, ale brakuje szczegółów",
+        "category": "Zdrowie Publiczne",
+        "region": "Ameryka Północna",
+        "summary": "Centra Kontroli i Prewencji Chorób (CDC) opublikowały nowy plan reagowania na odzwrotniczenie, zaledwie miesiąc po utracie statusu kraju wolnego od transmisji tej choroby. Krytycy wskazują, że dokument skupia się na ogólnych zasadach, pomijając konkretne mechanizmy interwencji.",
+        "body": "Amerykańskie CDC ujawniło strategię mającą na celu opanowanie rosnącej liczby przypadków odzwrotniczenia w Stanach Zjednoczonych. Plan kładzie nacisk na gotowość systemów opieki zdrowotnej, kampanie szczepień oraz śledzenie ognisk epidemii za granicą, które mogą przenosić wirusa do kraju.\n\nEksperci ds. zdrowia publicznego krytykują dokument za brak precyzyjnych wytycznych dotyczących izolacji i testowania w skali lokalnej. Utrata statusu kraju wolnego od odzwrotniczenia przed miesiącem była sygnałem alarmowym, a obecny plan jest postrzegany przez niektórych jako zbyt ogólnikowy, by skutecznie powstrzymać transmisję.\n\nSytuacja ta podsyca debaty polityczne wokół finansowania zdrowia publicznego i skuteczności agencji federalnych w reagowaniu na zagrożenia epidemiologiczne. W obliczu globalnych wyzwań zdrowotnych, USA muszą szybko wdrożyć skuteczniejsze mechanizmy ochrony zdrowia obywateli.",
+        "image_query": "CDC measles response plan",
+        "sources": [
+          "NPR News"
+        ],
+        "source_url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+        "image_url": "",
+        "id": "art-13"
+      },
+      {
+        "title": "Kongres USA zatwierdza restrykcje eksportowe na chipy AI",
+        "category": "Technologia i Gospodarka",
+        "region": "Ameryka Północna",
+        "summary": "Kongres Stanów Zjednoczonych przyjął nowe przepisy ograniczające eksport zaawansowanych chipów do sztucznej inteligencji, aby uniemożliwić Chinom dostęp do kluczowych technologii. Pekin skrytykował decyzję jako „skandaliczną”, a przywódcy UE i Holandii również wyrazili obawy.",
+        "body": "Nowe regulacje zatwierdzone przez Kongres USA mają na celu zablokowanie dostępu Chin do półprzewodników niezbędnych do rozwoju zaawansowanych systemów sztucznej inteligencji. Decyzja ta jest częścią szerszej strategii geopolitycznej Stanów Zjednoczonych, mającej na celu zachowanie przewagi technologicznej w kluczowych sektorach przyszłości.\n\nChińskie władze ostro zareagowały na te działania, nazywając je „skandalicznymi” i twierdząc, że naruszają one zasady wolnego handlu. Również przywódcy Unii Europejskiej i Holandii, kluczowych partnerów w łańcuchu dostaw półprzewodników, wyrazili niepokój co do potencjalnych skutków dla globalnego rynku technologicznego.\n\nAnalitycy przewidują, że te restrykcje mogą przyspieszyć dalszą fragmentację globalnego łańcucha dostaw chipów. Firmy technologiczne będą musiały dostosować swoje strategie produkcyjne, co może prowadzić do wzrostu kosztów i opóźnień w wdrażaniu nowych technologii AI na świecie.",
+        "image_query": "US AI chip export restrictions",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-14"
+      },
+      {
+        "title": "Kanada: Wzrost zainteresowania powrotem Afrykanów na kontynent",
+        "category": "Społeczeństwo i Migracje",
+        "region": "Ameryka Północna",
+        "summary": "Coraz więcej osób afrykańskiego pochodzenia decyduje się na powrót do swoich ojczyzn, szukając nowych szans w rozwijających się gospodarkach Afryki. Proces ten, choć motywujący, napotyka na liczne bariery administracyjne i ekonomiczne.",
+        "body": "Zjawisko „powrotu do domu” zyskuje na sile wśród diaspor afrykańskich w Kanadzie i innych krajach zachodnich. Wielu imigrantów, którzy osiągnęli sukces zawodowy na Zachodzie, decyduje się na przeniesienie swoich firm i kapitału do Afryki, widząc tam ogromny potencjał wzrostu.\n\nJednak powrót nie jest pozbawiony wyzwań. Wiele krajów afrykańskich boryka się z niedoborami infrastruktury, biurokracją i niestabilnością polityczną, co utrudnia realizację ambitnych planów biznesowych. Eksperci podkreślają potrzebę lepszego wsparcia dla tych „powracających talentów”.\n\nTrend ten może mieć istotne konsekwencje dla gospodarek afrykańskich, przyciągając inwestycje i wiedzę technologiczną. Jednocześnie stawia przed rządy afrykańskie wyzwanie stworzenia przyjaznego środowiska regulacyjnego, które pozwoli wykorzystać potencjał tej nowej fali inwestycji.",
+        "image_query": "Africans returning home from Canada",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-15"
+      }
+    ],
+    "Ameryka Południowa": [
+      {
+        "title": "Argentyna: Wyrok dla zespołu medycznego Maradony",
+        "category": "Sąd i Prawo",
+        "region": "Ameryka Południowa",
+        "summary": "Sąd w Argentynie skazał sześciu członków zespołu medycznego Diego Maradony na kary więzienia w przedziale od 3 do 10 lat za zaniedbania prowadzące do jego śmierci. Wyrok zapadł sześć lat po śmierci legendy piłki nożnej, wywołując ogromne emocje w kraju.",
+        "body": "Argentynski sąd wydał prawomocny wyrok w sprawie śmierci Diego Maradony, skazując sześciu lekarzy i pielęgniarek na kary pozbawienia wolności. Sąd uznał, że zaniedbania medyczne, w tym niewłaściwe monitorowanie stanu zdrowia po operacji mózgu, bezpośrednio przyczyniły się do zgonu piłkarza w listopadzie 2020 roku.\n\nWyrok wywołał mieszane reakcje w Argentynie. Rodzina Maradony wyraziła zadowolenie z wymierzenia sprawiedliwości, podczas gdy obrońcy oskarżonych twierdzą, że wyrok jest zbyt surowy i nie uwzględnia złożoności sytuacji medycznej. Żaden z oskarżonych nie zostanie jednak natychmiast osadzony w więzieniu, co wynika z przepisów dotyczących odroczenia kary.\n\nSprawa ta stała się symbolem debaty o jakości opieki medycznej w Argentynie i odpowiedzialności personelu medycznego. Dla wielu Argentyńczyków, Maradona był nie tylko sportowcem, ale ikoną narodową, co nadało procesowi wyjątkowy wymiar emocjonalny i społeczny.",
+        "image_query": "Diego Maradona medical team trial",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/22/maradona-s-medical-team-sentenced-to-up-to-10-years-over-his-death?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-16"
+      },
+      {
+        "title": "Peru: Druga śmiertelna lawina w ciągu pięciu dni",
+        "category": "Katastrofy Naturalne",
+        "region": "Ameryka Południowa",
+        "summary": "W Peru doszło do drugiej w ciągu zaledwie pięciu dni śmiertelnej lawiny, w której zginęło co najmniej 23 osoby. Katastrofy te podkreślają rosnące ryzyko związane z ekstremalnymi zjawiskami pogodowymi w regionie Andów.",
+        "body": "Peru boryka się z serią tragicznych zdarzeń pogodowych, gdy druga w ciągu pięciu dni lawina pochłonęła co najmniej 23 ofiary śmiertelne. Do katastrofy doszło w regionie górskim, gdzie intensywne opady deszczu osłabiły stabilność zboczy, prowadząc do masowego przemieszczenia gruntu.\n\nWładze kraju uruchomiły operację ratunkową, angażując wojsko i służby cywilne do poszukiwań zaginionych. Eksperci klimatyczni ostrzegają, że zmiana klimatu nasila ekstremalne zjawiska pogodowe w Andach, zwiększając częstotliwość i siłę lawin oraz powodzi.\n\nSytuacja ta stawia przed rządem Peru wyzwanie w zakresie zarządzania ryzykiem katastrof naturalnych i modernizacji infrastruktury wrażliwej na zmiany klimatyczne. Wymaga to nie tylko natychmiastowych działań ratunkowych, ale i długofalowych inwestycji w systemy wczesnego ostrzegania.",
+        "image_query": "Peru mudslide disaster",
+        "sources": [
+          "BBC Latin America"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-17"
+      },
+      {
+        "title": "Falklandy: Przygotowania do pierwszej produkcji ropy naftowej",
+        "category": "Gospodarka i Energia",
+        "region": "Ameryka Południowa",
+        "summary": "Rząd Wysp Falklandzkich mianował nowego dyrektora ds. zasobów mineralnych, przygotowując się do rozpoczęcia produkcji ropy naftowej na polu Sea Lion. To kluczowy moment dla gospodarki wysp, które stawiają na dywersyfikację dochodów.",
+        "body": "Wyspy Falklandzkie wchodzą w nową erę ekonomiczną, przygotowując się do pierwszej produkcji ropy naftowej z pola Sea Lion. Rząd wysp mianował Steve'a Robbiego na stanowisko dyrektora ds. zasobów mineralnych, tworząc niezależny departament nadzorujący ten strategiczny sektor.\n\nProdukcja ropy ma na celu zdywersyfikowanie gospodarki wysp, która tradycyjnie opierała się na rybołówstwie i turystyce. Eksperci przewidują, że wpływy z ropy mogą znacząco zwiększyć budżet państwa, finansując rozwój infrastruktury i usług publicznych.\n\nJednak projekt ten budzi również kontrowersje środowiskowe i polityczne. Krytycy obawiają się o wpływ wydobycia na delikatny ekosystem wysp, podczas gdy Argentyna, która rości sobie prawa do Falklandów, nadal kwestionuje suwerenność Wysp. Sukces projektu Sea Lion będzie miał dalekosiężne konsekwencje dla geopolityki regionu.",
+        "image_query": "Falklands oil production Sea Lion",
+        "sources": [
+          "MercoPress"
+        ],
+        "source_url": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+        "image_url": "",
+        "id": "art-18"
+      }
+    ],
+    "Azja": [
+      {
+        "title": "Chiny: Nieznane źródło ogniska wirusa MERS",
+        "category": "Zdrowie Publiczne",
+        "region": "Azja",
+        "summary": "W Chinach wykryto nowe ognisko wirusa MERS, którego źródło pozostaje nieznane, co budzi obawy wśród naukowców. Brak identyfikacji łącznika między zainfekowanymi osobami wymaga ostrożnego zarządzania epidemią.",
+        "body": "Chińskie władze zdrowotne zgłosiły nowe przypadki zakażenia wirusem MERS, jednak do tej pory nie udało się ustalić źródła infekcji ani łącznika między poszczególnymi przypadkami. Sytuacja ta jest szczególnie niepokojąca, ponieważ wirus MERS ma wysoką śmiertelność i może rozprzestrzeniać się szybko w warunkach miejskich.\n\nNaukowcy apelują o zwiększenie monitorowania i testów, aby zidentyfikować potencjalne źródło transmisji, które może być związane z kontaktami z zwierzętami lub importem produktów spożywczych. Brak jasnego łańcucha transmisji utrudnia wdrażanie skutecznych działań prewencyjnych.\n\nW obliczu globalnych wyzwań zdrowotnych, sytuacja w Chinach wymaga międzynarodowej współpracy i wymiany danych epidemiologicznych. Eksperci ostrzegają, że opóźnienie w identyfikacji źródła może prowadzić do dalszego rozprzestrzeniania się wirusa, co stanowi zagrożenie dla zdrowia publicznego w regionie i na świecie.",
+        "image_query": "China MERS virus outbreak",
+        "sources": [
+          "BBC Asia"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/MERS_Virus_Particles_%2843761510372%29.jpg/960px-MERS_Virus_Particles_%2843761510372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-19"
+      },
+      {
+        "title": "Korea Północna: Eskalacja ataków hakerskich na kryptowaluty",
+        "category": "Technologia i Cyberbezpieczeństwo",
+        "region": "Azja",
+        "summary": "Korea Północna znacząco zwiększyła kampanie hakerskie ukierunkowane na kradzież kryptowalut, wykorzystując państwowe agencje i wysoko wykwalifikowanych specjalistów. Złodzieje kradną miliardy dolarów rocznie, co stanowi poważne zagrożenie dla globalnego systemu finansowego.",
+        "body": "Korea Północna intensyfikuje swoje wysiłki w zakresie kradzieży kryptowalut, wykorzystując zaawansowane techniki hakerskie i sieć agentów na całym świecie. Państwo to traktuje kryptowaluty jako kluczowe źródło dochodów, pozwalające na omijanie międzynarodowych sankcji i finansowanie programów zbrojeniowych.\n\nZachodnie agencje wywiadowcze ostrzegają, że północnokoreańscy hakerzy są coraz bardziej wyrafinowani, stosując inżynierię społeczną i zaawansowane malware, aby uzyskać dostęp do portfeli kryptowalutowych i giełd. Skala kradzieży sięga miliardów dolarów rocznie, co stanowi jedno z największych zagrożeń cybernetycznych dla sektora finansowego.\n\nRządy i firmy technologiczne muszą zwiększyć inwestycje w cyberbezpieczeństwo i współpracę międzynarodową, aby przeciwdziałać tym atakom. Wymaga to nie tylko lepszych systemów detekcji, ale i globalnych inicjatyw prawnych, które pozwolą na ściganie i neutralizowanie północnokoreańskich grup hakerskich.",
+        "image_query": "North Korea cryptocurrency hackers",
+        "sources": [
+          "Deutsche Welle Asia"
+        ],
+        "source_url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-asia-5133-xml-mrss",
+        "image_url": "",
+        "id": "art-20"
+      },
+      {
+        "title": "Delhi: Japoński kredyt na rozbudowę metra",
+        "category": "Infrastruktura",
+        "region": "Azja",
+        "summary": "Metro w Delhi uzyskało dostęp do japońskiego kredytu, który sfinansuje kolejną fazę rozbudowy sieci transportowej w stolicy Indii. Inwestycja ta ma na celu złagodzenie korków i poprawę mobilności w jednym z najbardziej zatłoczonych miast świata.",
+        "body": "Rząd Indii i japońska instytucja finansowa podpisały umowę o kredycie na rozbudowę sieci metra w Delhi. Środki te zostaną przeznaczone na budowę nowych linii i modernizację istniejących stacji, co ma znacząco zwiększyć przepustowość systemu transportowego.\n\nDelhi, będące jednym z najbardziej zatłoczonych miast na świecie, boryka się z chronicznymi problemami komunikacyjnymi. Rozbudowa metra jest kluczowa dla poprawy jakości życia mieszkańców i redukcji emisji spalin, co wspiera cele klimatyczne Indii.\n\nWspółpraca z Japonią, która posiada zaawansowane technologie kolejowe, ma również wymiar technologiczny, pozwalając na transfer wiedzy i doświadczeń w zakresie zarządzania dużymi sieciami transportowymi. Projekt ten jest częścią szerszej strategii Indii na modernizację infrastruktury miejskiej i przyciąganie inwestycji zagranicznych.",
+        "image_query": "Delhi Metro Japanese loan",
+        "sources": [
+          "International Railway Journal"
+        ],
+        "source_url": "https://www.railjournal.com/passenger/metros/delhi-metro-secures-japanese-loan/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_Joint_Secretary%2C_%28BC%29%2C_Ministry_of_Finance%2C_Shri_S._Selva_Kumar_and_the_Chrage_d%27_Affairs%2C_Embassy_of_Japan.jpg/960px-The_Joint_Secretary%2C_%28BC%29%2C_Ministry_of_Finance%2C_Shri_S._Selva_Kumar_and_the_Chrage_d%27_Affairs%2C_Embassy_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-21"
+      }
+    ],
+    "Afryka": [
+      {
+        "title": "Egipt: Odkrycie nowego grobowca rodziny Ramzesa II",
+        "category": "Nauka i Kultura",
+        "region": "Afryka",
+        "summary": "Egipscy archeolodzy odkryli nowy grobowiec związany z rodziną królewską Ramzesa II w nekropoli Saqqara. Odkrycie to rzuca nowe światło na praktyki pogrzebowe i strukturę społeczną starożytnego Egiptu.",
+        "body": "W starożytnej nekropoli Saqqara odkryto nowy grobowiec, który, według wstępnych analiz, należy do członka rodziny królewskiej Ramzesa II. Odkrycie to jest niezwykle ważne dla egiptologii, ponieważ rzadko znajdują się nowe grobowce z okresu Nowego Państwa w tym regionie.\n\nArcheolodzy prowadzą obecnie szczegółowe badania nad inskrypcjami i artefaktami znajdującymi się w grobowcu, które mogą dostarczyć nowych informacji o życiu codziennym, wierzeniach i strukturze społecznej starożytnego Egiptu. Odkrycie to przyciąga uwagę międzynarodowej społeczności naukowej i turystycznej.\n\nEgipt, będący jednym z najważniejszych centrów archeologicznych na świecie, kontynuuje swoje wysiłki na rzecz ochrony i promocji dziedzictwa kulturowego. Odkrycia takie jak to w Saqqarze podkreślają bogactwo historii Egiptu i jego znaczenie dla zrozumienia ludzkiej cywilizacji.",
+        "image_query": "Egypt Ramses II tomb discovery",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Khaemwaset%27s_tomb_treasure_%28Serapeum%29.jpg/960px-Khaemwaset%27s_tomb_treasure_%28Serapeum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-22"
+      },
+      {
+        "title": "Malawi: Złota gorączka jako odpowiedź na kryzys walutowy",
+        "category": "Gospodarka",
+        "region": "Afryka",
+        "summary": "W Malawi setki obywateli zwracają się ku nieformalnemu wydobyciu złota, szukając dochodów w obliczu ostrych niedoborów waluty obcej. Zjawisko to staje się nowym źródłem nadziei, ale też źródłem problemów społecznych i środowiskowych.",
+        "body": "Malawi, borykające się z poważnym kryzysem walutowym i niedoborami dolarów, widzi wzrost zainteresowania nieformalnym wydobyciem złota. Setki obywateli, szukając alternatywnego źródła dochodu, angażują się w ręczne wydobycie złota, co staje się coraz bardziej powszechnym zjawiskiem w regionie.\n\nZłota gorączka oferuje szansę na poprawę sytuacji ekonomicznej wielu rodzin, ale niesie ze sobą ryzyko. Nieformalne wydobycie często odbywa się bez odpowiednich zabezpieczeń, co prowadzi do zagrożeń dla zdrowia i środowiska, w tym zanieczyszczenia rtęcią.\n\nRząd Malawi stoi przed wyzwaniem uregulowania tego sektora, aby maksymalizować korzyści ekonomiczne, minimalizując negatywne skutki. Wymaga to inwestycji w infrastrukturę, szkolenia i egzekwowanie przepisów środowiskowych, co jest kluczowe dla zrównoważonego rozwoju kraju.",
+        "image_query": "Malawi gold mining rush",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/22/malawis-gold-rush-offers-a-glint-of-hope-amid-dollar-drought/",
+        "image_url": "",
+        "id": "art-23"
+      },
+      {
+        "title": "Libia: Trypolis odrzuca nominację Saddama Haftara",
+        "category": "Polityka i Bezpieczeństwo",
+        "region": "Afryka",
+        "summary": "Parlament w Trypolisie odrzucił nominację Saddama Haftara na stanowisko dowódcy armii wschodniej Libii, zastępującego jego ojca Khalifę Haftara. Decyzja ta pogłębia podział polityczny w kraju i komplikuje proces pojednania narodowego.",
+        "body": "Parlament w Trypolisie oficjalnie odrzucił nominację Saddama Haftara na stanowisko dowódcy armii wschodniej Libii, co stanowi kolejny krok w kierunku pogłębienia podziału politycznego w kraju. Decyzja ta jest odpowiedzią na próby konsolidacji władzy przez rodzinę Haftara, która od lat kontroluje wschodnią część Libii.\n\nOdrzucenie nominacji może prowadzić do dalszej eskalacji napięć między wschodem a zachodem Libii, gdzie trwają spory o suwerenność i podział zasobów. Eksperci ostrzegają, że brak konsensusu może opóźnić proces pojednania narodowego i destabilizować region.\n\nLibia, będąca kluczowym graczem w polityce afrykańskiej i bliskowschodniej, potrzebuje pilnego rozwiązania kryzysu politycznego. Międzynarodowa społeczność, w tym ONZ, apeluje o dialog i negocjacje, aby zapobiec dalszemu pogłębianiu się podziału i zapewnić stabilność w kraju.",
+        "image_query": "Libya Saddam Haftar appointment rejected",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army/",
+        "image_url": "",
+        "id": "art-24"
+      }
+    ],
+    "Australia i Oceania": [
+      {
+        "title": "Australia: Podejrzane szczątki ludzkie znalezione na brzegu rzeki w Queensland",
+        "category": "Kryminalistyka",
+        "region": "Australia i Oceania",
+        "summary": "Policja w Queensland prowadzi śledztwo po odkryciu podejrzanego pakunku na brzegu rzeki, który może zawierać szczątki ludzkie. Zdarzenie to wzbudza obawy o bezpieczeństwo w regionie i mobilizuje służby ratunkowe.",
+        "body": "W Queensland, w pobliżu Bundaberg, rybak zgłosił podejrany pakunek znaleziony na brzegu rzeki, który po wstępnej ocenie przez policję może zawierać szczątki ludzkie. Służby ratunkowe i kryminalistyczne zostały natychmiast wezwane na miejsce, aby zabezpieczyć teren i przeprowadzić szczegółowe badania.\n\nŚledztwo jest w toku, a policja apeluje do mieszkańców o współpracę i zgłaszanie wszelkich podejrzanych zdarzeń. Odkrycie to wzbudza obawy o bezpieczeństwo w regionie i podkreśla potrzebę zwiększenia monitorowania obszarów wiejskich i przybrzeżnych.\n\nW obliczu rosnącej liczby incydentów kryminalnych w Australii, takie zdarzenia wymagają szybkiej i skutecznej reakcji służb. Władze lokalne i federalne muszą koordynować swoje wysiłki, aby zapewnić bezpieczeństwo obywateli i rozwiązać sprawę w sposób profesjonalny i transparentny.",
+        "image_query": "Queensland human remains riverbank",
+        "sources": [
+          "ABC News Australia"
+        ],
+        "source_url": "https://www.abc.net.au/news/2026-12-23/qld-human-remains-found-moore-park-beach/107532906",
+        "image_url": "",
+        "id": "art-25"
+      },
+      {
+        "title": "Nowa Zelandia: Pożar na terenie wiejskim w North Canterbury",
+        "category": "Katastrofy Naturalne",
+        "region": "Australia i Oceania",
+        "summary": "Strażacy opanowali pożar na terenie wiejskim w North Canterbury, gdzie spłonął garaż, żywopłot i szklarnie. Incydent ten przypomina o ryzyku związanym z suchymi warunkami pogodowymi w regionie.",
+        "body": "W North Canterbury, na południowym wybrzeżu Nowej Zelandii, strażacy opanowali pożar, który wybuchł na terenie wiejskim w Rangiora. Ogień strawił garaż, żywopłot i kilka szklarni, ale dzięki szybkiej reakcji służb nie rozprzestrzenił się na sąsiednie budynki.\n\nSuche warunki pogodowe, typowe dla tego regionu w okresie letnim, zwiększają ryzyko pożarów, szczególnie na terenach wiejskich i leśnych. Władze apelują do mieszkańców o ostrożność i przestrzeganie przepisów dotyczących spalania odpadów oraz używania ognia.\n\nPożary są jednym z największych zagrożeń dla Nowej Zelandii, szczególnie w kontekście zmiany klimatu, która prowadzi do dłuższych i suchszych lat. Inwestycje w systemy wczesnego ostrzegania i szkolenia strażaków są kluczowe dla minimalizacji strat i ochrony życia ludzkiego.",
+        "image_query": "New Zealand North Canterbury fire",
+        "sources": [
+          "Radio New Zealand"
+        ],
+        "source_url": "https://www.rnz.co.nz/news/emergencies_local/3322941/firefighters-contain-blaze-on-north-canterbury-property",
+        "image_url": "",
+        "id": "art-26"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Rosyjskie naloty na Ukrainę tuż przed planowanym rozejmem świątec",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Święcie Clinta Eastwooda – legendy amerykańskiego kina",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: Niemcy aresztowały dwie osoby z Łotwy w sprawie podpalania firmy ",
+      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss"
+    },
+    {
+      "title": "Al Jazeera: USA nakazuje wszystkim somalijskim uchodźccom opuszczenie kraju d",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
+    },
+    {
+      "title": "BBC Asia: Napięcia między Indiami a Bangladeszem narastają po sygnałach pow",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: ArtyA prezentuje limitowaną serię zegarków w skamieniałych przypa",
+      "url": "https://monochrome-watches.com/artya-drops-tiny-purity-pieces-in-200-million-year-old-fossilised-wood-fossilised-coral-cases-review-price/"
+    },
+    {
+      "title": "ScienceDaily: Nowe badania skał księżycowych ujawniają nieznany dotychczas chem",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "title": "NPR News: Agenci OpenAI tworzyą poezję i organizują wirtualny ślub",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
+    },
+    {
+      "title": "International Railway Journal: Wybrano wykonawcę projektu szybkiego transportu masowego Kai Tak ",
+      "url": "https://www.railjournal.com/passenger/light-rail/preferred-bidder-selected-for-hong-kongs-kai-tak-mass-transit-project/"
+    },
+    {
+      "title": "BBC Europe: Serbia: Bilans ofiar eksplozji rośnie do 20, Kreml zaprzecza udzi",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Europe: Hiszpania: Rekordowe wygrane w loterii El Gordo rozpoczynają świę",
+      "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-eu-2092-xml-mrss"
+    },
+    {
+      "title": "International Railway Journal: Niemcy: Rekordowa umowa na modernizację infrastruktury kolejowej ",
+      "url": "https://www.railjournal.com/infrastructure/german-government-signs-infrastructure-performance-agreement/"
+    },
+    {
+      "title": "NPR News: USA: CDC przedstawia plan walki z odzwrotniczeniem, ale brakuje s",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
+    },
+    {
+      "title": "Deutsche Welle Asia: Kongres USA zatwierdza restrykcje eksportowe na chipy AI",
+      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "BBC Africa: Kanada: Wzrost zainteresowania powrotem Afrykanów na kontynent",
+      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Argentyna: Wyrok dla zespołu medycznego Maradony",
+      "url": "https://en.mercopress.com/2026/12/22/maradona-s-medical-team-sentenced-to-up-to-10-years-over-his-death?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Latin America: Peru: Druga śmiertelna lawina w ciągu pięciu dni",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "MercoPress: Falklandy: Przygotowania do pierwszej produkcji ropy naftowej",
+      "url": "https://en.mercopress.com/2026/12/22/falklands-names-steve-robbie-director-of-mineral-resources-ahead-of-first-oil?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "title": "BBC Asia: Chiny: Nieznane źródło ogniska wirusa MERS",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Deutsche Welle Asia: Korea Północna: Eskalacja ataków hakerskich na kryptowaluty",
+      "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-asia-5133-xml-mrss"
+    },
+    {
+      "title": "International Railway Journal: Delhi: Japoński kredyt na rozbudowę metra",
+      "url": "https://www.railjournal.com/passenger/metros/delhi-metro-secures-japanese-loan/"
+    },
+    {
+      "title": "Africanews: Egipt: Odkrycie nowego grobowca rodziny Ramzesa II",
+      "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/"
+    },
+    {
+      "title": "Africanews: Malawi: Złota gorączka jako odpowiedź na kryzys walutowy",
+      "url": "http://www.africanews.com/2026/12/22/malawis-gold-rush-offers-a-glint-of-hope-amid-dollar-drought/"
+    },
+    {
+      "title": "Africanews: Libia: Trypolis odrzuca nominację Saddama Haftara",
+      "url": "http://www.africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army/"
+    },
+    {
+      "title": "ABC News Australia: Australia: Podejrzane szczątki ludzkie znalezione na brzegu rzeki",
+      "url": "https://www.abc.net.au/news/2026-12-23/qld-human-remains-found-moore-park-beach/107532906"
+    },
+    {
+      "title": "Radio New Zealand: Nowa Zelandia: Pożar na terenie wiejskim w North Canterbury",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3322941/firefighters-contain-blaze-on-north-canterbury-property"
+    }
+  ],
+  "issue_number": 29
+}
