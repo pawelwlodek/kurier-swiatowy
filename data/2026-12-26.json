@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-26",
+  "editorial_lead": "Światowy krajobraz 26 grudnia 2026 roku był naznaczony zarówno eskalacją konfliktów, jak i dramatycznymi zjawiskami przyrodniczymi. Dziennik „Kurier Światowy” prezentuje najważniejsze wydarzenia oraz tematy, które zainteresują naszych czytelników.",
+  "top5": [
+    {
+      "title": "Rosja wznawia naloty na Ukrainę po zakończeniu rozejmu",
+      "category": "Conflict",
+      "region": "Europa/Ukraina",
+      "summary": "Po 48-godzinnym rozejmie Rosja ponownie przeprowadziła naloty, zabijając jedną osobę i raniąc trzynaście w Kijowie. Ataki odnotowano także w Zaporożu i Odessie, podkreślając napięcie w regionie.",
+      "body": "Rosyjskie siły powietrzne rozpoczęły serię uderzeń w kluczowe miasta ukraińskie, co wywołało natychmiastową reakcję ludności cywilnej i służb ratunkowych. W Kijowie, po pierwszym nalocie, władze ogłosiły alarmy przeciwlotnicze i ewakuację mieszkańców z zagrożonych obszarów. Eksperci ostrzegają, że dalsze eskalacje mogą doprowadzić do poważniejszych strat humanitarnych.\n\nW Zaporożu i Odessie, gdzie również odnotowano zestrzelenia, infrastruktura krytyczna, w tym porty i linie energetyczne, została poważnie uszkodzona. Lokalne władze podkreślają potrzebę międzynarodowego wsparcia w odbudowie i ochronie ludności. Sytuacja pozostaje dynamiczna, a obserwatorzy monitorują każdy kolejny ruch militarnego.\n\nSpołeczność międzynarodowa wyraziła zaniepokojenie naruszeniem rozejmu, apelując o natychmiastowy powrót do negocjacji pokojowych. Organizacje humanitarne przygotowują pomoc dla ofiar, a ONZ rozważa dodatkowe sankcje wobec Rosji. Konflikt pozostaje jednym z najważniejszych wyzwań bezpieczeństwa globalnego.",
+      "image_query": "airstrike Ukraine",
+      "sources": [
+        "BBC World"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-1"
+    },
+    {
+      "title": "Boko Haram zabija 56 żołnierzy Czadu przy granicy z Nigrem",
+      "category": "Terrorism",
+      "region": "Afryka",
+      "summary": "W regionie Jeziora Czad, bojownicy Boko Haram przeprowadzili atak, w wyniku którego zginęło 56 czadzkich żołnierzy. Incydent podkreśla rosnące zagrożenie terroryzmem w zachodniej Afryce.",
+      "body": "Atak miał miejsce w pobliżu granicy z Nigrem, gdzie grupa terrorystyczna wykorzystała zaskoczenie i przewagę liczebną. Czadzka armia, pomimo wcześniejszych ostrzeżeń, nie była w stanie skutecznie odeprzeć napadu, co doprowadziło do wysokich strat.\n\nW wyniku incydentu władze Czadu ogłosiły podwyższenie stanu gotowości sił zbrojnych w całym regionie. Międzynarodowe organizacje humanitarne apelują o zwiększenie wsparcia logistycznego i wywiadowczego, aby powstrzymać dalsze działania Boko Haram.\n\nEksperci ds. bezpieczeństwa wskazują, że niestabilność graniczna oraz brak skutecznych programów deradykalizacji przyczyniają się do utrzymania się zagrożenia. Dalsze działania militarne i dyplomatyczne są niezbędne, aby przywrócić stabilność w regionie.",
+      "image_query": "Boko Haram attack",
+      "sources": [
+        "BBC Africa"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-2"
+    },
+    {
+      "title": "Burze w USA pozostawiają tysiące bez prądu w dniu Bożego Narodzenia",
+      "category": "Weather",
+      "region": "Ameryka Północna",
+      "summary": "Silne burze i intensywne opady śniegu sparaliżowały północno-wschodnią część Stanów Zjednoczonych, odcinając prąd i zakłócając podróże. Ponad 2 700 lotów zostało opóźnionych lub odwołanych.",
+      "body": "W nocy z 25 na 26 grudnia, system niskiego ciśnienia przyniósł gwałtowne wiatry, grad oraz obfite opady śniegu, które sparaliżowały sieci energetyczne w kilku stanach. Setki tysięcy gospodarstw domowych zostało zmuszonych do korzystania z generatorów i schronienia się w centrach awaryjnych.\n\nTransport lotniczy ucierpiał najbardziej – lotniska w Nowym Jorku, Bostonie i Filadelfii odnotowały setki odwołań, a pasażerowie zostali skierowani do hoteli i alternatywnych połączeń. Władze Federalnej Administracji Lotnictwa (FAA) ostrzegają przed dalszymi zakłóceniami w najbliższych dniach.\n\nSłużby ratunkowe pracują całą dobę, aby przywrócić zasilanie i zapewnić pomoc osobom zagrożonym. Eksperci prognozują, że warunki pogodowe mogą utrzymywać się jeszcze kilka dni, co wymaga dalszej gotowości i wsparcia ze strony rządu federalnego.",
+      "image_query": "snowstorm USA power outage",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-3"
+    },
+    {
+      "title": "Na brzegu Morza Aralskiego ryby prawie zniknęły – walka o przetrwanie lokalnych rybaków",
+      "category": "Environment",
+      "region": "Azja/Centralna Azja",
+      "summary": "Społeczności rybackie przy Morzu Aralskim w Kazachstanie walczą o odrodzenie zasobów rybnych po latach suszy i spadku poziomu wody. Odbudowa tamy Kokaral ma przywrócić ekosystem i utrzymanie miejsc pracy.",
+      "body": "Po latach drastycznego spadku poziomu wody, Morze Aralskie stało się pustynią, a rybołówstwo praktycznie zniknęło, pozostawiając setki rodzin bez środków do życia. Lokalne władze i międzynarodowe organizacje środowiskowe zainicjowały projekt odbudowy tamy Kokaral, mający na celu przywrócenie dopływu wody i odnowienie siedlisk ryb.\n\nInżynierowie i ekolodzy monitorują poziom wody oraz jakość środowiska, licząc na stopniowy powrót gatunków rybnych. Pierwsze wyniki wskazują na zwiększenie populacji karpia i szczupaka, co budzi nadzieję wśród rybaków.\n\nMieszkańcy podkreślają, że przywrócenie zasobów rybnych to nie tylko kwestia ekonomiczna, ale także kulturowa. Projekt ma stać się modelem zrównoważonego rozwoju dla innych regionów dotkniętych degradacją środowiska.",
+      "image_query": "Aral Sea fish restoration",
+      "sources": [
+        "Al Jazeera"
+      ],
+      "source_url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "image_url": "",
+      "id": "art-4"
+    },
+    {
+      "title": "Japoński minister obrony przyznaje się do błędów po śmierci żołnierza podczas szkolenia",
+      "category": "Military",
+      "region": "Azja/Japonia",
+      "summary": "Minister obrony Japonii przyznał, że wypadek, w którym młody żołnierz zmarł po rzekomym pobiciu, był wynikiem poważnych zaniedbań. Skandal wywołał falę krytyki i wezwania do reform w armii.",
+      "body": "Śledztwo wykazało, że żołnierz został poddany nieodpowiednim metodom dyscyplinarnym, co doprowadziło do jego śmierci w bazie szkoleniowej. Minister obrony, po ujawnieniu raportu, zobowiązał się do przeprowadzenia gruntowych reform w procedurach szkoleniowych i zwiększenia nadzoru.\n\nOpozycja i organizacje praw człowieka domagają się odpowiedzialności osób odpowiedzialnych za incydent oraz wprowadzenia transparentnych mechanizmów raportowania nadużyć w Siłach Samoobrony Japonii.\n\nRząd zapowiada dodatkowe szkolenia z zakresu praw człowieka i etyki wojskowej, a także powołanie niezależnego komisariatu monitorującego warunki w jednostkach wojskowych. Wydarzenie podkreśla rosnącą presję społeczną na reformy w japońskich siłach zbrojnych.",
+      "image_query": "Japanese military training death",
+      "sources": [
+        "BBC Asia"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-5"
+    }
+  ],
+  "interests": [
+    {
+      "title": "Najlepsze chronografy 2026 – przegląd najciekawszych modeli",
+      "category": "Watch Design",
+      "region": "Global",
+      "summary": "Monochrome Watches przedstawił zestawienie najważniejszych chronografów wydanych w 2026 roku, podkreślając innowacje techniczne i design. Wśród wyróżnionych modeli znajdują się nowe edycje od Omega, TAG Heuer i innych renomowanych marek.",
+      "body": "Chronografy w tym roku łączyły tradycyjne mechanizmy z nowoczesnymi rozwiązaniami, takimi jak materiały z włókna węglowego i innowacyjne systemy amortyzacji. Omega wprowadziła model z mechanizmem Co‑Axial, zapewniającym dłuższą żywotność i precyzję, a TAG Heuer zaprezentował limitowaną edycję inspirowaną wyścigami Formuły 1.\n\nProjektanci zwracali uwagę na estetykę – wiele modeli przyjęło minimalistyczne tarcze z wyraźnymi indeksami i podświetleniem LED, co zwiększa ich użyteczność w warunkach nocnych. Współpraca z markami motoryzacyjnymi, takimi jak Porsche, podkreśliła sportowy charakter nowości.\n\nDla kolekcjonerów ważne były także limitowane serie, które oferowały unikalne numery seryjne i specjalne opakowania. Przegląd Monochrome Watches podkreśla, że rynek chronografów pozostaje jednym z najbardziej dynamicznych segmentów branży zegarmistrzowskiej.",
+      "image_query": "chronograph watches 2026",
+      "sources": [
+        "Monochrome Watches"
+      ],
+      "source_url": "https://monochrome-watches.com/recap-the-best-chronograph-watches-of-2026-omega-rexhep-rexhepi-tag-heuer-parmigiani-fleurier-tudor-a-lange-sohne-petermann-bedat/",
+      "image_url": "",
+      "id": "art-6"
+    },
+    {
+      "title": "Nowe odkrycie w próbkach księżycowych – nieznany sygnatur chemiczny",
+      "category": "Astronomy",
+      "region": "Science",
+      "summary": "Naukowcy analizujący skały księżycowe z misji Apollo 17 odkryli nieznany dotąd siarkowy sygnatur chemiczny, który może wskazywać na dawną atmosferę Księżyca. Odkrycie otwiera nowe drogi w badaniach historii Układu Słonecznego.",
+      "body": "Zespół z międzynarodowego konsorcjum przeprowadził szczegółową spektroskopię próbek, wykrywając nieoczekiwane stężenie siarki, które nie występuje w znanych skałach księżycowych. Badacze sugerują, że może to być dowód na istnienie wczesnej, krótkotrwałej atmosfery, która umożliwiła chemiczne reakcje na powierzchni.\n\nWyniki te mają istotne implikacje dla teorii formowania się Księżyca oraz jego późniejszej ewolucji. Jeśli potwierdzone, mogłyby zmienić nasze rozumienie procesów geologicznych zachodzących na ciałach skalistych w Układzie Słonecznym.\n\nNaukowcy planują dalsze analizy, w tym porównania z próbkami z misji Artemis, aby zweryfikować hipotezę i lepiej zrozumieć warunki panujące na wczesnym Księżycu.",
+      "image_query": "moon rocks sulfur signature",
+      "sources": [
+        "ScienceDaily"
+      ],
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "image_url": "",
+      "id": "art-7"
+    },
+    {
+      "title": "Kanada ostrzega przed cyberatakami – rośnie popyt na gotówkę",
+      "category": "Cybersecurity",
+      "region": "Ameryka Północna",
+      "summary": "W obliczu zagrożenia cybernetycznego kanadyjskie władze zaleciły obywatelom trzymanie gotówki w gotowości, co spowodowało gwałtowny wzrost popytu na banknoty. Ostrzeżenie dotyczy potencjalnych przerw w usługach bankowych i płatnościach cyfrowych.",
+      "body": "Banki i instytucje finansowe w Kanadzie zgłosiły problemy z wypłatą gotówki po tym, jak rząd wydał zalecenie, aby przygotować się na ewentualny atak na infrastrukturę cyfrową. Konsumenci masowo udawali się do bankomatów, co doprowadziło do krótkotrwałych braków w dostępności banknotów.\n\nRządowe agencje cyberbezpieczeństwa pracują nad identyfikacją źródła zagrożenia i wzmocnieniem systemów ochronnych. Eksperci podkreślają, że ataki typu DDoS oraz ransomware mogą sparaliżować systemy płatnicze, co wymaga gotowości zarówno ze strony instytucji, jak i obywateli.\n\nW odpowiedzi na sytuację, kanadyjskie banki wprowadzają alternatywne kanały wypłat, w tym zwiększoną liczbę punktów obsługi gotówki oraz mobilne usługi bankowe. Władze apelują o zachowanie spokoju i korzystanie z bezpiecznych metod płatności, jednocześnie monitorując rozwój zagrożenia.",
+      "image_query": "Canada cash cyber attack",
+      "sources": [
+        "BBC US & Canada"
+      ],
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "image_url": "",
+      "id": "art-8"
+    },
+    {
+      "title": "Kanada Alto – postępy w systemach i zamówieniach taboru kolejowego",
+      "category": "Transportation",
+      "region": "Ameryka Północna",
+      "summary": "Projekt Alto w Kanadzie przyspiesza prace nad wyborem dostawców systemów sygnalizacji, telekomunikacji i SCADA dla nowej linii szybkich pociągów. Termin składania ofert na tabor został wyznaczony na 4 stycznia 2027 roku.",
+      "body": "Inicjatywa Alto, będąca częścią narodowego planu rozwoju szybkiej kolei, koncentruje się na modernizacji infrastruktury oraz wprowadzeniu najnowocześniejszych rozwiązań technicznych. Komisja projektowa ocenia oferty pod kątem interoperacyjności, bezpieczeństwa i efektywności energetycznej.\n\nWśród potencjalnych dostawców znajdują się międzynarodowe koncerny, które proponują zaawansowane systemy sterowania ruchem, cyfrowe platformy zarządzania flotą oraz innowacyjne rozwiązania w zakresie monitorowania stanu technicznego taboru. Decyzja o wyborze ma kluczowe znaczenie dla terminowego uruchomienia trasy.\n\nPlanowane połączenie ma łączyć główne miasta wschodniej Kanady, skracając czas podróży i zwiększając atrakcyjność transportu kolejowego jako alternatywy dla lotów krajowych. Projekt Alto jest postrzegany jako impuls dla gospodarki i zrównoważonego rozwoju regionu.",
+      "image_query": "Canada high speed rail",
+      "sources": [
+        "International Railway Journal"
+      ],
+      "source_url": "https://www.railjournal.com/passenger/high-speed/canadas-alto-advances-systems-and-rolling-stock-procurement/",
+      "image_url": "",
+      "id": "art-9"
+    }
+  ],
+  "continents": {
+    "Europa": [
+      {
+        "title": "Debata o lobolach w południowej Afryce: co to znaczy dla współczesnego społeczeństwa?",
+        "category": "Culture/Society",
+        "region": "Europa",
+        "summary": "Debata o tradycyjnej praktyce lobola w południowej Afryce wywołała liczne dyskusje na temat równości płci i praw kobiet. Eksperci podkreślają, że zmiany społeczne wymagają równowagi między tradycją a nowoczesnością.",
+        "body": "Lobola, czyli płatność za małżeństwo, od wieków stanowi integralną część afrykańskiej kultury. W ostatnich latach rośnie liczba głosów, które kwestionują jej rolę w kontekście współczesnych praw kobiet.\n\nW Południowej Afryce organizacje społeczne i rządowe prowadzą kampanie edukacyjne, aby zwiększyć świadomość na temat równości płci. Wiele osób argumentuje, że lobola może być formą zabezpieczenia finansowego dla rodzin.\n\nJednak krytycy podkreślają, że praktyka ta może prowadzić do dyskryminacji i ograniczać wolność wyboru. W rezultacie pojawiają się inicjatywy mające na celu reformę tradycji, zachowując jednocześnie jej duchowe znaczenie.",
+        "image_query": "South Africa bride price",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-10"
+      },
+      {
+        "title": "Śmierć influencerki z Johannesburg: media i bezpieczeństwo w erze cyfrowej",
+        "category": "Media/Entertainment",
+        "region": "Europa",
+        "summary": "Śmierć popularnej influencerki z Johannesburg przyciągnęła uwagę mediów i zwróciła uwagę na kwestie bezpieczeństwa w mediach społecznościowych. Wiele osób pyta, czy platformy odpowiedzialnie informują o ryzyku.",
+        "body": "Zginęła Sbahle Mpisane, znana influencerka i gwiazda reality TV, co wywołało falę komentarzy w mediach. Jej śmierć podkreśla, jak niebezpieczne mogą być środowiska online.\n\nWielu obserwatorów i ekspertów pyta, czy platformy społecznościowe zapewniają odpowiednie środki bezpieczeństwa dla użytkowników. W odpowiedzi niektóre firmy wprowadzają nowe funkcje moderacji.\n\nWarto zauważyć, że w ostatnich latach rośnie liczba przypadków przemocy w sieci, co wymaga dalszych działań regulacyjnych i edukacyjnych.",
+        "image_query": "Johannesburg influencer",
+        "sources": [
+          "BBC Africa"
+        ],
+        "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "image_url": "",
+        "id": "art-11"
+      },
+      {
+        "title": "Wybuchy na tankarach w Zatoce Hormuz: wpływ na globalny łańcuch dostaw",
+        "category": "Economy/Geopolitics",
+        "region": "Europa",
+        "summary": "Wybuchy na tankarach w Zatoce Hormuz podniósły obawy o bezpieczeństwo energetyczne i stabilność rynków światowych. Eksperci analizują, jak eskalacja napięć może wpłynąć na ceny ropy i transport morski.",
+        "body": "W ostatnich dniach dwa tanki z ropą uległy pożarom po uderzeniu w miny w Zatoce Hormuz. Incydenty te wywołały obawy o bezpieczeństwo energetyczne regionu.\n\nEksperci przewidują, że wzrost napięć może prowadzić do dalszych zakłóceń w łańcuchu dostaw ropy naftowej. W rezultacie ceny ropy na światowych rynkach mogą wzrosnąć.\n\nWładze międzynarodowe apelują o zwiększenie bezpieczeństwa w Zatoce Hormuz, aby zapobiec dalszym incydentom i utrzymać stabilność rynku.",
+        "image_query": "oil tanker fire",
+        "sources": [
+          "Africanews"
+        ],
+        "source_url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Brand_op_tanker_Diana_bij_Mobil_Oil_de_brand%2C_Bestanddeelnr_921-9351.jpg/960px-Brand_op_tanker_Diana_bij_Mobil_Oil_de_brand%2C_Bestanddeelnr_921-9351.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "id": "art-12"
+      }
+    ]
+  },
+  "grounding_links": [
+    {
+      "title": "BBC World: Rosja wznawia naloty na Ukrainę po zakończeniu rozejmu",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Boko Haram zabija 56 żołnierzy Czadu przy granicy z Nigrem",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC US & Canada: Burze w USA pozostawiają tysiące bez prądu w dniu Bożego Narodzen",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Al Jazeera: Na brzegu Morza Aralskiego ryby prawie zniknęły – walka o przetrw",
+      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss"
+    },
+    {
+      "title": "BBC Asia: Japoński minister obrony przyznaje się do błędów po śmierci żołni",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Monochrome Watches: Najlepsze chronografy 2026 – przegląd najciekawszych modeli",
+      "url": "https://monochrome-watches.com/recap-the-best-chronograph-watches-of-2026-omega-rexhep-rexhepi-tag-heuer-parmigiani-fleurier-tudor-a-lange-sohne-petermann-bedat/"
+    },
+    {
+      "title": "ScienceDaily: Nowe odkrycie w próbkach księżycowych – nieznany sygnatur chemicz",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "title": "BBC US & Canada: Kanada ostrzega przed cyberatakami – rośnie popyt na gotówkę",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "International Railway Journal: Kanada Alto – postępy w systemach i zamówieniach taboru kolejoweg",
+      "url": "https://www.railjournal.com/passenger/high-speed/canadas-alto-advances-systems-and-rolling-stock-procurement/"
+    },
+    {
+      "title": "BBC Africa: Debata o lobolach w południowej Afryce: co to znaczy dla współcze",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "BBC Africa: Śmierć influencerki z Johannesburg: media i bezpieczeństwo w erze",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Africanews: Wybuchy na tankarach w Zatoce Hormuz: wpływ na globalny łańcuch d",
+      "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/"
+    }
+  ],
+  "issue_number": 32
+}
